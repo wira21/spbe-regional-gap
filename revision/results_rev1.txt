@@ -1,0 +1,32 @@
+Revision step 1 - catch-up and Java gap without conditioning on the 2021 score
+Sample: n = 370 regencies/cities (same as Table 3); Java = 113; province clusters (2024 boundaries) = 35; provinces with Java regions = 5
+Mean change (n=370): Java 1.157, outside 0.963, diff 0.194
+Raw Java gap (n=370): 2021 0.672, 2024 0.866
+
+== B (as published): change on 2021 score + controls  n=370  clusters=35  R2=0.368
+  const             -0.170  se  0.609  t  -0.28
+  spbe_2021         -0.662  se  0.044  t -14.90
+  hdi_2021           0.022  se  0.009  t   2.52
+  poverty_2021      -0.011  se  0.006  t  -1.89
+  log_pop            0.096  se  0.028  t   3.40
+  kota              -0.027  se  0.104  t  -0.26
+  java               0.423  se  0.105  t   4.01
+  internet_2021      0.009  se  0.004  t   2.34
+
+== B1 bivariate: change on 2021 score only  n=370  clusters=35  R2=0.082
+  const              1.599  se  0.132  t  12.11
+  spbe_2021         -0.262  se  0.067  t  -3.91
+
+== B2 no baseline: change on controls, without 2021 score  n=370  clusters=35  R2=0.056
+  const             -0.066  se  0.720  t  -0.09
+  hdi_2021           0.010  se  0.010  t   1.05
+  poverty_2021      -0.004  se  0.006  t  -0.67
+  log_pop            0.030  se  0.034  t   0.89
+  kota              -0.001  se  0.103  t  -0.01
+  java               0.118  se  0.114  t   1.03
+  internet_2021      0.003  se  0.004  t   0.70
+
+== B3 Java only: change on Java dummy  n=370  clusters=35  R2=0.030
+  const              0.963  se  0.045  t  21.24
+  java               0.194  se  0.092  t   2.10
+

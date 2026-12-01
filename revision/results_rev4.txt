@@ -1,0 +1,27 @@
+Revision step 4b - four-wave panel 2021, 2022, 2023, 2024
+Paper sample n=370 (Java 113); with 2022: 338; with 2023: 366 (Java 113); all four waves: 335
+
+Mean SPBE by wave, balanced four-wave sample (n=335, Java 98)
+                   2021   2022   2023   2024
+  Java             2.62   2.74   3.43   3.82
+  Outside Java     2.00   2.28   2.70   2.98
+  Gap              0.62   0.45   0.73   0.84
+  SD (all)         0.54   0.51   0.60   0.63
+  CV (all)         0.25   0.21   0.21   0.20
+
+Gap by wave, using every region with that wave (unbalanced)
+  2021: n=370 (Java 113)  Java 2.67  outside 2.00  gap 0.67
+  2022: n=338 (Java  98)  Java 2.74  outside 2.28  gap 0.46
+  2023: n=366 (Java 113)  Java 3.45  outside 2.69  gap 0.76
+  2024: n=370 (Java 113)  Java 3.83  outside 2.96  gap 0.87
+
+Java coefficient by step (controls: 2021 HDI, poverty, log population, city, provincial internet)
+  step                                                          n   cond.    p_t  p_wcr  uncond.    p_t  p_wcr      IV    p_t
+  2021->2022 (old guide; 2022 = monitoring)                   338   0.023  0.826  0.842   -0.169  0.093  0.293
+  2022->2023 (Pedoman 6/2023 takes effect)                    335   0.327  0.014  0.020    0.252  0.101  0.258   0.327  0.008   (first-stage F 180)
+  2023->2024 (Pedoman 3/2024 takes effect)                    335   0.188  0.011  0.044    0.057  0.301  0.377   0.221  0.009   (first-stage F 319)
+  2021->2023 (for comparison with the full-coverage 2023 decree)  366   0.348  0.001  0.026    0.083  0.437  0.576
+
+cond. = change on lagged score + controls + Java; uncond. = change on controls + Java;
+IV = score(t) on score(t-1) instrumented by score(t-2) + controls + Java (Java coef = advantage in
+score(t) at the same true score(t-1)); p_t = cluster-robust t(G-1); p_wcr = wild cluster restricted bootstrap.

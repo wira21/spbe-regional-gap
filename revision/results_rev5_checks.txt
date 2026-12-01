@@ -1,0 +1,35 @@
+1. Numbers in the paper with no producing script
+  Model C, clustered (n=370, R2=0.418); paper prints t: spbe_2021 -16.63, HDI 3.13, poverty -1.61, log pop 2.76, city -0.69, Java 4.14, internet 2.55
+   spbe_2021 -0.357 [t -16.63], hdi_2021 0.012 [t 3.13], poverty_2021 -0.004 [t -1.61], log_pop 0.037 [t 2.76], kota -0.032 [t -0.69], java 0.192 [t 4.14], internet_2021 0.004 [t 2.55]
+  Model C with the 2021 RANK as starting control (R2=0.433): Java 0.202 [t 4.39]
+  Model A2, clustered (n=344, R2=0.576); paper prints innovation 0.008 t=4.93 'clustered', Java 0.543
+   innovation 0.0081 [t 4.93], Java 0.543 [t 6.00]
+  Java gap 2024 over all 485 regencies/cities scored in 2024: 1.017 (paper: 1.02)
+
+2a. Randomisation inference by step: Java label moved to every set of 5 of the provinces
+  2021->2022: Java coef 0.023, t 0.22; RI p (|t|) = 0.8787; share of 5-province sets with coef >= Java's = 0.3901 (of 324632)
+  2022->2023: Java coef 0.327, t 2.60; RI p (|t|) = 0.0596; share of 5-province sets with coef >= Java's = 0.0088 (of 278256)
+  2023->2024: Java coef 0.178, t 2.82; RI p (|t|) = 0.0784; share of 5-province sets with coef >= Java's = 0.0027 (of 278256)
+
+2b. Capacity placebo: high-capacity regions OUTSIDE Java, coefficient by step
+  top-tercile HDI outside Java           n= 86: 2021->2022 -0.004 (p 0.96); 2022->2023 +0.067 (p 0.30); 2023->2024 -0.038 (p 0.46)
+  cities outside Java                    n= 57: 2021->2022 -0.004 (p 0.97); 2022->2023 +0.133 (p 0.21); 2023->2024 +0.029 (p 0.72)
+  top-tercile population outside Java    n= 86: 2021->2022 +0.017 (p 0.75); 2022->2023 +0.063 (p 0.25); 2023->2024 -0.015 (p 0.67)
+  top-tercile 2021 SPBE outside Java     n= 86: 2021->2022 +0.161 (p 0.01); 2022->2023 +0.005 (p 0.90); 2023->2024 +0.038 (p 0.27)
+  (Java coefficient in the same models stays as in Table 6; controls include the previous score.)
+
+2c. Leave one Java province out, Java coefficient by step (with previous score)
+  2021->2022: drop Banten 0.031 (t 0.29); drop D.I. Yogyakarta 0.020 (t 0.19); drop Jawa Barat 0.014 (t 0.12); drop Jawa Tengah -0.083 (t -1.41); drop Jawa Timur 0.122 (t 1.37)
+  2022->2023: drop Banten 0.353 (t 2.99); drop D.I. Yogyakarta 0.330 (t 2.61); drop Jawa Barat 0.341 (t 2.56); drop Jawa Tengah 0.378 (t 2.72); drop Jawa Timur 0.134 (t 2.32)
+  2023->2024: drop Banten 0.205 (t 3.44); drop D.I. Yogyakarta 0.180 (t 2.84); drop Jawa Barat 0.162 (t 2.20); drop Jawa Tengah 0.216 (t 3.76); drop Jawa Timur 0.117 (t 2.07)
+
+2d. One-sided randomisation inference (signed t >= observed) and East Java split, by step
+  2021->2022: one-sided RI p = 0.4082 | East Java -0.116 (t -2.75), other Java +0.139 (t 1.59)
+  2022->2023: one-sided RI p = 0.0205 | East Java +0.538 (t 19.14), other Java +0.135 (t 2.61)
+  2023->2024: one-sided RI p = 0.0187 | East Java +0.267 (t 8.32), other Java +0.121 (t 2.28)
+
+2e. Spread of raw 2022->2023 gains, regencies/cities in the decrees
+  East Java     n= 35  median 0.94  mean 0.95  share >= 0.8: 0.66
+  Other Java    n= 63  median 0.59  mean 0.56  share >= 0.8: 0.16
+  Outside Java  n=344  median 0.40  mean 0.43  share >= 0.8: 0.15
+  East Java mean 2023 over all 38 regencies/cities: 3.53 (Kepala Diskominfo Jatim, Jatim Times 9 March 2024: 3.53)

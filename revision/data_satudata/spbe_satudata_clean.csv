@@ -1,0 +1,2503 @@
+tahun,kode,nama,spbe_nilai,spbe_predikat
+2018,4063,Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif,2.03,Cukup
+2018,3021,Kementerian Pekerjaan Umum,3.85,Sangat Baik
+2018,4104,Komisi Informasi Pusat,1.23,Kurang
+2018,4044,Komisi Nasional Hak Asasi Manusia,2.05,Cukup
+2018,4100,Komisi Penyiaran Indonesia,1.21,Kurang
+2018,5106,Pemerintah Kabupaten Aceh Barat,1.5,Kurang
+2018,5112,Pemerintah Kabupaten Aceh Barat Daya,1.27,Kurang
+2018,5116,Pemerintah Kabupaten Aceh Jaya,1.72,Kurang
+2018,5105,Pemerintah Kabupaten Aceh Selatan,1.26,Kurang
+2018,5111,Pemerintah Kabupaten Aceh Singkil,1.42,Kurang
+2018,5108,Pemerintah Kabupaten Aceh Tenggara,1.47,Kurang
+2018,5103,Pemerintah Kabupaten Aceh Utara,1.36,Kurang
+2018,7705,Pemerintah Kabupaten Alor,1.89,Cukup
+2018,5703,Pemerintah Kabupaten Bangka Barat,2.31,Cukup
+2018,6703,Pemerintah Kabupaten Barito Selatan,2.65,Baik
+2018,6713,Pemerintah Kabupaten Barito Timur,1.58,Kurang
+2018,5221,Pemerintah Kabupaten Batu Bara,1.53,Kurang
+2018,5302,Pemerintah Kabupaten Bengkalis,1.81,Cukup
+2018,8002,Pemerintah Kabupaten Biak Numfor,1.37,Kurang
+2018,5110,Pemerintah Kabupaten Bireuen,1.37,Kurang
+2018,7012,Pemerintah Kabupaten Bolaang Mongondow Selatan,1.32,Kurang
+2018,7013,Pemerintah Kabupaten Bolaang Mongondow Timur,1.46,Kurang
+2018,7007,Pemerintah Kabupaten Bolaang Mongondow Utara,1.3,Kurang
+2018,8013,Pemerintah Kabupaten Boven Digoel,1.73,Kurang
+2018,8401,Pemerintah Kabupaten Bulungan,1.57,Kurang
+2018,5503,Pemerintah Kabupaten Bungo,1.15,Kurang
+2018,7402,Pemerintah Kabupaten Buton,1.63,Kurang
+2018,7414,Pemerintah Kabupaten Buton Selatan,1.07,Kurang
+2018,5207,Pemerintah Kabupaten Dairi,1.42,Kurang
+2018,7707,Pemerintah Kabupaten Flores Timur,1.04,Kurang
+2018,5113,Pemerintah Kabupaten Gayo Lues,1.37,Kurang
+2018,7105,Pemerintah Kabupaten Gorontalo Utara,1.21,Kurang
+2018,7302,Pemerintah Kabupaten Gowa,1.72,Kurang
+2018,6707,Pemerintah Kabupaten Gunung Mas,2.29,Cukup
+2018,7901,Pemerintah Kabupaten Halmahera Barat,1.91,Cukup
+2018,7902,Pemerintah Kabupaten Halmahera Tengah,1.0,Kurang
+2018,7906,Pemerintah Kabupaten Halmahera Timur,1.7,Kurang
+2018,7905,Pemerintah Kabupaten Halmahera Utara,1.0,Kurang
+2018,5305,Pemerintah Kabupaten Indragiri Hilir,1.75,Kurang
+2018,8208,Pemerintah Kabupaten Kaimana,1.37,Kurang
+2018,6701,Pemerintah Kabupaten Kapuas,2.17,Cukup
+2018,8102,Pemerintah Kabupaten Karimun,1.7,Kurang
+2018,5804,Pemerintah Kabupaten Kaur,1.0,Kurang
+2018,7008,Pemerintah Kabupaten Kep. Siau Tagulandang Biaro,1.4,Kurang
+2018,8105,Pemerintah Kabupaten Kepulauan Anambas,2.5,Cukup
+2018,7805,Pemerintah Kabupaten Kepulauan Aru,1.33,Kurang
+2018,5409,Pemerintah Kabupaten Kepulauan Mentawai,1.97,Cukup
+2018,7314,Pemerintah Kabupaten Kepulauan Selayar,1.54,Kurang
+2018,7903,Pemerintah Kabupaten Kepulauan Sula,1.48,Kurang
+2018,7804,Pemerintah Kabupaten Kepulauan Tanimbar,1.68,Kurang
+2018,7412,Pemerintah Kabupaten Kolaka Timur,1.41,Kurang
+2018,7413,Pemerintah Kabupaten Konawe Kepulauan,1.39,Kurang
+2018,7405,Pemerintah Kabupaten Konawe Selatan,1.75,Kurang
+2018,7411,Pemerintah Kabupaten Konawe Utara,1.31,Kurang
+2018,7701,Pemerintah Kabupaten Kupang,1.23,Kurang
+2018,6908,Pemerintah Kabupaten Kutai Timur,1.0,Kurang
+2018,5222,Pemerintah Kabupaten Labuhanbatu Selatan,1.72,Kurang
+2018,5904,Pemerintah Kabupaten Lampung Barat,2.45,Cukup
+2018,8104,Pemerintah Kabupaten Lingga,1.36,Kurang
+2018,7602,Pemerintah Kabupaten Lombok Tengah,2.15,Cukup
+2018,7603,Pemerintah Kabupaten Lombok Timur,1.36,Kurang
+2018,7325,Pemerintah Kabupaten Luwu Timur,1.89,Cukup
+2018,6912,Pemerintah Kabupaten Mahakam Ulu,1.4,Kurang
+2018,8305,Pemerintah Kabupaten Majene,1.0,Kurang
+2018,7721,Pemerintah Kabupaten Malaka,1.18,Kurang
+2018,7809,Pemerintah Kabupaten Maluku Barat Daya,1.54,Kurang
+2018,7801,Pemerintah Kabupaten Maluku Tengah,1.56,Kurang
+2018,7802,Pemerintah Kabupaten Maluku Tenggara,1.33,Kurang
+2018,8303,Pemerintah Kabupaten Mamasa,1.27,Kurang
+2018,8306,Pemerintah Kabupaten Mamuju Tengah,1.4,Kurang
+2018,8213,Pemerintah Kabupaten Manokwari Selatan,1.28,Kurang
+2018,8014,Pemerintah Kabupaten Mappi,1.0,Kurang
+2018,7307,Pemerintah Kabupaten Maros,1.92,Cukup
+2018,6609,Pemerintah Kabupaten Melawi,1.15,Kurang
+2018,5912,Pemerintah Kabupaten Mesuji,1.3,Kurang
+2018,8012,Pemerintah Kabupaten Mimika,1.25,Kurang
+2018,7004,Pemerintah Kabupaten Minahasa Selatan,1.25,Kurang
+2018,7212,Pemerintah Kabupaten Morowali Utara,1.47,Kurang
+2018,5806,Pemerintah Kabupaten Muko Muko,1.54,Kurang
+2018,7416,Pemerintah Kabupaten Muna Barat,1.24,Kurang
+2018,6710,Pemerintah Kabupaten Murung Raya,1.5,Kurang
+2018,5612,Pemerintah Kabupaten Musi Rawas Utara,1.3,Kurang
+2018,5115,Pemerintah Kabupaten Nagan Raya,1.64,Kurang
+2018,7709,Pemerintah Kabupaten Ngada,1.27,Kurang
+2018,5211,Pemerintah Kabupaten Nias,1.46,Kurang
+2018,5214,Pemerintah Kabupaten Nias Selatan,1.17,Kurang
+2018,5608,Pemerintah Kabupaten Ogan Komering Ulu Timur,1.16,Kurang
+2018,5220,Pemerintah Kabupaten Padang Lawas Utara,1.15,Kurang
+2018,7208,Pemerintah Kabupaten Parigi Moutong,1.95,Cukup
+2018,5306,Pemerintah Kabupaten Pelalawan,1.59,Kurang
+2018,5675,Pemerintah Kabupaten Penukal Abab Lematang Ilir,1.2,Kurang
+2018,5102,Pemerintah Kabupaten Pidie,1.38,Kurang
+2018,7103,Pemerintah Kabupaten Pohuwato,1.34,Kurang
+2018,8203,Pemerintah Kabupaten Raja Ampat,1.0,Kurang
+2018,5803,Pemerintah Kabupaten Rejang Lebong,1.66,Kurang
+2018,5308,Pemerintah Kabupaten Rokan Hilir,1.64,Kurang
+2018,7714,Pemerintah Kabupaten Rote Ndao,1.33,Kurang
+2018,7720,Pemerintah Kabupaten Sabu Raijua,1.0,Kurang
+2018,8019,Pemerintah Kabupaten Sarmi,1.0,Kurang
+2018,6610,Pemerintah Kabupaten Sekadau,1.4,Kurang
+2018,7806,Pemerintah Kabupaten Seram Bagian Barat,1.1,Kurang
+2018,7807,Pemerintah Kabupaten Seram Bagian Timur,1.33,Kurang
+2018,5218,Pemerintah Kabupaten Serdang Bedagai,2.29,Cukup
+2018,7706,Pemerintah Kabupaten Sikka,1.3,Kurang
+2018,5205,Pemerintah Kabupaten Simalungun,1.31,Kurang
+2018,7310,Pemerintah Kabupaten Sinjai,1.43,Kurang
+2018,6603,Pemerintah Kabupaten Sintang,1.56,Kurang
+2018,7719,Pemerintah Kabupaten Sumba Tengah,1.3,Kurang
+2018,7711,Pemerintah Kabupaten Sumba Timur,1.16,Kurang
+2018,8027,Pemerintah Kabupaten Supiori,1.02,Kurang
+2018,7315,Pemerintah Kabupaten Takalar,1.7,Kurang
+2018,7306,Pemerintah Kabupaten Tana Toraja,1.58,Kurang
+2018,5906,Pemerintah Kabupaten Tanggamus,1.37,Kurang
+2018,5208,Pemerintah Kabupaten Tapanuli Utara,1.34,Kurang
+2018,8205,Pemerintah Kabupaten Teluk Bintuni,1.38,Kurang
+2018,8206,Pemerintah Kabupaten Teluk Wondama,1.05,Kurang
+2018,7703,Pemerintah Kabupaten Timor Tengah Utara,1.4,Kurang
+2018,7326,Pemerintah Kabupaten Toraja Utara,1.45,Kurang
+2018,5910,Pemerintah Kabupaten Tulang Bawang Barat,1.68,Kurang
+2018,7408,Pemerintah Kabupaten Wakatobi,1.66,Kurang
+2018,5972,Pemerintah Kota Bandar Lampung,1.26,Kurang
+2018,7472,Pemerintah Kota Bau Bau,1.59,Kurang
+2018,5871,Pemerintah Kota Bengkulu,1.74,Kurang
+2018,6272,Pemerintah Kota Cilegon,3.23,Baik
+2018,5173,Pemerintah Kota Langsa,1.34,Kurang
+2018,5174,Pemerintah Kota Lhokseumawe,1.6,Kurang
+2018,7371,Pemerintah Kota Makassar,2.6,Baik
+2018,5472,Pemerintah Kota Padang Panjang,1.86,Cukup
+2018,5771,Pemerintah Kota Pangkal Pinang,1.35,Kurang
+2018,7372,Pemerintah Kota Parepare,2.13,Cukup
+2018,5274,Pemerintah Kota Pematangsiantar,2.05,Cukup
+2018,6273,Pemerintah Kota Serang,2.41,Cukup
+2018,5276,Pemerintah Kota Sibolga,1.4,Kurang
+2018,5474,Pemerintah Kota Solok,2.28,Cukup
+2018,8271,Pemerintah Kota Sorong,1.41,Kurang
+2018,5175,Pemerintah Kota Subulussalam,1.9,Cukup
+2018,8471,Pemerintah Kota Tarakan,1.32,Kurang
+2018,7971,Pemerintah Kota Ternate,1.38,Kurang
+2018,7972,Pemerintah Kota Tidore Kepulauan,1.64,Kurang
+2018,7872,Pemerintah Kota Tual,1.62,Kurang
+2018,7500,Pemerintah Provinsi Bali,1.62,Kurang
+2018,7900,Pemerintah Provinsi Maluku Utara,1.0,Kurang
+2018,8000,Pemerintah Provinsi Papua,2.24,Cukup
+2018,8200,Pemerintah Provinsi Papua Barat,1.18,Kurang
+2018,7400,Pemerintah Provinsi Sulawesi Tenggara,1.51,Kurang
+2018,7000,Pemerintah Provinsi Sulawesi Utara,1.78,Kurang
+2018,5600,Pemerintah Provinsi Sumatera Selatan,2.83,Baik
+2018,4049,Sekretariat Jenderal Komisi Yudisial,2.5,Cukup
+2018,4046,Sekretariat Jenderal Mahkamah Konstitusi,2.97,Baik
+2019,4300,Badan Amil Zakat Nasional,1.68,Kurang
+2019,4019,Badan Informasi Geospasial,3.11,Baik
+2019,4003,Badan Intelijen Negara,3.31,Baik
+2019,4011,Badan Kepegawaian Negara,2.84,Baik
+2019,4035,"Badan Meteorologi, Klimatologi, dan Geofisika",3.01,Baik
+2019,4059,Badan Nasional Pengelola Perbatasan,1.37,Kurang
+2019,4028,Badan Pengawas Tenaga Nuklir,3.71,Sangat Baik
+2019,4031,Badan Pengawasan Obat dan Makanan,3.68,Sangat Baik
+2019,4016,Badan Pusat Statistik,3.63,Sangat Baik
+2019,4010,Badan Siber dan Sandi Negara,2.9,Baik
+2019,4027,Badan Standardisasi Nasional,3.99,Sangat Baik
+2019,4604,Kantor Staf Presiden,2.32,Cukup
+2019,4002,Kejaksaan Agung,1.66,Kurang
+2019,3001,Kementerian Dalam Negeri,3.2,Baik
+2019,2120,Kementerian Desa dan Pembangunan Daerah Tertinggal,3.19,Baik
+2019,3008,Kementerian Energi dan Sumber Daya Mineral,3.8,Sangat Baik
+2019,3004,Kementerian Hukum,3.18,Baik
+2019,3010,Kementerian Kebudayaan,3.4,Baik
+2019,3015,Kementerian Kehutanan,3.61,Sangat Baik
+2019,3016,Kementerian Kelautan dan Perikanan,3.57,Sangat Baik
+2019,3013,Kementerian Ketenagakerjaan,3.29,Baik
+2019,3005,Kementerian Keuangan,4.39,Sangat Baik
+2019,3018,Kementerian Komunikasi dan Digital,3.71,Sangat Baik
+2019,1020,Kementerian Koordinator Bidang Perekonomian,3.25,Baik
+2019,3002,Kementerian Luar Negeri,3.37,Baik
+2019,3022,Kementerian Pariwisata,3.73,Sangat Baik
+2019,2050,Kementerian Pemberdayaan Perempuan dan Perlindungan Anak,3.05,Baik
+2019,2060,Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi,3.09,Baik
+2019,2000,"Kementerian Pendidikan Tinggi, Sains, dan Teknologi",3.24,Baik
+2019,3019,Kementerian Perdagangan,3.34,Baik
+2019,4017,Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional,3.23,Baik
+2019,3009,Kementerian Perhubungan,4.31,Sangat Baik
+2019,3020,Kementerian Perindustrian,2.86,Baik
+2019,3006,Kementerian Pertanian,3.34,Baik
+2019,4001,Kementerian Sekretariat Negara,3.68,Sangat Baik
+2019,4105,Komisi Kejaksaan,1.23,Kurang
+2019,4012,Lembaga Administrasi Negara,3.05,Baik
+2019,4054,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,2.95,Baik
+2019,5101,Pemerintah Kabupaten Aceh Besar,1.97,Cukup
+2019,5114,Pemerintah Kabupaten Aceh Tamiang,2.09,Cukup
+2019,5107,Pemerintah Kabupaten Aceh Tengah,1.41,Kurang
+2019,5104,Pemerintah Kabupaten Aceh Timur,2.05,Cukup
+2019,5401,Pemerintah Kabupaten Agam,2.11,Cukup
+2019,5210,Pemerintah Kabupaten Asahan,1.93,Cukup
+2019,7507,Pemerintah Kabupaten Badung,2.88,Baik
+2019,6811,Pemerintah Kabupaten Balangan,1.82,Cukup
+2019,6108,Pemerintah Kabupaten Bandung,2.85,Baik
+2019,7204,Pemerintah Kabupaten Banggai,1.72,Kurang
+2019,7207,Pemerintah Kabupaten Banggai Kepulauan,1.3,Kurang
+2019,5704,Pemerintah Kabupaten Bangka Tengah,1.88,Cukup
+2019,6508,Pemerintah Kabupaten Bangkalan,1.82,Cukup
+2019,7506,Pemerintah Kabupaten Bangli,2.17,Cukup
+2019,6418,Pemerintah Kabupaten Banjarnegara,1.93,Cukup
+2019,6301,Pemerintah Kabupaten Bantul,3.24,Baik
+2019,6511,Pemerintah Kabupaten Banyuwangi,3.22,Baik
+2019,6806,Pemerintah Kabupaten Barito Kuala,1.94,Cukup
+2019,6702,Pemerintah Kabupaten Barito Utara,1.63,Kurang
+2019,7316,Pemerintah Kabupaten Barru,1.65,Kurang
+2019,6406,Pemerintah Kabupaten Batang,3.41,Baik
+2019,5501,Pemerintah Kabupaten Batanghari,2.6,Baik
+2019,6104,Pemerintah Kabupaten Bekasi,2.17,Cukup
+2019,7702,Pemerintah Kabupaten Belu,1.56,Kurang
+2019,5117,Pemerintah Kabupaten Bener Meriah,1.8,Cukup
+2019,6607,Pemerintah Kabupaten Bengkayang,1.56,Kurang
+2019,5809,Pemerintah Kabupaten Bengkulu Tengah,1.43,Kurang
+2019,5801,Pemerintah Kabupaten Bengkulu Utara,1.82,Cukup
+2019,6904,Pemerintah Kabupaten Berau,1.29,Kurang
+2019,6521,Pemerintah Kabupaten Blitar,2.9,Baik
+2019,7102,Pemerintah Kabupaten Boalemo,1.45,Kurang
+2019,6527,Pemerintah Kabupaten Bojonegoro,2.97,Baik
+2019,7002,Pemerintah Kabupaten Bolaang Mongondow,2.14,Cukup
+2019,7407,Pemerintah Kabupaten Bombana,1.69,Kurang
+2019,7305,Pemerintah Kabupaten Bone,1.61,Kurang
+2019,6425,Pemerintah Kabupaten Boyolali,2.85,Baik
+2019,6408,Pemerintah Kabupaten Brebes,2.81,Baik
+2019,7501,Pemerintah Kabupaten Buleleng,3.7,Sangat Baik
+2019,7311,Pemerintah Kabupaten Bulukumba,2.05,Cukup
+2019,7205,Pemerintah Kabupaten Buol,1.6,Kurang
+2019,7803,Pemerintah Kabupaten Buru,1.73,Kurang
+2019,7808,Pemerintah Kabupaten Buru Selatan,1.28,Kurang
+2019,7415,Pemerintah Kabupaten Buton Tengah,1.02,Kurang
+2019,7410,Pemerintah Kabupaten Buton Utara,2.16,Cukup
+2019,6113,Pemerintah Kabupaten Cirebon,2.89,Baik
+2019,6403,Pemerintah Kabupaten Demak,3.74,Sangat Baik
+2019,5411,Pemerintah Kabupaten Dharmasraya,1.35,Kurang
+2019,7606,Pemerintah Kabupaten Dompu,1.82,Cukup
+2019,7202,Pemerintah Kabupaten Donggala,1.51,Kurang
+2019,5611,Pemerintah Kabupaten Empat Lawang,1.6,Kurang
+2019,7708,Pemerintah Kabupaten Ende,1.81,Cukup
+2019,7321,Pemerintah Kabupaten Enrekang,2.15,Cukup
+2019,8207,Pemerintah Kabupaten Fak Fak,1.47,Kurang
+2019,7101,Pemerintah Kabupaten Gorontalo,1.5,Kurang
+2019,6501,Pemerintah Kabupaten Gresik,3.14,Baik
+2019,6404,Pemerintah Kabupaten Grobogan,3.0,Baik
+2019,6303,Pemerintah Kabupaten Gunungkidul,2.92,Baik
+2019,7902,Pemerintah Kabupaten Halmahera Tengah,1.0,Kurang
+2019,7906,Pemerintah Kabupaten Halmahera Timur,1.7000000477,Kurang
+2019,6804,Pemerintah Kabupaten Hulu Sungai Selatan,2.49,Cukup
+2019,6805,Pemerintah Kabupaten Hulu Sungai Tengah,2.84,Baik
+2019,6809,Pemerintah Kabupaten Hulu Sungai Utara,1.88,Cukup
+2019,5215,Pemerintah Kabupaten Humbang Hasundutan,1.73,Kurang
+2019,5304,Pemerintah Kabupaten Indragiri Hulu,1.95,Cukup
+2019,8001,Pemerintah Kabupaten Jayapura,1.28,Kurang
+2019,7313,Pemerintah Kabupaten Jeneponto,2.16,Cukup
+2019,6504,Pemerintah Kabupaten Jombang,1.6,Kurang
+2019,5301,Pemerintah Kabupaten Kampar,2.93,Baik
+2019,6428,Pemerintah Kabupaten Karanganyar,2.99,Baik
+2019,7505,Pemerintah Kabupaten Karangasem,2.05,Cukup
+2019,6105,Pemerintah Kabupaten Karawang,3.39,Baik
+2019,5202,Pemerintah Kabupaten Karo,1.61,Kurang
+2019,6711,Pemerintah Kabupaten Katingan,1.9,Cukup
+2019,6612,Pemerintah Kabupaten Kayong Utara,1.89,Cukup
+2019,8020,Pemerintah Kabupaten Keerom,1.69,Kurang
+2019,6402,Pemerintah Kabupaten Kendal,3.76,Sangat Baik
+2019,5807,Pemerintah Kabupaten Kepahiang,2.03,Cukup
+2019,7805,Pemerintah Kabupaten Kepulauan Aru,0.0,Kurang
+2019,5313,Pemerintah Kabupaten Kepulauan Meranti,1.83,Cukup
+2019,7003,Pemerintah Kabupaten Kepulauan Sangihe,2.11,Cukup
+2019,7903,Pemerintah Kabupaten Kepulauan Sula,1.4800000191,Kurang
+2019,5505,Pemerintah Kabupaten Kerinci,1.41,Kurang
+2019,6606,Pemerintah Kabupaten Ketapang,1.73,Kurang
+2019,6424,Pemerintah Kabupaten Klaten,3.0,Baik
+2019,7404,Pemerintah Kabupaten Kolaka,2.03,Cukup
+2019,7406,Pemerintah Kabupaten Kolaka Utara,1.74,Kurang
+2019,7401,Pemerintah Kabupaten Konawe,1.73,Kurang
+2019,6808,Pemerintah Kabupaten Kotabaru,1.89,Cukup
+2019,6704,Pemerintah Kabupaten Kotawaringin Timur,1.95,Cukup
+2019,6304,Pemerintah Kabupaten Kulon Progo,2.91,Baik
+2019,6114,Pemerintah Kabupaten Kuningan,2.11,Cukup
+2019,6907,Pemerintah Kabupaten Kutai Barat,1.2,Kurang
+2019,5223,Pemerintah Kabupaten Labuhanbatu Utara,2.09,Cukup
+2019,5604,Pemerintah Kabupaten Lahat,2.03,Cukup
+2019,6708,Pemerintah Kabupaten Lamandau,2.41,Cukup
+2019,6529,Pemerintah Kabupaten Lamongan,3.4,Baik
+2019,5901,Pemerintah Kabupaten Lampung Selatan,1.41,Kurang
+2019,5902,Pemerintah Kabupaten Lampung Tengah,1.23,Kurang
+2019,5908,Pemerintah Kabupaten Lampung Timur,1.34,Kurang
+2019,5903,Pemerintah Kabupaten Lampung Utara,1.18,Kurang
+2019,6608,Pemerintah Kabupaten Landak,2.1,Cukup
+2019,5203,Pemerintah Kabupaten Langkat,2.14,Cukup
+2019,6203,Pemerintah Kabupaten Lebak,3.52,Sangat Baik
+2019,7601,Pemerintah Kabupaten Lombok Barat,2.45,Cukup
+2019,7608,Pemerintah Kabupaten Lombok Utara,1.39,Kurang
+2019,7309,Pemerintah Kabupaten Luwu,1.53,Kurang
+2019,6513,Pemerintah Kabupaten Malang,1.85,Cukup
+2019,8402,Pemerintah Kabupaten Malinau,1.49,Kurang
+2019,8302,Pemerintah Kabupaten Mamuju,1.69,Kurang
+2019,5213,Pemerintah Kabupaten Mandailing Natal,2.14,Cukup
+2019,7710,Pemerintah Kabupaten Manggarai,1.91,Cukup
+2019,7715,Pemerintah Kabupaten Manggarai Barat,2.15,Cukup
+2019,7716,Pemerintah Kabupaten Manggarai Timur,1.53,Kurang
+2019,8204,Pemerintah Kabupaten Manokwari,2.41,Cukup
+2019,8211,Pemerintah Kabupaten Maybrat,1.25,Kurang
+2019,6604,Pemerintah Kabupaten Mempawah,1.33,Kurang
+2019,5504,Pemerintah Kabupaten Merangin,1.08,Kurang
+2019,7009,Pemerintah Kabupaten Minahasa Tenggara,2.58,Cukup
+2019,7006,Pemerintah Kabupaten Minahasa Utara,1.18,Kurang
+2019,6502,Pemerintah Kabupaten Mojokerto,1.55,Kurang
+2019,7206,Pemerintah Kabupaten Morowali,1.18,Kurang
+2019,5603,Pemerintah Kabupaten Muara Enim,3.14,Baik
+2019,5508,Pemerintah Kabupaten Muaro Jambi,1.4,Kurang
+2019,7403,Pemerintah Kabupaten Muna,1.66,Kurang
+2019,5601,Pemerintah Kabupaten Musi Banyuasin,2.11,Cukup
+2019,8009,Pemerintah Kabupaten Nabire,1.51,Kurang
+2019,7718,Pemerintah Kabupaten Nagekeo,2.0,Cukup
+2019,8103,Pemerintah Kabupaten Natuna,2.71,Baik
+2019,6523,Pemerintah Kabupaten Ngawi,2.98,Baik
+2019,5224,Pemerintah Kabupaten Nias Barat,1.15,Kurang
+2019,5225,Pemerintah Kabupaten Nias Utara,1.0,Kurang
+2019,8403,Pemerintah Kabupaten Nunukan,1.53,Kurang
+2019,5610,Pemerintah Kabupaten Ogan Ilir,1.21,Kurang
+2019,5609,Pemerintah Kabupaten Ogan Komering Ulu Selatan,2.07,Cukup
+2019,6526,Pemerintah Kabupaten Pacitan,1.77,Kurang
+2019,5219,Pemerintah Kabupaten Padang Lawas,1.37,Kurang
+2019,5405,Pemerintah Kabupaten Padang Pariaman,1.41,Kurang
+2019,5216,Pemerintah Kabupaten Pakpak Bharat,3.05,Baik
+2019,6202,Pemerintah Kabupaten Pandeglang,3.07,Baik
+2019,7318,Pemerintah Kabupaten Pangkajene Dan Kepulauan,1.55,Kurang
+2019,5402,Pemerintah Kabupaten Pasaman,1.9,Cukup
+2019,5412,Pemerintah Kabupaten Pasaman Barat,1.82,Cukup
+2019,8301,Pemerintah Kabupaten Pasangkayu,1.57,Kurang
+2019,6902,Pemerintah Kabupaten Paser,1.69,Kurang
+2019,6409,Pemerintah Kabupaten Pati,3.22,Baik
+2019,6411,Pemerintah Kabupaten Pemalang,2.91,Baik
+2019,6910,Pemerintah Kabupaten Penajam Paser Utara,1.56,Kurang
+2019,5909,Pemerintah Kabupaten Pesawaran,1.22,Kurang
+2019,5913,Pemerintah Kabupaten Pesisir Barat,2.14,Cukup
+2019,5406,Pemerintah Kabupaten Pesisir Selatan,3.34,Baik
+2019,5118,Pemerintah Kabupaten Pidie Jaya,1.59,Kurang
+2019,7301,Pemerintah Kabupaten Pinrang,3.37,Baik
+2019,6525,Pemerintah Kabupaten Ponorogo,3.05,Baik
+2019,7201,Pemerintah Kabupaten Poso,1.86,Cukup
+2019,6515,Pemerintah Kabupaten Probolinggo,2.85,Baik
+2019,6706,Pemerintah Kabupaten Pulang Pisau,1.96,Cukup
+2019,7908,Pemerintah Kabupaten Pulau Taliabu,1.44,Kurang
+2019,6417,Pemerintah Kabupaten Purbalingga,3.04,Baik
+2019,6106,Pemerintah Kabupaten Purwakarta,3.14,Baik
+2019,6422,Pemerintah Kabupaten Purworejo,2.96,Baik
+2019,5307,Pemerintah Kabupaten Rokan Hulu,2.13,Cukup
+2019,6601,Pemerintah Kabupaten Sambas,1.58,Kurang
+2019,6505,Pemerintah Kabupaten Sampang,1.81,Cukup
+2019,8019,Pemerintah Kabupaten Sarmi,1.0,Kurang
+2019,5805,Pemerintah Kabupaten Seluma,1.19,Kurang
+2019,6401,Pemerintah Kabupaten Semarang,3.02,Baik
+2019,6712,Pemerintah Kabupaten Seruyan,1.63,Kurang
+2019,5309,Pemerintah Kabupaten Siak,1.61,Kurang
+2019,7317,Pemerintah Kabupaten Sidenreng Rappang,1.91,Cukup
+2019,6503,Pemerintah Kabupaten Sidoarjo,3.13,Baik
+2019,7210,Pemerintah Kabupaten Sigi,1.95,Cukup
+2019,5408,Pemerintah Kabupaten Sijunjung,2.04,Cukup
+2019,5109,Pemerintah Kabupaten Simeulue,1.0,Kurang
+2019,6510,Pemerintah Kabupaten Situbondo,3.48,Baik
+2019,6302,Pemerintah Kabupaten Sleman,3.37,Baik
+2019,5410,Pemerintah Kabupaten Solok Selatan,1.74,Kurang
+2019,7319,Pemerintah Kabupaten Soppeng,2.03,Cukup
+2019,8201,Pemerintah Kabupaten Sorong,1.87,Cukup
+2019,6107,Pemerintah Kabupaten Subang,3.01,Baik
+2019,6709,Pemerintah Kabupaten Sukamara,1.67,Kurang
+2019,6427,Pemerintah Kabupaten Sukoharjo,3.54,Sangat Baik
+2019,7712,Pemerintah Kabupaten Sumba Barat,2.0,Cukup
+2019,7717,Pemerintah Kabupaten Sumba Barat Daya,1.55,Kurang
+2019,7605,Pemerintah Kabupaten Sumbawa,2.36,Cukup
+2019,7607,Pemerintah Kabupaten Sumbawa Barat,2.23,Cukup
+2019,6507,Pemerintah Kabupaten Sumenep,1.94,Cukup
+2019,7508,Pemerintah Kabupaten Tabanan,2.82,Baik
+2019,8404,Pemerintah Kabupaten Tana Tidung,1.93,Cukup
+2019,5407,Pemerintah Kabupaten Tanah Datar,1.63,Kurang
+2019,6204,Pemerintah Kabupaten Tangerang,2.98,Baik
+2019,5502,Pemerintah Kabupaten Tanjung Jabung Barat,1.72,Kurang
+2019,5509,Pemerintah Kabupaten Tanjung Jabung Timur,1.81,Cukup
+2019,5204,Pemerintah Kabupaten Tapanuli Tengah,1.5,Kurang
+2019,6111,Pemerintah Kabupaten Tasikmalaya,1.28,Kurang
+2019,5507,Pemerintah Kabupaten Tebo,1.61,Kurang
+2019,6407,Pemerintah Kabupaten Tegal,2.82,Baik
+2019,8205,Pemerintah Kabupaten Teluk Bintuni,1.3799999952,Kurang
+2019,6420,Pemerintah Kabupaten Temanggung,2.82,Baik
+2019,7704,Pemerintah Kabupaten Timor Tengah Selatan,1.27,Kurang
+2019,5212,Pemerintah Kabupaten Toba,1.59,Kurang
+2019,7209,Pemerintah Kabupaten Tojo Una Una,1.21,Kurang
+2019,7203,Pemerintah Kabupaten Toli Toli,1.23,Kurang
+2019,6528,Pemerintah Kabupaten Tuban,2.17,Cukup
+2019,5905,Pemerintah Kabupaten Tulang Bawang,1.52,Kurang
+2019,7303,Pemerintah Kabupaten Wajo,1.26,Kurang
+2019,6421,Pemerintah Kabupaten Wonosobo,2.94,Baik
+2019,7871,Pemerintah Kota Ambon,2.72,Baik
+2019,6972,Pemerintah Kota Balikpapan,3.17,Baik
+2019,6171,Pemerintah Kota Bandung,3.72,Sangat Baik
+2019,6179,Pemerintah Kota Banjar,1.93,Cukup
+2019,6871,Pemerintah Kota Banjarmasin,3.01,Baik
+2019,6175,Pemerintah Kota Bekasi,3.43,Baik
+2019,7672,Pemerintah Kota Bima,1.31,Kurang
+2019,5273,Pemerintah Kota Binjai,2.63,Baik
+2019,7072,Pemerintah Kota Bitung,1.68,Kurang
+2019,6172,Pemerintah Kota Bogor,2.97,Baik
+2019,6177,Pemerintah Kota Cimahi,3.16,Baik
+2019,7571,Pemerintah Kota Denpasar,3.33,Baik
+2019,6176,Pemerintah Kota Depok,3.17,Baik
+2019,7171,Pemerintah Kota Gorontalo,1.95,Cukup
+2019,5278,Pemerintah Kota Gunungsitoli,1.98,Cukup
+2019,5571,Pemerintah Kota Jambi,2.85,Baik
+2019,8072,Pemerintah Kota Jayapura,1.28,Kurang
+2019,7074,Pemerintah Kota Kotamobagu,1.15,Kurang
+2019,7771,Pemerintah Kota Kupang,1.47,Kurang
+2019,5673,Pemerintah Kota Lubuk Linggau,1.97,Cukup
+2019,6578,Pemerintah Kota Madiun,2.82,Baik
+2019,6573,Pemerintah Kota Malang,2.85,Baik
+2019,7671,Pemerintah Kota Mataram,2.51,Cukup
+2019,5971,Pemerintah Kota Metro,2.17,Cukup
+2019,6572,Pemerintah Kota Mojokerto,3.22,Baik
+2019,5277,Pemerintah Kota Padang Sidempuan,1.41,Kurang
+2019,5672,Pemerintah Kota Pagar Alam,1.76,Kurang
+2019,6771,Pemerintah Kota Palangkaraya,1.75,Kurang
+2019,7373,Pemerintah Kota Palopo,2.07,Cukup
+2019,7271,Pemerintah Kota Palu,1.54,Kurang
+2019,5477,Pemerintah Kota Pariaman,2.87,Baik
+2019,6473,Pemerintah Kota Pekalongan,3.14,Baik
+2019,5371,Pemerintah Kota Pekanbaru,1.88,Cukup
+2019,6671,Pemerintah Kota Pontianak,3.06,Baik
+2019,5674,Pemerintah Kota Prabumulih,1.72,Kurang
+2019,6575,Pemerintah Kota Probolinggo,3.25,Baik
+2019,5171,Pemerintah Kota Sabang,1.44,Kurang
+2019,6472,Pemerintah Kota Salatiga,3.08,Baik
+2019,6471,Pemerintah Kota Semarang,3.3,Baik
+2019,6672,Pemerintah Kota Singkawang,1.9,Cukup
+2019,5572,Pemerintah Kota Sungai Penuh,1.79,Kurang
+2019,6571,Pemerintah Kota Surabaya,3.72,Sangat Baik
+2019,6476,Pemerintah Kota Surakarta,3.33,Baik
+2019,6271,Pemerintah Kota Tangerang,3.44,Baik
+2019,6274,Pemerintah Kota Tangerang Selatan,3.21,Baik
+2019,8172,Pemerintah Kota Tanjung Pinang,2.04,Cukup
+2019,6178,Pemerintah Kota Tasikmalaya,2.13,Cukup
+2019,7073,Pemerintah Kota Tomohon,1.65,Kurang
+2019,6371,Pemerintah Kota Yogyakarta,3.36,Baik
+2019,5100,Pemerintah Provinsi Aceh,3.0,Baik
+2019,6200,Pemerintah Provinsi Banten,1.83,Cukup
+2019,6300,Pemerintah Provinsi Daerah Istimewa Yogyakarta,3.43,Baik
+2019,6000,Pemerintah Provinsi Dki Jakarta,3.23,Baik
+2019,7100,Pemerintah Provinsi Gorontalo,3.18,Baik
+2019,5500,Pemerintah Provinsi Jambi,1.61,Kurang
+2019,6100,Pemerintah Provinsi Jawa Barat,3.12,Baik
+2019,6400,Pemerintah Provinsi Jawa Tengah,3.85,Sangat Baik
+2019,6500,Pemerintah Provinsi Jawa Timur,3.1,Baik
+2019,6800,Pemerintah Provinsi Kalimantan Selatan,3.03,Baik
+2019,6700,Pemerintah Provinsi Kalimantan Tengah,1.49,Kurang
+2019,6900,Pemerintah Provinsi Kalimantan Timur,3.04,Baik
+2019,8400,Pemerintah Provinsi Kalimantan Utara,1.78,Kurang
+2019,7800,Pemerintah Provinsi Maluku,1.91,Cukup
+2019,7600,Pemerintah Provinsi Nusa Tenggara Barat,2.77,Baik
+2019,5300,Pemerintah Provinsi Riau,3.51,Sangat Baik
+2019,8300,Pemerintah Provinsi Sulawesi Barat,1.61,Kurang
+2019,7200,Pemerintah Provinsi Sulawesi Tengah,2.05,Cukup
+2019,5400,Pemerintah Provinsi Sumatera Barat,3.1,Baik
+2019,5200,Pemerintah Provinsi Sumatera Utara,2.96,Baik
+2019,4025,Perpustakaan Nasional,3.06,Baik
+2019,4055,Pusat Pelaporan dan Analisis Transaksi Keuangan,3.3,Baik
+2019,4058,Radio Republik Indonesia,2.11,Cukup
+2019,4008,Sekretariat Jenderal Badan Pemeriksa Keuangan,3.81,Sangat Baik
+2019,4004,Sekretariat Jenderal Majelis Permusyawaratan Rakyat,2.95,Baik
+2019,4057,Televisi Republik Indonesia,2.66,Baik
+2020,4018,Arsip Nasional Republik Indonesia,3.04,Baik
+2020,4052,Badan Keamanan Laut Republik Indonesia,2.43,Cukup
+2020,4040,Badan Narkotika Nasional,2.9,Baik
+2020,4043,Badan Nasional Penanggulangan Bencana,3.24,Baik
+2020,4060,Badan Nasional Penanggulangan Terorisme,1.99,Cukup
+2020,4053,Badan Nasional Pencarian dan Pertolongan,2.97,Baik
+2020,4062,Badan Pengawas Pemilihan Umum,2.78,Baik
+2020,4023,Badan Pengawasan Keuangan dan Pembangunan,3.37,Baik
+2020,3012,Kementerian Agama,2.69,Baik
+2020,4024,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,2.6,Baik
+2020,4021,Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal,3.38,Baik
+2020,4020,Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional,2.83,Baik
+2020,3011,Kementerian Kesehatan,2.82,Baik
+2020,1030,Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan,3.07,Baik
+2020,1010,Kementerian Koordinator Bidang Politik dan Keamanan,2.57,Cukup
+2020,2010,Kementerian Koperasi,2.67,Baik
+2020,2100,Kementerian Pemuda dan Olahraga,1.88,Cukup
+2020,3003,Kementerian Pertahanan,2.74,Baik
+2020,3014,Kementerian Sosial,2.73,Baik
+2020,4047,Komisi Pemberantasan Tindak Pidana Korupsi,3.42,Baik
+2020,4032,Lembaga Ketahanan Nasional,2.78,Baik
+2020,4056,Ombudsman Republik Indonesia,3.45,Baik
+2020,6117,Pemerintah Kabupaten Bandung Barat,3.17,Baik
+2020,5701,Pemerintah Kabupaten Bangka,2.77,Baik
+2020,5705,Pemerintah Kabupaten Bangka Selatan,3.22,Baik
+2020,6801,Pemerintah Kabupaten Banjar,2.68,Baik
+2020,7312,Pemerintah Kabupaten Bantaeng,2.46,Cukup
+2020,5607,Pemerintah Kabupaten Banyuasin,2.03,Cukup
+2020,6415,Pemerintah Kabupaten Banyumas,3.09,Baik
+2020,5702,Pemerintah Kabupaten Belitung,3.07,Baik
+2020,5706,Pemerintah Kabupaten Belitung Timur,3.15,Baik
+2020,5802,Pemerintah Kabupaten Bengkulu Selatan,2.27,Cukup
+2020,8101,Pemerintah Kabupaten Bintan,2.42,Cukup
+2020,6414,Pemerintah Kabupaten Blora,2.62,Baik
+2020,6101,Pemerintah Kabupaten Bogor,3.27,Baik
+2020,6509,Pemerintah Kabupaten Bondowoso,2.74,Baik
+2020,7104,Pemerintah Kabupaten Bone Bolango,2.3,Cukup
+2020,6112,Pemerintah Kabupaten Ciamis,2.64,Baik
+2020,6103,Pemerintah Kabupaten Cianjur,3.19,Baik
+2020,6416,Pemerintah Kabupaten Cilacap,3.13,Baik
+2020,5201,Pemerintah Kabupaten Deli Serdang,2.63,Baik
+2020,6110,Pemerintah Kabupaten Garut,3.26,Baik
+2020,7504,Pemerintah Kabupaten Gianyar,3.17,Baik
+2020,6115,Pemerintah Kabupaten Indramayu,3.44,Baik
+2020,6512,Pemerintah Kabupaten Jember,2.23,Cukup
+2020,7502,Pemerintah Kabupaten Jembrana,2.66,Baik
+2020,6412,Pemerintah Kabupaten Jepara,2.85,Baik
+2020,6605,Pemerintah Kabupaten Kapuas Hulu,2.6,Baik
+2020,6423,Pemerintah Kabupaten Kebumen,3.42,Baik
+2020,6517,Pemerintah Kabupaten Kediri,3.56,Sangat Baik
+2020,7503,Pemerintah Kabupaten Klungkung,3.1,Baik
+2020,6705,Pemerintah Kabupaten Kotawaringin Barat,2.85,Baik
+2020,5312,Pemerintah Kabupaten Kuantan Singingi,2.92,Baik
+2020,6611,Pemerintah Kabupaten Kubu Raya,2.77,Baik
+2020,6410,Pemerintah Kabupaten Kudus,2.98,Baik
+2020,6901,Pemerintah Kabupaten Kutai Kartanegara,2.97,Baik
+2020,5206,Pemerintah Kabupaten Labuhanbatu,2.93,Baik
+2020,5403,Pemerintah Kabupaten Lima Puluh Kota,3.17,Baik
+2020,6516,Pemerintah Kabupaten Lumajang,3.2,Baik
+2020,7322,Pemerintah Kabupaten Luwu Utara,2.71,Baik
+2020,6522,Pemerintah Kabupaten Madiun,3.3,Baik
+2020,6419,Pemerintah Kabupaten Magelang,2.94,Baik
+2020,6524,Pemerintah Kabupaten Magetan,2.86,Baik
+2020,6116,Pemerintah Kabupaten Majalengka,2.62,Baik
+2020,5605,Pemerintah Kabupaten Musi Rawas,2.79,Baik
+2020,6519,Pemerintah Kabupaten Nganjuk,2.62,Baik
+2020,5606,Pemerintah Kabupaten Ogan Komering Ilir,3.12,Baik
+2020,5602,Pemerintah Kabupaten Ogan Komering Ulu,2.94,Baik
+2020,6506,Pemerintah Kabupaten Pamekasan,3.01,Baik
+2020,6118,Pemerintah Kabupaten Pangandaran,3.02,Baik
+2020,6514,Pemerintah Kabupaten Pasuruan,3.03,Baik
+2020,6405,Pemerintah Kabupaten Pekalongan,3.04,Baik
+2020,8304,Pemerintah Kabupaten Polewali Mandar,3.3,Baik
+2020,5911,Pemerintah Kabupaten Pringsewu,2.93,Baik
+2020,6413,Pemerintah Kabupaten Rembang,3.11,Baik
+2020,5217,Pemerintah Kabupaten Samosir,3.31,Baik
+2020,6602,Pemerintah Kabupaten Sanggau,2.03,Cukup
+2020,5506,Pemerintah Kabupaten Sarolangun,2.97,Baik
+2020,6201,Pemerintah Kabupaten Serang,2.98,Baik
+2020,5404,Pemerintah Kabupaten Solok,3.5,Sangat Baik
+2020,6426,Pemerintah Kabupaten Sragen,3.35,Baik
+2020,6102,Pemerintah Kabupaten Sukabumi,2.37,Cukup
+2020,6109,Pemerintah Kabupaten Sumedang,3.81,Sangat Baik
+2020,6807,Pemerintah Kabupaten Tabalong,2.29,Cukup
+2020,6810,Pemerintah Kabupaten Tanah Bumbu,3.0,Baik
+2020,6802,Pemerintah Kabupaten Tanah Laut,3.21,Baik
+2020,5209,Pemerintah Kabupaten Tapanuli Selatan,2.68,Baik
+2020,6803,Pemerintah Kabupaten Tapin,2.16,Cukup
+2020,6520,Pemerintah Kabupaten Trenggalek,3.2,Baik
+2020,6518,Pemerintah Kabupaten Tulungagung,2.96,Baik
+2020,5907,Pemerintah Kabupaten Way Kanan,2.05,Cukup
+2020,6429,Pemerintah Kabupaten Wonogiri,2.79,Baik
+2020,5172,Pemerintah Kota Banda Aceh,2.87,Baik
+2020,6872,Pemerintah Kota Banjarbaru,2.62,Baik
+2020,8171,Pemerintah Kota Batam,3.11,Baik
+2020,6579,Pemerintah Kota Batu,2.62,Baik
+2020,6576,Pemerintah Kota Blitar,3.31,Baik
+2020,6973,Pemerintah Kota Bontang,3.28,Baik
+2020,5471,Pemerintah Kota Bukittinggi,2.8,Baik
+2020,6174,Pemerintah Kota Cirebon,3.02,Baik
+2020,5373,Pemerintah Kota Dumai,2.25,Cukup
+2020,6577,Pemerintah Kota Kediri,3.49,Baik
+2020,7471,Pemerintah Kota Kendari,2.37,Cukup
+2020,6475,Pemerintah Kota Magelang,3.21,Baik
+2020,7071,Pemerintah Kota Manado,2.64,Baik
+2020,5271,Pemerintah Kota Medan,3.13,Baik
+2020,5475,Pemerintah Kota Padang,2.96,Baik
+2020,5671,Pemerintah Kota Palembang,3.02,Baik
+2020,6574,Pemerintah Kota Pasuruan,2.47,Cukup
+2020,5476,Pemerintah Kota Payakumbuh,2.89,Baik
+2020,6971,Pemerintah Kota Samarinda,3.28,Baik
+2020,5473,Pemerintah Kota Sawahlunto,2.88,Baik
+2020,6173,Pemerintah Kota Sukabumi,2.72,Baik
+2020,5275,Pemerintah Kota Tanjung Balai,2.39,Cukup
+2020,5272,Pemerintah Kota Tebing Tinggi,2.72,Baik
+2020,6474,Pemerintah Kota Tegal,3.0,Baik
+2020,5800,Pemerintah Provinsi Bengkulu,2.9,Baik
+2020,6600,Pemerintah Provinsi Kalimantan Barat,3.23,Baik
+2020,5700,Pemerintah Provinsi Kepulauan Bangka Belitung,3.16,Baik
+2020,8100,Pemerintah Provinsi Kepulauan Riau,2.8,Baik
+2020,5900,Pemerintah Provinsi Lampung,2.78,Baik
+2020,7700,Pemerintah Provinsi Nusa Tenggara Timur,3.26,Baik
+2020,7300,Pemerintah Provinsi Sulawesi Selatan,3.08,Baik
+2020,4050,Sekretariat Jenderal Dewan Perwakilan Daerah,2.94,Baik
+2020,4006,Sekretariat Jenderal Dewan Perwakilan Rakyat,3.34,Baik
+2020,4007,Sekretariat Jenderal Mahkamah Agung RI,2.89,Baik
+2021,4018,Arsip Nasional Republik Indonesia,3.05,Baik
+2021,4300,Badan Amil Zakat Nasional,1.4945,Kurang
+2021,4019,Badan Informasi Geospasial,2.947,Baik
+2021,4003,Badan Intelijen Negara,2.29,Cukup
+2021,4052,Badan Keamanan Laut Republik Indonesia,2.97,Baik
+2021,4011,Badan Kepegawaian Negara,2.916,Baik
+2021,4035,"Badan Meteorologi, Klimatologi, dan Geofisika",2.05,Cukup
+2021,4040,Badan Narkotika Nasional,2.21,Cukup
+2021,4043,Badan Nasional Penanggulangan Bencana,2.676,Baik
+2021,4060,Badan Nasional Penanggulangan Terorisme,1.67,Kurang
+2021,4053,Badan Nasional Pencarian dan Pertolongan,2.75,Baik
+2021,4059,Badan Nasional Pengelola Perbatasan,2.708,Baik
+2021,4062,Badan Pengawas Pemilihan Umum,1.95,Cukup
+2021,4028,Badan Pengawas Tenaga Nuklir,3.034,Baik
+2021,4023,Badan Pengawasan Keuangan dan Pembangunan,2.7065,Baik
+2021,4031,Badan Pengawasan Obat dan Makanan,2.91,Baik
+2021,4016,Badan Pusat Statistik,3.8075,Sangat Baik
+2021,4010,Badan Siber dan Sandi Negara,2.88,Baik
+2021,4027,Badan Standardisasi Nasional,3.3525,Baik
+2021,4212,Dewan Pers,1.34,Kurang
+2021,4615,Dewan Pertahanan Nasional,1.42,Kurang
+2021,4604,Kantor Staf Presiden,2.03,Cukup
+2021,4002,Kejaksaan Agung,1.3,Kurang
+2021,3012,Kementerian Agama,2.35,Cukup
+2021,4024,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,3.05,Baik
+2021,3001,Kementerian Dalam Negeri,3.17,Baik
+2021,2120,Kementerian Desa dan Pembangunan Daerah Tertinggal,2.7525,Baik
+2021,3008,Kementerian Energi dan Sumber Daya Mineral,2.99,Baik
+2021,3004,Kementerian Hukum,3.6845,Sangat Baik
+2021,4021,Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal,2.803,Baik
+2021,3010,Kementerian Kebudayaan,3.33,Baik
+2021,3015,Kementerian Kehutanan,2.62,Baik
+2021,3016,Kementerian Kelautan dan Perikanan,2.75,Baik
+2021,4020,Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional,2.81,Baik
+2021,3011,Kementerian Kesehatan,2.79,Baik
+2021,3013,Kementerian Ketenagakerjaan,2.9,Baik
+2021,3005,Kementerian Keuangan,3.7165,Sangat Baik
+2021,3018,Kementerian Komunikasi dan Digital,3.8155,Sangat Baik
+2021,1030,Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan,3.38,Baik
+2021,1020,Kementerian Koordinator Bidang Perekonomian,2.95,Baik
+2021,1010,Kementerian Koordinator Bidang Politik dan Keamanan,1.98,Cukup
+2021,2010,Kementerian Koperasi,2.99,Baik
+2021,3002,Kementerian Luar Negeri,2.873,Baik
+2021,3022,Kementerian Pariwisata,2.59,Cukup
+2021,3021,Kementerian Pekerjaan Umum,3.44,Baik
+2021,2050,Kementerian Pemberdayaan Perempuan dan Perlindungan Anak,2.916,Baik
+2021,2100,Kementerian Pemuda dan Olahraga,2.48,Cukup
+2021,2060,Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi,2.61,Baik
+2021,3019,Kementerian Perdagangan,3.4235,Baik
+2021,4017,Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional,2.56,Cukup
+2021,3009,Kementerian Perhubungan,2.84,Baik
+2021,3020,Kementerian Perindustrian,1.38,Kurang
+2021,3003,Kementerian Pertahanan,2.48,Cukup
+2021,3006,Kementerian Pertanian,3.44,Baik
+2021,4001,Kementerian Sekretariat Negara,2.882,Baik
+2021,3014,Kementerian Sosial,1.56,Kurang
+2021,4104,Komisi Informasi Pusat,2.2855,Cukup
+2021,4105,Komisi Kejaksaan,1.21,Kurang
+2021,4047,Komisi Pemberantasan Tindak Pidana Korupsi,3.424,Baik
+2021,4041,Komisi Pemilihan Umum,2.16,Cukup
+2021,4061,Komisi Pengawas Persaingan Usaha,1.18,Kurang
+2021,4100,Komisi Penyiaran Indonesia,2.21,Cukup
+2021,4012,Lembaga Administrasi Negara,3.01,Baik
+2021,4054,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,2.19,Cukup
+2021,4032,Lembaga Ketahanan Nasional,2.08,Cukup
+2021,4502,Lembaga Perlindungan Saksi dan Korban,1.42,Kurang
+2021,4504,Lembaga Sensor Film,1.41,Kurang
+2021,4056,Ombudsman Republik Indonesia,2.21,Cukup
+2021,5106,Pemerintah Kabupaten Aceh Barat,2.1,Cukup
+2021,5111,Pemerintah Kabupaten Aceh Singkil,1.9505,Cukup
+2021,5114,Pemerintah Kabupaten Aceh Tamiang,2.62,Baik
+2021,5104,Pemerintah Kabupaten Aceh Timur,2.25,Cukup
+2021,5401,Pemerintah Kabupaten Agam,2.31,Cukup
+2021,7705,Pemerintah Kabupaten Alor,1.9,Cukup
+2021,5210,Pemerintah Kabupaten Asahan,1.71,Kurang
+2021,7507,Pemerintah Kabupaten Badung,1.78,Kurang
+2021,6811,Pemerintah Kabupaten Balangan,1.77,Kurang
+2021,6108,Pemerintah Kabupaten Bandung,2.98,Baik
+2021,6117,Pemerintah Kabupaten Bandung Barat,2.85,Baik
+2021,7207,Pemerintah Kabupaten Banggai Kepulauan,1.45,Kurang
+2021,5701,Pemerintah Kabupaten Bangka,2.25,Cukup
+2021,5703,Pemerintah Kabupaten Bangka Barat,2.27,Cukup
+2021,5705,Pemerintah Kabupaten Bangka Selatan,2.88,Baik
+2021,5704,Pemerintah Kabupaten Bangka Tengah,2.76,Baik
+2021,6508,Pemerintah Kabupaten Bangkalan,1.62,Kurang
+2021,7506,Pemerintah Kabupaten Bangli,2.28,Cukup
+2021,6801,Pemerintah Kabupaten Banjar,2.43,Cukup
+2021,6418,Pemerintah Kabupaten Banjarnegara,2.42,Cukup
+2021,7312,Pemerintah Kabupaten Bantaeng,2.28,Cukup
+2021,6301,Pemerintah Kabupaten Bantul,3.6245,Sangat Baik
+2021,5607,Pemerintah Kabupaten Banyuasin,2.0,Cukup
+2021,6415,Pemerintah Kabupaten Banyumas,2.73,Baik
+2021,6511,Pemerintah Kabupaten Banyuwangi,3.5255,Sangat Baik
+2021,6806,Pemerintah Kabupaten Barito Kuala,2.33,Cukup
+2021,6703,Pemerintah Kabupaten Barito Selatan,2.28,Cukup
+2021,6713,Pemerintah Kabupaten Barito Timur,1.57,Kurang
+2021,6702,Pemerintah Kabupaten Barito Utara,1.63,Kurang
+2021,7316,Pemerintah Kabupaten Barru,2.07,Cukup
+2021,6406,Pemerintah Kabupaten Batang,3.24,Baik
+2021,5501,Pemerintah Kabupaten Batanghari,2.03,Cukup
+2021,5221,Pemerintah Kabupaten Batu Bara,1.96,Cukup
+2021,6104,Pemerintah Kabupaten Bekasi,1.6,Kurang
+2021,5702,Pemerintah Kabupaten Belitung,2.4,Cukup
+2021,5706,Pemerintah Kabupaten Belitung Timur,2.15,Cukup
+2021,5117,Pemerintah Kabupaten Bener Meriah,2.2,Cukup
+2021,6607,Pemerintah Kabupaten Bengkayang,1.76,Kurang
+2021,5802,Pemerintah Kabupaten Bengkulu Selatan,1.96,Cukup
+2021,5809,Pemerintah Kabupaten Bengkulu Tengah,1.29,Kurang
+2021,5801,Pemerintah Kabupaten Bengkulu Utara,1.44,Kurang
+2021,8002,Pemerintah Kabupaten Biak Numfor,1.0,Kurang
+2021,8101,Pemerintah Kabupaten Bintan,2.06,Cukup
+2021,5110,Pemerintah Kabupaten Bireuen,2.06,Cukup
+2021,6521,Pemerintah Kabupaten Blitar,2.76,Baik
+2021,6414,Pemerintah Kabupaten Blora,2.8,Baik
+2021,6101,Pemerintah Kabupaten Bogor,2.72,Baik
+2021,6527,Pemerintah Kabupaten Bojonegoro,2.45,Cukup
+2021,7002,Pemerintah Kabupaten Bolaang Mongondow,2.03,Cukup
+2021,7012,Pemerintah Kabupaten Bolaang Mongondow Selatan,1.83,Cukup
+2021,7007,Pemerintah Kabupaten Bolaang Mongondow Utara,2.02,Cukup
+2021,6509,Pemerintah Kabupaten Bondowoso,2.25,Cukup
+2021,7305,Pemerintah Kabupaten Bone,2.08,Cukup
+2021,7104,Pemerintah Kabupaten Bone Bolango,2.02,Cukup
+2021,6425,Pemerintah Kabupaten Boyolali,2.816,Baik
+2021,6408,Pemerintah Kabupaten Brebes,2.34,Cukup
+2021,7501,Pemerintah Kabupaten Buleleng,2.3,Cukup
+2021,7311,Pemerintah Kabupaten Bulukumba,2.03,Cukup
+2021,8401,Pemerintah Kabupaten Bulungan,2.1,Cukup
+2021,5503,Pemerintah Kabupaten Bungo,1.46,Kurang
+2021,7205,Pemerintah Kabupaten Buol,1.93,Cukup
+2021,7414,Pemerintah Kabupaten Buton Selatan,1.091,Kurang
+2021,7415,Pemerintah Kabupaten Buton Tengah,1.83,Cukup
+2021,7410,Pemerintah Kabupaten Buton Utara,1.11,Kurang
+2021,6112,Pemerintah Kabupaten Ciamis,3.32,Baik
+2021,6103,Pemerintah Kabupaten Cianjur,2.46,Cukup
+2021,6416,Pemerintah Kabupaten Cilacap,2.81,Baik
+2021,6113,Pemerintah Kabupaten Cirebon,1.91,Cukup
+2021,5207,Pemerintah Kabupaten Dairi,2.07,Cukup
+2021,5201,Pemerintah Kabupaten Deli Serdang,2.39,Cukup
+2021,6403,Pemerintah Kabupaten Demak,3.1925,Baik
+2021,5411,Pemerintah Kabupaten Dharmasraya,1.09,Kurang
+2021,7606,Pemerintah Kabupaten Dompu,1.0,Kurang
+2021,5611,Pemerintah Kabupaten Empat Lawang,2.23,Cukup
+2021,7708,Pemerintah Kabupaten Ende,1.0,Kurang
+2021,7321,Pemerintah Kabupaten Enrekang,2.34,Cukup
+2021,8207,Pemerintah Kabupaten Fak Fak,1.63,Kurang
+2021,7707,Pemerintah Kabupaten Flores Timur,1.0,Kurang
+2021,6110,Pemerintah Kabupaten Garut,3.2535,Baik
+2021,7504,Pemerintah Kabupaten Gianyar,2.7325,Baik
+2021,7101,Pemerintah Kabupaten Gorontalo,1.31,Kurang
+2021,7302,Pemerintah Kabupaten Gowa,1.473005,Kurang
+2021,6501,Pemerintah Kabupaten Gresik,3.31,Baik
+2021,6404,Pemerintah Kabupaten Grobogan,2.51,Cukup
+2021,6303,Pemerintah Kabupaten Gunungkidul,2.49,Cukup
+2021,7905,Pemerintah Kabupaten Halmahera Utara,2.02,Cukup
+2021,6805,Pemerintah Kabupaten Hulu Sungai Tengah,2.46,Cukup
+2021,5215,Pemerintah Kabupaten Humbang Hasundutan,1.5,Kurang
+2021,5304,Pemerintah Kabupaten Indragiri Hulu,1.77,Kurang
+2021,6115,Pemerintah Kabupaten Indramayu,2.57,Cukup
+2021,8001,Pemerintah Kabupaten Jayapura,1.47,Kurang
+2021,8008,Pemerintah Kabupaten Jayawijaya,1.55,Kurang
+2021,6512,Pemerintah Kabupaten Jember,1.96,Cukup
+2021,7502,Pemerintah Kabupaten Jembrana,2.83,Baik
+2021,7313,Pemerintah Kabupaten Jeneponto,1.84,Cukup
+2021,6412,Pemerintah Kabupaten Jepara,3.04,Baik
+2021,6504,Pemerintah Kabupaten Jombang,2.51,Cukup
+2021,8208,Pemerintah Kabupaten Kaimana,1.12,Kurang
+2021,5301,Pemerintah Kabupaten Kampar,1.67,Kurang
+2021,6605,Pemerintah Kabupaten Kapuas Hulu,2.37,Cukup
+2021,6428,Pemerintah Kabupaten Karanganyar,2.4,Cukup
+2021,7505,Pemerintah Kabupaten Karangasem,2.43,Cukup
+2021,6105,Pemerintah Kabupaten Karawang,3.39,Baik
+2021,5202,Pemerintah Kabupaten Karo,2.06,Cukup
+2021,6711,Pemerintah Kabupaten Katingan,2.22,Cukup
+2021,6612,Pemerintah Kabupaten Kayong Utara,2.06,Cukup
+2021,6423,Pemerintah Kabupaten Kebumen,3.05,Baik
+2021,6517,Pemerintah Kabupaten Kediri,3.12,Baik
+2021,8020,Pemerintah Kabupaten Keerom,1.09,Kurang
+2021,6402,Pemerintah Kabupaten Kendal,3.27,Baik
+2021,5807,Pemerintah Kabupaten Kepahiang,1.94,Cukup
+2021,8105,Pemerintah Kabupaten Kepulauan Anambas,2.03,Cukup
+2021,5313,Pemerintah Kabupaten Kepulauan Meranti,1.19,Kurang
+2021,7003,Pemerintah Kabupaten Kepulauan Sangihe,1.56,Kurang
+2021,7314,Pemerintah Kabupaten Kepulauan Selayar,2.05,Cukup
+2021,7005,Pemerintah Kabupaten Kepulauan Talaud,1.5,Kurang
+2021,5505,Pemerintah Kabupaten Kerinci,1.56,Kurang
+2021,6606,Pemerintah Kabupaten Ketapang,1.2,Kurang
+2021,6424,Pemerintah Kabupaten Klaten,2.736,Baik
+2021,7503,Pemerintah Kabupaten Klungkung,3.011,Baik
+2021,7404,Pemerintah Kabupaten Kolaka,2.5,Cukup
+2021,7406,Pemerintah Kabupaten Kolaka Utara,1.79,Kurang
+2021,7405,Pemerintah Kabupaten Konawe Selatan,2.52,Cukup
+2021,6808,Pemerintah Kabupaten Kotabaru,1.99,Cukup
+2021,6705,Pemerintah Kabupaten Kotawaringin Barat,2.35,Cukup
+2021,6704,Pemerintah Kabupaten Kotawaringin Timur,1.66,Kurang
+2021,5312,Pemerintah Kabupaten Kuantan Singingi,2.9615,Baik
+2021,6611,Pemerintah Kabupaten Kubu Raya,2.3,Cukup
+2021,6410,Pemerintah Kabupaten Kudus,2.53,Cukup
+2021,6304,Pemerintah Kabupaten Kulon Progo,3.225,Baik
+2021,6114,Pemerintah Kabupaten Kuningan,2.24,Cukup
+2021,7701,Pemerintah Kabupaten Kupang,1.6,Kurang
+2021,6907,Pemerintah Kabupaten Kutai Barat,1.83,Cukup
+2021,6901,Pemerintah Kabupaten Kutai Kartanegara,2.48,Cukup
+2021,6908,Pemerintah Kabupaten Kutai Timur,1.03,Kurang
+2021,5206,Pemerintah Kabupaten Labuhanbatu,2.1,Cukup
+2021,5222,Pemerintah Kabupaten Labuhanbatu Selatan,1.862,Cukup
+2021,5223,Pemerintah Kabupaten Labuhanbatu Utara,2.4695,Cukup
+2021,5604,Pemerintah Kabupaten Lahat,2.03,Cukup
+2021,6708,Pemerintah Kabupaten Lamandau,2.27,Cukup
+2021,6529,Pemerintah Kabupaten Lamongan,3.32,Baik
+2021,5904,Pemerintah Kabupaten Lampung Barat,1.91,Cukup
+2021,5902,Pemerintah Kabupaten Lampung Tengah,1.67,Kurang
+2021,5903,Pemerintah Kabupaten Lampung Utara,1.86,Cukup
+2021,6608,Pemerintah Kabupaten Landak,2.36,Cukup
+2021,5203,Pemerintah Kabupaten Langkat,2.36,Cukup
+2021,6203,Pemerintah Kabupaten Lebak,2.86,Baik
+2021,5808,Pemerintah Kabupaten Lebong,1.55,Kurang
+2021,5403,Pemerintah Kabupaten Lima Puluh Kota,2.68,Baik
+2021,7601,Pemerintah Kabupaten Lombok Barat,2.64,Baik
+2021,7602,Pemerintah Kabupaten Lombok Tengah,2.37,Cukup
+2021,7608,Pemerintah Kabupaten Lombok Utara,2.01,Cukup
+2021,6516,Pemerintah Kabupaten Lumajang,2.56,Cukup
+2021,7309,Pemerintah Kabupaten Luwu,2.29,Cukup
+2021,7322,Pemerintah Kabupaten Luwu Utara,2.68,Baik
+2021,6522,Pemerintah Kabupaten Madiun,3.2055,Baik
+2021,6419,Pemerintah Kabupaten Magelang,2.67,Baik
+2021,6524,Pemerintah Kabupaten Magetan,2.56,Cukup
+2021,6912,Pemerintah Kabupaten Mahakam Ulu,1.025,Kurang
+2021,6116,Pemerintah Kabupaten Majalengka,2.815,Baik
+2021,8305,Pemerintah Kabupaten Majene,1.52,Kurang
+2021,7721,Pemerintah Kabupaten Malaka,1.31,Kurang
+2021,6513,Pemerintah Kabupaten Malang,2.25,Cukup
+2021,7809,Pemerintah Kabupaten Maluku Barat Daya,1.79,Kurang
+2021,8302,Pemerintah Kabupaten Mamuju,1.52,Kurang
+2021,5213,Pemerintah Kabupaten Mandailing Natal,2.73,Baik
+2021,7710,Pemerintah Kabupaten Manggarai,1.55,Kurang
+2021,7715,Pemerintah Kabupaten Manggarai Barat,2.34,Cukup
+2021,7716,Pemerintah Kabupaten Manggarai Timur,1.15,Kurang
+2021,8204,Pemerintah Kabupaten Manokwari,1.51,Kurang
+2021,8213,Pemerintah Kabupaten Manokwari Selatan,1.43,Kurang
+2021,7307,Pemerintah Kabupaten Maros,2.19,Cukup
+2021,8211,Pemerintah Kabupaten Maybrat,1.0,Kurang
+2021,6604,Pemerintah Kabupaten Mempawah,2.28,Cukup
+2021,5504,Pemerintah Kabupaten Merangin,1.0,Kurang
+2021,5912,Pemerintah Kabupaten Mesuji,1.69,Kurang
+2021,7001,Pemerintah Kabupaten Minahasa,1.99,Cukup
+2021,7009,Pemerintah Kabupaten Minahasa Tenggara,2.46,Cukup
+2021,7006,Pemerintah Kabupaten Minahasa Utara,1.42,Kurang
+2021,6502,Pemerintah Kabupaten Mojokerto,2.71,Baik
+2021,7206,Pemerintah Kabupaten Morowali,1.53,Kurang
+2021,5603,Pemerintah Kabupaten Muara Enim,2.73,Baik
+2021,5508,Pemerintah Kabupaten Muaro Jambi,2.18,Cukup
+2021,5806,Pemerintah Kabupaten Muko Muko,1.74,Kurang
+2021,5601,Pemerintah Kabupaten Musi Banyuasin,2.82,Baik
+2021,5605,Pemerintah Kabupaten Musi Rawas,2.0,Cukup
+2021,5612,Pemerintah Kabupaten Musi Rawas Utara,1.09,Kurang
+2021,5115,Pemerintah Kabupaten Nagan Raya,1.76,Kurang
+2021,7718,Pemerintah Kabupaten Nagekeo,1.6,Kurang
+2021,8103,Pemerintah Kabupaten Natuna,2.24,Cukup
+2021,6519,Pemerintah Kabupaten Nganjuk,2.14,Cukup
+2021,6523,Pemerintah Kabupaten Ngawi,2.65,Baik
+2021,5610,Pemerintah Kabupaten Ogan Ilir,1.29,Kurang
+2021,5606,Pemerintah Kabupaten Ogan Komering Ilir,2.49,Cukup
+2021,5602,Pemerintah Kabupaten Ogan Komering Ulu,2.39,Cukup
+2021,5609,Pemerintah Kabupaten Ogan Komering Ulu Selatan,2.19,Cukup
+2021,6526,Pemerintah Kabupaten Pacitan,1.41,Kurang
+2021,5220,Pemerintah Kabupaten Padang Lawas Utara,1.39,Kurang
+2021,5405,Pemerintah Kabupaten Padang Pariaman,2.6,Baik
+2021,5216,Pemerintah Kabupaten Pakpak Bharat,2.69,Baik
+2021,6506,Pemerintah Kabupaten Pamekasan,2.12,Cukup
+2021,6202,Pemerintah Kabupaten Pandeglang,1.95,Cukup
+2021,6118,Pemerintah Kabupaten Pangandaran,2.38,Cukup
+2021,7318,Pemerintah Kabupaten Pangkajene Dan Kepulauan,2.11,Cukup
+2021,5402,Pemerintah Kabupaten Pasaman,1.36,Kurang
+2021,5412,Pemerintah Kabupaten Pasaman Barat,2.18,Cukup
+2021,6902,Pemerintah Kabupaten Paser,1.36,Kurang
+2021,6514,Pemerintah Kabupaten Pasuruan,2.39,Cukup
+2021,6409,Pemerintah Kabupaten Pati,2.7515095,Baik
+2021,6405,Pemerintah Kabupaten Pekalongan,2.63,Baik
+2021,5306,Pemerintah Kabupaten Pelalawan,1.3815,Kurang
+2021,6411,Pemerintah Kabupaten Pemalang,2.49,Cukup
+2021,6910,Pemerintah Kabupaten Penajam Paser Utara,2.14,Cukup
+2021,5675,Pemerintah Kabupaten Penukal Abab Lematang Ilir,1.99,Cukup
+2021,5406,Pemerintah Kabupaten Pesisir Selatan,3.34,Baik
+2021,7301,Pemerintah Kabupaten Pinrang,2.6175,Baik
+2021,8304,Pemerintah Kabupaten Polewali Mandar,2.71,Baik
+2021,6525,Pemerintah Kabupaten Ponorogo,2.59,Cukup
+2021,7201,Pemerintah Kabupaten Poso,1.97,Cukup
+2021,5911,Pemerintah Kabupaten Pringsewu,2.03,Cukup
+2021,6515,Pemerintah Kabupaten Probolinggo,2.59,Cukup
+2021,6706,Pemerintah Kabupaten Pulang Pisau,1.79,Kurang
+2021,6417,Pemerintah Kabupaten Purbalingga,2.23,Cukup
+2021,6106,Pemerintah Kabupaten Purwakarta,2.37,Cukup
+2021,6422,Pemerintah Kabupaten Purworejo,2.34,Cukup
+2021,8203,Pemerintah Kabupaten Raja Ampat,1.2225,Kurang
+2021,5803,Pemerintah Kabupaten Rejang Lebong,1.84,Cukup
+2021,6413,Pemerintah Kabupaten Rembang,2.76,Baik
+2021,5307,Pemerintah Kabupaten Rokan Hulu,1.78,Kurang
+2021,7714,Pemerintah Kabupaten Rote Ndao,1.0,Kurang
+2021,7720,Pemerintah Kabupaten Sabu Raijua,1.05,Kurang
+2021,6601,Pemerintah Kabupaten Sambas,1.69,Kurang
+2021,5217,Pemerintah Kabupaten Samosir,3.16,Baik
+2021,6505,Pemerintah Kabupaten Sampang,2.98,Baik
+2021,6602,Pemerintah Kabupaten Sanggau,2.27,Cukup
+2021,5506,Pemerintah Kabupaten Sarolangun,2.27,Cukup
+2021,6610,Pemerintah Kabupaten Sekadau,2.5,Cukup
+2021,5805,Pemerintah Kabupaten Seluma,1.41,Kurang
+2021,6401,Pemerintah Kabupaten Semarang,2.36,Cukup
+2021,7806,Pemerintah Kabupaten Seram Bagian Barat,1.6,Kurang
+2021,6201,Pemerintah Kabupaten Serang,2.64,Baik
+2021,5218,Pemerintah Kabupaten Serdang Bedagai,2.28,Cukup
+2021,5309,Pemerintah Kabupaten Siak,1.9,Cukup
+2021,7317,Pemerintah Kabupaten Sidenreng Rappang,1.79,Kurang
+2021,6503,Pemerintah Kabupaten Sidoarjo,2.37,Cukup
+2021,7210,Pemerintah Kabupaten Sigi,1.61,Kurang
+2021,5408,Pemerintah Kabupaten Sijunjung,1.88,Cukup
+2021,7706,Pemerintah Kabupaten Sikka,1.11,Kurang
+2021,5109,Pemerintah Kabupaten Simeulue,1.1645,Kurang
+2021,7310,Pemerintah Kabupaten Sinjai,2.07,Cukup
+2021,6603,Pemerintah Kabupaten Sintang,1.51,Kurang
+2021,6510,Pemerintah Kabupaten Situbondo,2.43,Cukup
+2021,6302,Pemerintah Kabupaten Sleman,2.55,Cukup
+2021,5404,Pemerintah Kabupaten Solok,2.82,Baik
+2021,5410,Pemerintah Kabupaten Solok Selatan,1.21,Kurang
+2021,7319,Pemerintah Kabupaten Soppeng,1.71,Kurang
+2021,8201,Pemerintah Kabupaten Sorong,1.87,Cukup
+2021,8202,Pemerintah Kabupaten Sorong Selatan,1.2025,Kurang
+2021,6426,Pemerintah Kabupaten Sragen,3.03,Baik
+2021,6107,Pemerintah Kabupaten Subang,2.44,Cukup
+2021,6102,Pemerintah Kabupaten Sukabumi,1.56,Kurang
+2021,6709,Pemerintah Kabupaten Sukamara,1.51,Kurang
+2021,6427,Pemerintah Kabupaten Sukoharjo,2.93,Baik
+2021,7712,Pemerintah Kabupaten Sumba Barat,1.68,Kurang
+2021,7717,Pemerintah Kabupaten Sumba Barat Daya,1.56,Kurang
+2021,7719,Pemerintah Kabupaten Sumba Tengah,1.0,Kurang
+2021,7711,Pemerintah Kabupaten Sumba Timur,1.75,Kurang
+2021,7605,Pemerintah Kabupaten Sumbawa,2.11,Cukup
+2021,7607,Pemerintah Kabupaten Sumbawa Barat,2.65,Baik
+2021,6109,Pemerintah Kabupaten Sumedang,3.52,Sangat Baik
+2021,6507,Pemerintah Kabupaten Sumenep,2.38,Cukup
+2021,6807,Pemerintah Kabupaten Tabalong,2.48,Cukup
+2021,7508,Pemerintah Kabupaten Tabanan,2.07,Cukup
+2021,8210,Pemerintah Kabupaten Tambrauw,1.8,Cukup
+2021,6810,Pemerintah Kabupaten Tanah Bumbu,2.5,Cukup
+2021,5407,Pemerintah Kabupaten Tanah Datar,2.18,Cukup
+2021,6802,Pemerintah Kabupaten Tanah Laut,2.75,Baik
+2021,6204,Pemerintah Kabupaten Tangerang,2.99,Baik
+2021,5906,Pemerintah Kabupaten Tanggamus,1.0,Kurang
+2021,5502,Pemerintah Kabupaten Tanjung Jabung Barat,1.1,Kurang
+2021,5509,Pemerintah Kabupaten Tanjung Jabung Timur,1.16,Kurang
+2021,5209,Pemerintah Kabupaten Tapanuli Selatan,2.87,Baik
+2021,5204,Pemerintah Kabupaten Tapanuli Tengah,1.52,Kurang
+2021,5208,Pemerintah Kabupaten Tapanuli Utara,2.12,Cukup
+2021,6803,Pemerintah Kabupaten Tapin,1.89,Cukup
+2021,6111,Pemerintah Kabupaten Tasikmalaya,2.05,Cukup
+2021,5507,Pemerintah Kabupaten Tebo,1.97,Cukup
+2021,6407,Pemerintah Kabupaten Tegal,2.55,Cukup
+2021,8206,Pemerintah Kabupaten Teluk Wondama,1.5325,Kurang
+2021,6420,Pemerintah Kabupaten Temanggung,2.7785,Baik
+2021,7704,Pemerintah Kabupaten Timor Tengah Selatan,2.26,Cukup
+2021,7703,Pemerintah Kabupaten Timor Tengah Utara,1.1,Kurang
+2021,5212,Pemerintah Kabupaten Toba,1.69,Kurang
+2021,6520,Pemerintah Kabupaten Trenggalek,2.58,Cukup
+2021,6528,Pemerintah Kabupaten Tuban,2.35,Cukup
+2021,5910,Pemerintah Kabupaten Tulang Bawang Barat,1.97,Cukup
+2021,6518,Pemerintah Kabupaten Tulungagung,2.39,Cukup
+2021,7303,Pemerintah Kabupaten Wajo,2.42,Cukup
+2021,5907,Pemerintah Kabupaten Way Kanan,2.1,Cukup
+2021,6429,Pemerintah Kabupaten Wonogiri,2.8,Baik
+2021,6421,Pemerintah Kabupaten Wonosobo,2.32,Cukup
+2021,7871,Pemerintah Kota Ambon,2.08,Cukup
+2021,6972,Pemerintah Kota Balikpapan,2.44,Cukup
+2021,5172,Pemerintah Kota Banda Aceh,2.62,Baik
+2021,5972,Pemerintah Kota Bandar Lampung,1.2,Kurang
+2021,6171,Pemerintah Kota Bandung,3.19,Baik
+2021,6179,Pemerintah Kota Banjar,2.72,Baik
+2021,6872,Pemerintah Kota Banjarbaru,2.11,Cukup
+2021,6871,Pemerintah Kota Banjarmasin,2.48,Cukup
+2021,8171,Pemerintah Kota Batam,2.64,Baik
+2021,6579,Pemerintah Kota Batu,2.56,Cukup
+2021,7472,Pemerintah Kota Bau Bau,1.0,Kurang
+2021,6175,Pemerintah Kota Bekasi,2.94,Baik
+2021,5871,Pemerintah Kota Bengkulu,1.68,Kurang
+2021,7672,Pemerintah Kota Bima,2.02,Cukup
+2021,5273,Pemerintah Kota Binjai,1.67,Kurang
+2021,7072,Pemerintah Kota Bitung,2.11,Cukup
+2021,6576,Pemerintah Kota Blitar,3.19,Baik
+2021,6172,Pemerintah Kota Bogor,3.11,Baik
+2021,6973,Pemerintah Kota Bontang,2.11,Cukup
+2021,5471,Pemerintah Kota Bukittinggi,2.26,Cukup
+2021,6272,Pemerintah Kota Cilegon,2.03,Cukup
+2021,6177,Pemerintah Kota Cimahi,2.75,Baik
+2021,6174,Pemerintah Kota Cirebon,2.83,Baik
+2021,7571,Pemerintah Kota Denpasar,3.19,Baik
+2021,6176,Pemerintah Kota Depok,2.99,Baik
+2021,5373,Pemerintah Kota Dumai,2.56,Cukup
+2021,7171,Pemerintah Kota Gorontalo,1.9,Cukup
+2021,5278,Pemerintah Kota Gunungsitoli,2.03,Cukup
+2021,5571,Pemerintah Kota Jambi,1.69,Kurang
+2021,8072,Pemerintah Kota Jayapura,1.74,Kurang
+2021,6577,Pemerintah Kota Kediri,3.06,Baik
+2021,7471,Pemerintah Kota Kendari,1.79,Kurang
+2021,7074,Pemerintah Kota Kotamobagu,2.41,Cukup
+2021,5173,Pemerintah Kota Langsa,1.98,Cukup
+2021,5174,Pemerintah Kota Lhokseumawe,1.535,Kurang
+2021,5673,Pemerintah Kota Lubuk Linggau,1.71,Kurang
+2021,6578,Pemerintah Kota Madiun,3.06,Baik
+2021,6475,Pemerintah Kota Magelang,2.71,Baik
+2021,7371,Pemerintah Kota Makassar,2.04,Cukup
+2021,6573,Pemerintah Kota Malang,2.73,Baik
+2021,7071,Pemerintah Kota Manado,1.84,Cukup
+2021,7671,Pemerintah Kota Mataram,2.34,Cukup
+2021,5271,Pemerintah Kota Medan,2.7595,Baik
+2021,5971,Pemerintah Kota Metro,2.14,Cukup
+2021,6572,Pemerintah Kota Mojokerto,2.92,Baik
+2021,5475,Pemerintah Kota Padang,2.47,Cukup
+2021,5472,Pemerintah Kota Padang Panjang,2.09,Cukup
+2021,5277,Pemerintah Kota Padang Sidempuan,2.06,Cukup
+2021,5672,Pemerintah Kota Pagar Alam,1.06,Kurang
+2021,6771,Pemerintah Kota Palangkaraya,2.11,Cukup
+2021,5671,Pemerintah Kota Palembang,2.657,Baik
+2021,7373,Pemerintah Kota Palopo,2.34,Cukup
+2021,7271,Pemerintah Kota Palu,1.06,Kurang
+2021,5771,Pemerintah Kota Pangkal Pinang,2.1,Cukup
+2021,7372,Pemerintah Kota Parepare,2.17,Cukup
+2021,5477,Pemerintah Kota Pariaman,2.42,Cukup
+2021,6574,Pemerintah Kota Pasuruan,1.83,Cukup
+2021,5476,Pemerintah Kota Payakumbuh,2.42,Cukup
+2021,6473,Pemerintah Kota Pekalongan,2.8215,Baik
+2021,5371,Pemerintah Kota Pekanbaru,2.17,Cukup
+2021,5274,Pemerintah Kota Pematangsiantar,1.53,Kurang
+2021,6671,Pemerintah Kota Pontianak,3.31,Baik
+2021,5674,Pemerintah Kota Prabumulih,2.56,Cukup
+2021,6575,Pemerintah Kota Probolinggo,2.59,Cukup
+2021,5171,Pemerintah Kota Sabang,1.53,Kurang
+2021,6472,Pemerintah Kota Salatiga,2.34,Cukup
+2021,6971,Pemerintah Kota Samarinda,2.46,Cukup
+2021,5473,Pemerintah Kota Sawahlunto,2.07,Cukup
+2021,6471,Pemerintah Kota Semarang,2.98,Baik
+2021,6273,Pemerintah Kota Serang,2.97,Baik
+2021,5276,Pemerintah Kota Sibolga,1.0,Kurang
+2021,6672,Pemerintah Kota Singkawang,2.6,Baik
+2021,5474,Pemerintah Kota Solok,2.34,Cukup
+2021,8271,Pemerintah Kota Sorong,1.03,Kurang
+2021,5175,Pemerintah Kota Subulussalam,1.0,Kurang
+2021,6173,Pemerintah Kota Sukabumi,2.98,Baik
+2021,5572,Pemerintah Kota Sungai Penuh,1.44,Kurang
+2021,6571,Pemerintah Kota Surabaya,3.16,Baik
+2021,6476,Pemerintah Kota Surakarta,2.75,Baik
+2021,6271,Pemerintah Kota Tangerang,3.4,Baik
+2021,6274,Pemerintah Kota Tangerang Selatan,2.48,Cukup
+2021,5275,Pemerintah Kota Tanjung Balai,2.85,Baik
+2021,8172,Pemerintah Kota Tanjung Pinang,2.29,Cukup
+2021,8471,Pemerintah Kota Tarakan,2.2,Cukup
+2021,6178,Pemerintah Kota Tasikmalaya,2.68,Baik
+2021,5272,Pemerintah Kota Tebing Tinggi,2.48,Cukup
+2021,6474,Pemerintah Kota Tegal,2.39,Cukup
+2021,7972,Pemerintah Kota Tidore Kepulauan,1.2,Kurang
+2021,7073,Pemerintah Kota Tomohon,1.67,Kurang
+2021,6371,Pemerintah Kota Yogyakarta,2.978,Baik
+2021,5100,Pemerintah Provinsi Aceh,3.19,Baik
+2021,7500,Pemerintah Provinsi Bali,3.681,Sangat Baik
+2021,6200,Pemerintah Provinsi Banten,3.15,Baik
+2021,5800,Pemerintah Provinsi Bengkulu,2.79,Baik
+2021,6300,Pemerintah Provinsi Daerah Istimewa Yogyakarta,3.49,Baik
+2021,6000,Pemerintah Provinsi Dki Jakarta,3.47,Baik
+2021,7100,Pemerintah Provinsi Gorontalo,2.51,Cukup
+2021,5500,Pemerintah Provinsi Jambi,2.21,Cukup
+2021,6100,Pemerintah Provinsi Jawa Barat,3.28,Baik
+2021,6400,Pemerintah Provinsi Jawa Tengah,2.74,Baik
+2021,6500,Pemerintah Provinsi Jawa Timur,2.83,Baik
+2021,6600,Pemerintah Provinsi Kalimantan Barat,3.26,Baik
+2021,6800,Pemerintah Provinsi Kalimantan Selatan,2.6,Baik
+2021,6700,Pemerintah Provinsi Kalimantan Tengah,1.0,Kurang
+2021,6900,Pemerintah Provinsi Kalimantan Timur,2.22,Cukup
+2021,8400,Pemerintah Provinsi Kalimantan Utara,2.38,Cukup
+2021,5700,Pemerintah Provinsi Kepulauan Bangka Belitung,2.6,Baik
+2021,8100,Pemerintah Provinsi Kepulauan Riau,1.96,Cukup
+2021,5900,Pemerintah Provinsi Lampung,2.76,Baik
+2021,7800,Pemerintah Provinsi Maluku,1.93,Cukup
+2021,7900,Pemerintah Provinsi Maluku Utara,1.0,Kurang
+2021,7600,Pemerintah Provinsi Nusa Tenggara Barat,2.94,Baik
+2021,7700,Pemerintah Provinsi Nusa Tenggara Timur,2.28,Cukup
+2021,8200,Pemerintah Provinsi Papua Barat,2.04,Cukup
+2021,5300,Pemerintah Provinsi Riau,2.55,Cukup
+2021,8300,Pemerintah Provinsi Sulawesi Barat,2.04,Cukup
+2021,7300,Pemerintah Provinsi Sulawesi Selatan,2.05,Cukup
+2021,7200,Pemerintah Provinsi Sulawesi Tengah,1.38,Kurang
+2021,7400,Pemerintah Provinsi Sulawesi Tenggara,1.05,Kurang
+2021,7000,Pemerintah Provinsi Sulawesi Utara,2.26,Cukup
+2021,5400,Pemerintah Provinsi Sumatera Barat,2.69,Baik
+2021,5600,Pemerintah Provinsi Sumatera Selatan,2.6175,Baik
+2021,5200,Pemerintah Provinsi Sumatera Utara,2.77,Baik
+2021,4025,Perpustakaan Nasional,3.4,Baik
+2021,4055,Pusat Pelaporan dan Analisis Transaksi Keuangan,2.88,Baik
+2021,4058,Radio Republik Indonesia,1.87,Cukup
+2021,4008,Sekretariat Jenderal Badan Pemeriksa Keuangan,3.07,Baik
+2021,4050,Sekretariat Jenderal Dewan Perwakilan Daerah,2.54,Cukup
+2021,4006,Sekretariat Jenderal Dewan Perwakilan Rakyat,2.84,Baik
+2021,4049,Sekretariat Jenderal Komisi Yudisial,2.21,Cukup
+2021,4007,Sekretariat Jenderal Mahkamah Agung RI,2.49,Cukup
+2021,4046,Sekretariat Jenderal Mahkamah Konstitusi,1.7,Kurang
+2021,4004,Sekretariat Jenderal Majelis Permusyawaratan Rakyat,2.06,Cukup
+2021,4057,Televisi Republik Indonesia,1.87,Cukup
+2022,4018,Arsip Nasional Republik Indonesia,2.7425,Baik
+2022,4003,Badan Intelijen Negara,3.133,Baik
+2022,4052,Badan Keamanan Laut Republik Indonesia,2.7095,Baik
+2022,4035,"Badan Meteorologi, Klimatologi, dan Geofisika",2.687,Baik
+2022,4040,Badan Narkotika Nasional,2.172,Cukup
+2022,4060,Badan Nasional Penanggulangan Terorisme,1.998,Cukup
+2022,4053,Badan Nasional Pencarian dan Pertolongan,2.8495,Baik
+2022,4062,Badan Pengawas Pemilihan Umum,1.8815,Cukup
+2022,4031,Badan Pengawasan Obat dan Makanan,3.116,Baik
+2022,4010,Badan Siber dan Sandi Negara,2.866,Baik
+2022,4212,Dewan Pers,1.4205,Kurang
+2022,4615,Dewan Pertahanan Nasional,2.3235,Cukup
+2022,4604,Kantor Staf Presiden,2.442,Cukup
+2022,4002,Kejaksaan Agung,2.175,Cukup
+2022,3012,Kementerian Agama,2.2575,Cukup
+2022,4024,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,3.5535,Sangat Baik
+2022,3001,Kementerian Dalam Negeri,3.629,Sangat Baik
+2022,3008,Kementerian Energi dan Sumber Daya Mineral,3.5125,Sangat Baik
+2022,3010,Kementerian Kebudayaan,3.8565,Sangat Baik
+2022,3015,Kementerian Kehutanan,2.7315,Baik
+2022,3016,Kementerian Kelautan dan Perikanan,3.3025,Baik
+2022,4020,Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional,2.959,Baik
+2022,3011,Kementerian Kesehatan,2.9425,Baik
+2022,3013,Kementerian Ketenagakerjaan,2.8415,Baik
+2022,1030,Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan,2.925,Baik
+2022,1020,Kementerian Koordinator Bidang Perekonomian,2.6025,Baik
+2022,1010,Kementerian Koordinator Bidang Politik dan Keamanan,2.9245,Baik
+2022,2010,Kementerian Koperasi,2.9015,Baik
+2022,3022,Kementerian Pariwisata,3.4155,Baik
+2022,3021,Kementerian Pekerjaan Umum,3.174,Baik
+2022,2100,Kementerian Pemuda dan Olahraga,3.3195,Baik
+2022,2060,Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi,3.009,Baik
+2022,2000,"Kementerian Pendidikan Tinggi, Sains, dan Teknologi",3.426,Baik
+2022,4017,Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional,3.6155,Sangat Baik
+2022,3009,Kementerian Perhubungan,3.3295,Baik
+2022,3020,Kementerian Perindustrian,2.8705,Baik
+2022,3003,Kementerian Pertahanan,2.615,Baik
+2022,3006,Kementerian Pertanian,3.7525,Sangat Baik
+2022,3014,Kementerian Sosial,2.2835,Cukup
+2022,4105,Komisi Kejaksaan,1.081,Kurang
+2022,4044,Komisi Nasional Hak Asasi Manusia,2.4175,Cukup
+2022,4041,Komisi Pemilihan Umum,2.731,Baik
+2022,4061,Komisi Pengawas Persaingan Usaha,1.3875,Kurang
+2022,4100,Komisi Penyiaran Indonesia,2.335,Cukup
+2022,4012,Lembaga Administrasi Negara,3.571,Sangat Baik
+2022,4054,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,3.2115,Baik
+2022,4032,Lembaga Ketahanan Nasional,2.574,Cukup
+2022,4502,Lembaga Perlindungan Saksi dan Korban,1.7085,Kurang
+2022,4504,Lembaga Sensor Film,2.142,Cukup
+2022,4056,Ombudsman Republik Indonesia,3.012,Baik
+2022,5106,Pemerintah Kabupaten Aceh Barat,2.633,Baik
+2022,5112,Pemerintah Kabupaten Aceh Barat Daya,1.617,Kurang
+2022,5101,Pemerintah Kabupaten Aceh Besar,1.85,Cukup
+2022,5116,Pemerintah Kabupaten Aceh Jaya,2.011,Cukup
+2022,5105,Pemerintah Kabupaten Aceh Selatan,1.4675,Kurang
+2022,5114,Pemerintah Kabupaten Aceh Tamiang,2.6155,Baik
+2022,5107,Pemerintah Kabupaten Aceh Tengah,1.129,Kurang
+2022,5108,Pemerintah Kabupaten Aceh Tenggara,1.6475,Kurang
+2022,5104,Pemerintah Kabupaten Aceh Timur,2.2905,Cukup
+2022,5103,Pemerintah Kabupaten Aceh Utara,1.6175,Kurang
+2022,5401,Pemerintah Kabupaten Agam,2.379,Cukup
+2022,7705,Pemerintah Kabupaten Alor,1.811,Cukup
+2022,5210,Pemerintah Kabupaten Asahan,1.486,Kurang
+2022,7507,Pemerintah Kabupaten Badung,2.475,Cukup
+2022,6811,Pemerintah Kabupaten Balangan,2.4385,Cukup
+2022,6108,Pemerintah Kabupaten Bandung,2.815,Baik
+2022,6117,Pemerintah Kabupaten Bandung Barat,2.6515,Baik
+2022,7204,Pemerintah Kabupaten Banggai,2.0725,Cukup
+2022,7207,Pemerintah Kabupaten Banggai Kepulauan,2.0375,Cukup
+2022,7211,Pemerintah Kabupaten Banggai Laut,1.221,Kurang
+2022,5701,Pemerintah Kabupaten Bangka,1.851,Cukup
+2022,5703,Pemerintah Kabupaten Bangka Barat,2.3045,Cukup
+2022,5705,Pemerintah Kabupaten Bangka Selatan,3.007,Baik
+2022,5704,Pemerintah Kabupaten Bangka Tengah,2.795,Baik
+2022,6508,Pemerintah Kabupaten Bangkalan,1.885,Cukup
+2022,7506,Pemerintah Kabupaten Bangli,2.2785,Cukup
+2022,6801,Pemerintah Kabupaten Banjar,2.5585,Cukup
+2022,6418,Pemerintah Kabupaten Banjarnegara,2.8585,Baik
+2022,7312,Pemerintah Kabupaten Bantaeng,2.2865,Cukup
+2022,5607,Pemerintah Kabupaten Banyuasin,1.8625,Cukup
+2022,6415,Pemerintah Kabupaten Banyumas,2.6,Baik
+2022,6806,Pemerintah Kabupaten Barito Kuala,2.5925,Cukup
+2022,6703,Pemerintah Kabupaten Barito Selatan,2.369,Cukup
+2022,6713,Pemerintah Kabupaten Barito Timur,1.7075,Kurang
+2022,6702,Pemerintah Kabupaten Barito Utara,1.4175,Kurang
+2022,7316,Pemerintah Kabupaten Barru,2.058,Cukup
+2022,6406,Pemerintah Kabupaten Batang,2.8525,Baik
+2022,5501,Pemerintah Kabupaten Batanghari,3.0425,Baik
+2022,5221,Pemerintah Kabupaten Batu Bara,2.1795,Cukup
+2022,6104,Pemerintah Kabupaten Bekasi,1.711,Kurang
+2022,5702,Pemerintah Kabupaten Belitung,3.0195,Baik
+2022,5706,Pemerintah Kabupaten Belitung Timur,2.695,Baik
+2022,7702,Pemerintah Kabupaten Belu,1.9175,Cukup
+2022,5117,Pemerintah Kabupaten Bener Meriah,2.601,Baik
+2022,5302,Pemerintah Kabupaten Bengkalis,2.2105,Cukup
+2022,6607,Pemerintah Kabupaten Bengkayang,1.8675,Cukup
+2022,5802,Pemerintah Kabupaten Bengkulu Selatan,2.3095,Cukup
+2022,5809,Pemerintah Kabupaten Bengkulu Tengah,2.338,Cukup
+2022,5801,Pemerintah Kabupaten Bengkulu Utara,2.1735,Cukup
+2022,6904,Pemerintah Kabupaten Berau,1.9745,Cukup
+2022,7604,Pemerintah Kabupaten Bima,1.3625,Kurang
+2022,8101,Pemerintah Kabupaten Bintan,2.102,Cukup
+2022,5110,Pemerintah Kabupaten Bireuen,2.1035,Cukup
+2022,6521,Pemerintah Kabupaten Blitar,2.608,Baik
+2022,6414,Pemerintah Kabupaten Blora,2.356,Cukup
+2022,7102,Pemerintah Kabupaten Boalemo,2.0205,Cukup
+2022,6101,Pemerintah Kabupaten Bogor,3.3325,Baik
+2022,6527,Pemerintah Kabupaten Bojonegoro,2.6455,Baik
+2022,7002,Pemerintah Kabupaten Bolaang Mongondow,2.7415,Baik
+2022,7012,Pemerintah Kabupaten Bolaang Mongondow Selatan,2.146,Cukup
+2022,7013,Pemerintah Kabupaten Bolaang Mongondow Timur,2.0405,Cukup
+2022,7007,Pemerintah Kabupaten Bolaang Mongondow Utara,2.038,Cukup
+2022,7407,Pemerintah Kabupaten Bombana,2.0755,Cukup
+2022,6509,Pemerintah Kabupaten Bondowoso,2.2295,Cukup
+2022,7305,Pemerintah Kabupaten Bone,2.106,Cukup
+2022,7104,Pemerintah Kabupaten Bone Bolango,2.295,Cukup
+2022,8013,Pemerintah Kabupaten Boven Digoel,1.344,Kurang
+2022,6408,Pemerintah Kabupaten Brebes,2.4045,Cukup
+2022,7501,Pemerintah Kabupaten Buleleng,3.0315,Baik
+2022,7311,Pemerintah Kabupaten Bulukumba,1.812,Cukup
+2022,8401,Pemerintah Kabupaten Bulungan,2.3185,Cukup
+2022,5503,Pemerintah Kabupaten Bungo,1.496,Kurang
+2022,7205,Pemerintah Kabupaten Buol,2.082,Cukup
+2022,7803,Pemerintah Kabupaten Buru,1.3375,Kurang
+2022,7808,Pemerintah Kabupaten Buru Selatan,1.14,Kurang
+2022,7402,Pemerintah Kabupaten Buton,1.6505,Kurang
+2022,7415,Pemerintah Kabupaten Buton Tengah,2.4955,Cukup
+2022,7410,Pemerintah Kabupaten Buton Utara,2.02,Cukup
+2022,6112,Pemerintah Kabupaten Ciamis,2.637,Baik
+2022,6103,Pemerintah Kabupaten Cianjur,2.3675,Cukup
+2022,6416,Pemerintah Kabupaten Cilacap,2.869,Baik
+2022,6113,Pemerintah Kabupaten Cirebon,2.661,Baik
+2022,5207,Pemerintah Kabupaten Dairi,2.0495,Cukup
+2022,5201,Pemerintah Kabupaten Deli Serdang,3.316,Baik
+2022,5411,Pemerintah Kabupaten Dharmasraya,2.408,Cukup
+2022,7606,Pemerintah Kabupaten Dompu,1.2,Kurang
+2022,7202,Pemerintah Kabupaten Donggala,1.3765,Kurang
+2022,5611,Pemerintah Kabupaten Empat Lawang,1.859,Cukup
+2022,7321,Pemerintah Kabupaten Enrekang,2.648,Baik
+2022,8207,Pemerintah Kabupaten Fak Fak,1.533,Kurang
+2022,7707,Pemerintah Kabupaten Flores Timur,1.5205,Kurang
+2022,5113,Pemerintah Kabupaten Gayo Lues,1.6235,Kurang
+2022,7101,Pemerintah Kabupaten Gorontalo,2.0315,Cukup
+2022,7105,Pemerintah Kabupaten Gorontalo Utara,1.545,Kurang
+2022,6501,Pemerintah Kabupaten Gresik,3.266,Baik
+2022,6404,Pemerintah Kabupaten Grobogan,3.3675,Baik
+2022,6707,Pemerintah Kabupaten Gunung Mas,1.986,Cukup
+2022,6303,Pemerintah Kabupaten Gunungkidul,2.6165,Baik
+2022,7901,Pemerintah Kabupaten Halmahera Barat,1.3025,Kurang
+2022,7904,Pemerintah Kabupaten Halmahera Selatan,1.7225,Kurang
+2022,7905,Pemerintah Kabupaten Halmahera Utara,2.3305,Cukup
+2022,6804,Pemerintah Kabupaten Hulu Sungai Selatan,2.349,Cukup
+2022,6805,Pemerintah Kabupaten Hulu Sungai Tengah,2.685,Baik
+2022,6809,Pemerintah Kabupaten Hulu Sungai Utara,1.755,Kurang
+2022,5215,Pemerintah Kabupaten Humbang Hasundutan,1.8385,Cukup
+2022,5305,Pemerintah Kabupaten Indragiri Hilir,2.127,Cukup
+2022,5304,Pemerintah Kabupaten Indragiri Hulu,2.236,Cukup
+2022,6115,Pemerintah Kabupaten Indramayu,3.0905,Baik
+2022,8037,Pemerintah Kabupaten Intan Jaya,1.055,Kurang
+2022,8001,Pemerintah Kabupaten Jayapura,2.6085,Baik
+2022,8008,Pemerintah Kabupaten Jayawijaya,1.5145,Kurang
+2022,6512,Pemerintah Kabupaten Jember,1.986,Cukup
+2022,7502,Pemerintah Kabupaten Jembrana,2.7625,Baik
+2022,7313,Pemerintah Kabupaten Jeneponto,2.156,Cukup
+2022,6412,Pemerintah Kabupaten Jepara,3.1415,Baik
+2022,6504,Pemerintah Kabupaten Jombang,2.9595,Baik
+2022,8208,Pemerintah Kabupaten Kaimana,1.155,Kurang
+2022,5301,Pemerintah Kabupaten Kampar,2.222,Cukup
+2022,6701,Pemerintah Kabupaten Kapuas,1.8305,Cukup
+2022,6605,Pemerintah Kabupaten Kapuas Hulu,2.7595,Baik
+2022,6428,Pemerintah Kabupaten Karanganyar,3.3195,Baik
+2022,7505,Pemerintah Kabupaten Karangasem,2.1615,Cukup
+2022,6105,Pemerintah Kabupaten Karawang,3.0785,Baik
+2022,8102,Pemerintah Kabupaten Karimun,1.5835,Kurang
+2022,5202,Pemerintah Kabupaten Karo,2.418,Cukup
+2022,6711,Pemerintah Kabupaten Katingan,2.251,Cukup
+2022,5804,Pemerintah Kabupaten Kaur,1.272,Kurang
+2022,6612,Pemerintah Kabupaten Kayong Utara,1.879,Cukup
+2022,6423,Pemerintah Kabupaten Kebumen,3.4415,Baik
+2022,6517,Pemerintah Kabupaten Kediri,2.611,Baik
+2022,8020,Pemerintah Kabupaten Keerom,1.3925,Kurang
+2022,6402,Pemerintah Kabupaten Kendal,2.925,Baik
+2022,7008,Pemerintah Kabupaten Kep. Siau Tagulandang Biaro,1.898,Cukup
+2022,5807,Pemerintah Kabupaten Kepahiang,2.1325,Cukup
+2022,8105,Pemerintah Kabupaten Kepulauan Anambas,1.852,Cukup
+2022,5409,Pemerintah Kabupaten Kepulauan Mentawai,1.23,Kurang
+2022,5313,Pemerintah Kabupaten Kepulauan Meranti,2.1165,Cukup
+2022,7003,Pemerintah Kabupaten Kepulauan Sangihe,1.676,Kurang
+2022,7314,Pemerintah Kabupaten Kepulauan Selayar,1.8305,Cukup
+2022,7005,Pemerintah Kabupaten Kepulauan Talaud,2.0915,Cukup
+2022,7804,Pemerintah Kabupaten Kepulauan Tanimbar,2.015,Cukup
+2022,5505,Pemerintah Kabupaten Kerinci,1.515,Kurang
+2022,6606,Pemerintah Kabupaten Ketapang,1.9105,Cukup
+2022,7404,Pemerintah Kabupaten Kolaka,3.1455,Baik
+2022,7412,Pemerintah Kabupaten Kolaka Timur,1.3285,Kurang
+2022,7406,Pemerintah Kabupaten Kolaka Utara,1.865,Cukup
+2022,7401,Pemerintah Kabupaten Konawe,1.701,Kurang
+2022,7413,Pemerintah Kabupaten Konawe Kepulauan,1.94,Cukup
+2022,7405,Pemerintah Kabupaten Konawe Selatan,2.01,Cukup
+2022,7411,Pemerintah Kabupaten Konawe Utara,1.61,Kurang
+2022,6808,Pemerintah Kabupaten Kotabaru,2.038,Cukup
+2022,6705,Pemerintah Kabupaten Kotawaringin Barat,2.15,Cukup
+2022,6704,Pemerintah Kabupaten Kotawaringin Timur,2.3775,Cukup
+2022,6611,Pemerintah Kabupaten Kubu Raya,2.339,Cukup
+2022,6410,Pemerintah Kabupaten Kudus,3.3845,Baik
+2022,6114,Pemerintah Kabupaten Kuningan,2.881,Baik
+2022,7701,Pemerintah Kabupaten Kupang,1.8485,Cukup
+2022,6907,Pemerintah Kabupaten Kutai Barat,1.814,Cukup
+2022,6901,Pemerintah Kabupaten Kutai Kartanegara,1.9415,Cukup
+2022,6908,Pemerintah Kabupaten Kutai Timur,2.7925,Baik
+2022,5206,Pemerintah Kabupaten Labuhanbatu,1.852,Cukup
+2022,5604,Pemerintah Kabupaten Lahat,2.138,Cukup
+2022,6708,Pemerintah Kabupaten Lamandau,2.1495,Cukup
+2022,6529,Pemerintah Kabupaten Lamongan,2.817,Baik
+2022,5904,Pemerintah Kabupaten Lampung Barat,2.2605,Cukup
+2022,5901,Pemerintah Kabupaten Lampung Selatan,1.703,Kurang
+2022,5902,Pemerintah Kabupaten Lampung Tengah,2.1005,Cukup
+2022,5908,Pemerintah Kabupaten Lampung Timur,1.8955,Cukup
+2022,5903,Pemerintah Kabupaten Lampung Utara,2.425,Cukup
+2022,6608,Pemerintah Kabupaten Landak,2.1325,Cukup
+2022,5203,Pemerintah Kabupaten Langkat,3.016,Baik
+2022,8030,Pemerintah Kabupaten Lanny Jaya,1.055,Kurang
+2022,6203,Pemerintah Kabupaten Lebak,2.6255,Baik
+2022,5808,Pemerintah Kabupaten Lebong,1.5505,Kurang
+2022,7713,Pemerintah Kabupaten Lembata,1.6735,Kurang
+2022,5403,Pemerintah Kabupaten Lima Puluh Kota,3.287,Baik
+2022,8104,Pemerintah Kabupaten Lingga,1.9665,Cukup
+2022,7601,Pemerintah Kabupaten Lombok Barat,2.6235,Baik
+2022,7602,Pemerintah Kabupaten Lombok Tengah,2.0825,Cukup
+2022,7603,Pemerintah Kabupaten Lombok Timur,1.9105,Cukup
+2022,7608,Pemerintah Kabupaten Lombok Utara,2.3995,Cukup
+2022,6516,Pemerintah Kabupaten Lumajang,2.5955,Cukup
+2022,7309,Pemerintah Kabupaten Luwu,2.2635,Cukup
+2022,7325,Pemerintah Kabupaten Luwu Timur,2.4185,Cukup
+2022,7322,Pemerintah Kabupaten Luwu Utara,2.933,Baik
+2022,6419,Pemerintah Kabupaten Magelang,3.127,Baik
+2022,6524,Pemerintah Kabupaten Magetan,2.2715,Cukup
+2022,8305,Pemerintah Kabupaten Majene,2.5535,Cukup
+2022,7721,Pemerintah Kabupaten Malaka,1.992,Cukup
+2022,6513,Pemerintah Kabupaten Malang,2.221,Cukup
+2022,8402,Pemerintah Kabupaten Malinau,2.0415,Cukup
+2022,7809,Pemerintah Kabupaten Maluku Barat Daya,1.8435,Cukup
+2022,7801,Pemerintah Kabupaten Maluku Tengah,1.146,Kurang
+2022,7802,Pemerintah Kabupaten Maluku Tenggara,1.916,Cukup
+2022,8303,Pemerintah Kabupaten Mamasa,1.0,Kurang
+2022,8029,Pemerintah Kabupaten Mamberamo Tengah,1.4225,Kurang
+2022,8302,Pemerintah Kabupaten Mamuju,1.8985,Cukup
+2022,8306,Pemerintah Kabupaten Mamuju Tengah,1.8295,Cukup
+2022,5213,Pemerintah Kabupaten Mandailing Natal,2.578,Cukup
+2022,7710,Pemerintah Kabupaten Manggarai,1.7585,Kurang
+2022,7715,Pemerintah Kabupaten Manggarai Barat,3.0145,Baik
+2022,7716,Pemerintah Kabupaten Manggarai Timur,2.4575,Cukup
+2022,8204,Pemerintah Kabupaten Manokwari,1.604,Kurang
+2022,8213,Pemerintah Kabupaten Manokwari Selatan,1.3875,Kurang
+2022,8014,Pemerintah Kabupaten Mappi,1.5925,Kurang
+2022,7307,Pemerintah Kabupaten Maros,2.0425,Cukup
+2022,6609,Pemerintah Kabupaten Melawi,1.2685,Kurang
+2022,6604,Pemerintah Kabupaten Mempawah,2.6055,Baik
+2022,5504,Pemerintah Kabupaten Merangin,1.5555,Kurang
+2022,8007,Pemerintah Kabupaten Merauke,1.055,Kurang
+2022,5912,Pemerintah Kabupaten Mesuji,2.5875,Cukup
+2022,8012,Pemerintah Kabupaten Mimika,1.8275,Cukup
+2022,7001,Pemerintah Kabupaten Minahasa,1.8045,Cukup
+2022,7004,Pemerintah Kabupaten Minahasa Selatan,1.635,Kurang
+2022,7009,Pemerintah Kabupaten Minahasa Tenggara,2.2205,Cukup
+2022,7006,Pemerintah Kabupaten Minahasa Utara,1.5135,Kurang
+2022,6502,Pemerintah Kabupaten Mojokerto,2.7345,Baik
+2022,7206,Pemerintah Kabupaten Morowali,1.9665,Cukup
+2022,7212,Pemerintah Kabupaten Morowali Utara,1.665,Kurang
+2022,5603,Pemerintah Kabupaten Muara Enim,2.912,Baik
+2022,5508,Pemerintah Kabupaten Muaro Jambi,1.9185,Cukup
+2022,5806,Pemerintah Kabupaten Muko Muko,2.0355,Cukup
+2022,7403,Pemerintah Kabupaten Muna,1.3775,Kurang
+2022,7416,Pemerintah Kabupaten Muna Barat,1.5325,Kurang
+2022,6710,Pemerintah Kabupaten Murung Raya,1.769,Kurang
+2022,5601,Pemerintah Kabupaten Musi Banyuasin,2.804,Baik
+2022,5605,Pemerintah Kabupaten Musi Rawas,1.9215,Cukup
+2022,5612,Pemerintah Kabupaten Musi Rawas Utara,1.5275,Kurang
+2022,8009,Pemerintah Kabupaten Nabire,1.4605,Kurang
+2022,5115,Pemerintah Kabupaten Nagan Raya,2.2035,Cukup
+2022,7718,Pemerintah Kabupaten Nagekeo,1.14,Kurang
+2022,8103,Pemerintah Kabupaten Natuna,2.4965,Cukup
+2022,7709,Pemerintah Kabupaten Ngada,1.3125,Kurang
+2022,6519,Pemerintah Kabupaten Nganjuk,2.182,Cukup
+2022,5211,Pemerintah Kabupaten Nias,2.024,Cukup
+2022,5224,Pemerintah Kabupaten Nias Barat,1.7925,Kurang
+2022,5214,Pemerintah Kabupaten Nias Selatan,1.37,Kurang
+2022,5225,Pemerintah Kabupaten Nias Utara,1.48,Kurang
+2022,8403,Pemerintah Kabupaten Nunukan,2.354,Cukup
+2022,5610,Pemerintah Kabupaten Ogan Ilir,2.5175,Cukup
+2022,5606,Pemerintah Kabupaten Ogan Komering Ilir,2.385,Cukup
+2022,5602,Pemerintah Kabupaten Ogan Komering Ulu,2.671,Baik
+2022,5609,Pemerintah Kabupaten Ogan Komering Ulu Selatan,1.9295,Cukup
+2022,5608,Pemerintah Kabupaten Ogan Komering Ulu Timur,2.245,Cukup
+2022,6526,Pemerintah Kabupaten Pacitan,2.3095,Cukup
+2022,5219,Pemerintah Kabupaten Padang Lawas,1.717,Kurang
+2022,5220,Pemerintah Kabupaten Padang Lawas Utara,1.91,Cukup
+2022,5405,Pemerintah Kabupaten Padang Pariaman,2.6015,Baik
+2022,5216,Pemerintah Kabupaten Pakpak Bharat,2.398,Cukup
+2022,6506,Pemerintah Kabupaten Pamekasan,2.104,Cukup
+2022,6202,Pemerintah Kabupaten Pandeglang,2.469,Cukup
+2022,6118,Pemerintah Kabupaten Pangandaran,2.821,Baik
+2022,7318,Pemerintah Kabupaten Pangkajene Dan Kepulauan,2.1195,Cukup
+2022,7208,Pemerintah Kabupaten Parigi Moutong,1.5075,Kurang
+2022,5402,Pemerintah Kabupaten Pasaman,1.907,Cukup
+2022,5412,Pemerintah Kabupaten Pasaman Barat,2.3605,Cukup
+2022,8301,Pemerintah Kabupaten Pasangkayu,1.085,Kurang
+2022,6902,Pemerintah Kabupaten Paser,2.1265,Cukup
+2022,6514,Pemerintah Kabupaten Pasuruan,2.0405,Cukup
+2022,8017,Pemerintah Kabupaten Pegunungan Bintang,1.0,Kurang
+2022,6405,Pemerintah Kabupaten Pekalongan,2.619,Baik
+2022,6411,Pemerintah Kabupaten Pemalang,2.231,Cukup
+2022,6910,Pemerintah Kabupaten Penajam Paser Utara,1.82,Cukup
+2022,5675,Pemerintah Kabupaten Penukal Abab Lematang Ilir,1.8315,Cukup
+2022,5909,Pemerintah Kabupaten Pesawaran,1.9515,Cukup
+2022,5913,Pemerintah Kabupaten Pesisir Barat,1.937,Cukup
+2022,5406,Pemerintah Kabupaten Pesisir Selatan,3.4765,Baik
+2022,5102,Pemerintah Kabupaten Pidie,2.025,Cukup
+2022,5118,Pemerintah Kabupaten Pidie Jaya,1.5425,Kurang
+2022,7103,Pemerintah Kabupaten Pohuwato,2.055,Cukup
+2022,8304,Pemerintah Kabupaten Polewali Mandar,3.5845,Sangat Baik
+2022,6525,Pemerintah Kabupaten Ponorogo,2.3195,Cukup
+2022,7201,Pemerintah Kabupaten Poso,1.8135,Cukup
+2022,5911,Pemerintah Kabupaten Pringsewu,1.998,Cukup
+2022,6515,Pemerintah Kabupaten Probolinggo,2.416,Cukup
+2022,6706,Pemerintah Kabupaten Pulang Pisau,1.635,Kurang
+2022,7907,Pemerintah Kabupaten Pulau Morotai,1.415,Kurang
+2022,7908,Pemerintah Kabupaten Pulau Taliabu,1.5525,Kurang
+2022,8010,Pemerintah Kabupaten Puncak Jaya,1.6075,Kurang
+2022,6417,Pemerintah Kabupaten Purbalingga,3.2035,Baik
+2022,6106,Pemerintah Kabupaten Purwakarta,2.279,Cukup
+2022,6422,Pemerintah Kabupaten Purworejo,2.795,Baik
+2022,5803,Pemerintah Kabupaten Rejang Lebong,2.801,Baik
+2022,6413,Pemerintah Kabupaten Rembang,3.1895,Baik
+2022,5308,Pemerintah Kabupaten Rokan Hilir,2.1175,Cukup
+2022,5307,Pemerintah Kabupaten Rokan Hulu,2.38,Cukup
+2022,7714,Pemerintah Kabupaten Rote Ndao,2.4835,Cukup
+2022,7720,Pemerintah Kabupaten Sabu Raijua,2.1405,Cukup
+2022,6601,Pemerintah Kabupaten Sambas,2.436,Cukup
+2022,5217,Pemerintah Kabupaten Samosir,2.6195,Baik
+2022,6505,Pemerintah Kabupaten Sampang,2.55,Cukup
+2022,6602,Pemerintah Kabupaten Sanggau,2.8815,Baik
+2022,5506,Pemerintah Kabupaten Sarolangun,2.6305,Baik
+2022,6610,Pemerintah Kabupaten Sekadau,2.459,Cukup
+2022,5805,Pemerintah Kabupaten Seluma,2.541,Cukup
+2022,6401,Pemerintah Kabupaten Semarang,2.125,Cukup
+2022,7806,Pemerintah Kabupaten Seram Bagian Barat,1.7475,Kurang
+2022,7807,Pemerintah Kabupaten Seram Bagian Timur,1.34,Kurang
+2022,6201,Pemerintah Kabupaten Serang,2.641,Baik
+2022,5218,Pemerintah Kabupaten Serdang Bedagai,1.9245,Cukup
+2022,6712,Pemerintah Kabupaten Seruyan,1.351,Kurang
+2022,5309,Pemerintah Kabupaten Siak,2.3445,Cukup
+2022,7317,Pemerintah Kabupaten Sidenreng Rappang,2.32,Cukup
+2022,6503,Pemerintah Kabupaten Sidoarjo,2.288,Cukup
+2022,7210,Pemerintah Kabupaten Sigi,1.907,Cukup
+2022,5408,Pemerintah Kabupaten Sijunjung,2.181,Cukup
+2022,7706,Pemerintah Kabupaten Sikka,1.825,Cukup
+2022,5205,Pemerintah Kabupaten Simalungun,1.7375,Kurang
+2022,7310,Pemerintah Kabupaten Sinjai,2.0655,Cukup
+2022,6603,Pemerintah Kabupaten Sintang,1.0275,Kurang
+2022,6510,Pemerintah Kabupaten Situbondo,3.1885,Baik
+2022,6302,Pemerintah Kabupaten Sleman,3.1915,Baik
+2022,5404,Pemerintah Kabupaten Solok,3.1245,Baik
+2022,5410,Pemerintah Kabupaten Solok Selatan,2.2645,Cukup
+2022,7319,Pemerintah Kabupaten Soppeng,2.6675,Baik
+2022,8201,Pemerintah Kabupaten Sorong,2.085,Cukup
+2022,6426,Pemerintah Kabupaten Sragen,3.0955,Baik
+2022,6107,Pemerintah Kabupaten Subang,2.3525,Cukup
+2022,6102,Pemerintah Kabupaten Sukabumi,2.2905,Cukup
+2022,6709,Pemerintah Kabupaten Sukamara,1.8385,Cukup
+2022,6427,Pemerintah Kabupaten Sukoharjo,3.4225,Baik
+2022,7712,Pemerintah Kabupaten Sumba Barat,2.246,Cukup
+2022,7717,Pemerintah Kabupaten Sumba Barat Daya,1.348,Kurang
+2022,7719,Pemerintah Kabupaten Sumba Tengah,1.2475,Kurang
+2022,7711,Pemerintah Kabupaten Sumba Timur,2.3095,Cukup
+2022,7605,Pemerintah Kabupaten Sumbawa,2.229,Cukup
+2022,7607,Pemerintah Kabupaten Sumbawa Barat,2.662,Baik
+2022,6109,Pemerintah Kabupaten Sumedang,3.841,Sangat Baik
+2022,6507,Pemerintah Kabupaten Sumenep,2.049,Cukup
+2022,8027,Pemerintah Kabupaten Supiori,1.4175,Kurang
+2022,6807,Pemerintah Kabupaten Tabalong,2.004,Cukup
+2022,7508,Pemerintah Kabupaten Tabanan,2.737,Baik
+2022,7315,Pemerintah Kabupaten Takalar,1.9625,Cukup
+2022,8404,Pemerintah Kabupaten Tana Tidung,2.0605,Cukup
+2022,7306,Pemerintah Kabupaten Tana Toraja,1.619,Kurang
+2022,6810,Pemerintah Kabupaten Tanah Bumbu,3.157,Baik
+2022,5407,Pemerintah Kabupaten Tanah Datar,3.209,Baik
+2022,6802,Pemerintah Kabupaten Tanah Laut,3.105,Baik
+2022,6204,Pemerintah Kabupaten Tangerang,2.661,Baik
+2022,5906,Pemerintah Kabupaten Tanggamus,1.6015,Kurang
+2022,5502,Pemerintah Kabupaten Tanjung Jabung Barat,1.626,Kurang
+2022,5509,Pemerintah Kabupaten Tanjung Jabung Timur,2.161,Cukup
+2022,5209,Pemerintah Kabupaten Tapanuli Selatan,2.676,Baik
+2022,5204,Pemerintah Kabupaten Tapanuli Tengah,1.6195,Kurang
+2022,5208,Pemerintah Kabupaten Tapanuli Utara,2.3915,Cukup
+2022,6803,Pemerintah Kabupaten Tapin,2.291,Cukup
+2022,6111,Pemerintah Kabupaten Tasikmalaya,2.578,Cukup
+2022,5507,Pemerintah Kabupaten Tebo,2.1135,Cukup
+2022,6407,Pemerintah Kabupaten Tegal,3.07,Baik
+2022,7704,Pemerintah Kabupaten Timor Tengah Selatan,2.6065,Baik
+2022,7703,Pemerintah Kabupaten Timor Tengah Utara,1.206,Kurang
+2022,5212,Pemerintah Kabupaten Toba,1.864,Cukup
+2022,7209,Pemerintah Kabupaten Tojo Una Una,1.026,Kurang
+2022,7203,Pemerintah Kabupaten Toli Toli,1.6575,Kurang
+2022,7326,Pemerintah Kabupaten Toraja Utara,1.7725,Kurang
+2022,6520,Pemerintah Kabupaten Trenggalek,2.5525,Cukup
+2022,6528,Pemerintah Kabupaten Tuban,2.32,Cukup
+2022,5905,Pemerintah Kabupaten Tulang Bawang,2.09,Cukup
+2022,5910,Pemerintah Kabupaten Tulang Bawang Barat,2.0675,Cukup
+2022,6518,Pemerintah Kabupaten Tulungagung,2.3775,Cukup
+2022,7303,Pemerintah Kabupaten Wajo,2.514,Cukup
+2022,7408,Pemerintah Kabupaten Wakatobi,1.265,Kurang
+2022,5907,Pemerintah Kabupaten Way Kanan,2.242,Cukup
+2022,6429,Pemerintah Kabupaten Wonogiri,3.342,Baik
+2022,6421,Pemerintah Kabupaten Wonosobo,2.902,Baik
+2022,8016,Pemerintah Kabupaten Yahukimo,1.06,Kurang
+2022,7871,Pemerintah Kota Ambon,2.2415,Cukup
+2022,6972,Pemerintah Kota Balikpapan,3.0455,Baik
+2022,5172,Pemerintah Kota Banda Aceh,3.145,Baik
+2022,5972,Pemerintah Kota Bandar Lampung,1.5025,Kurang
+2022,6171,Pemerintah Kota Bandung,3.613,Sangat Baik
+2022,6179,Pemerintah Kota Banjar,2.384,Cukup
+2022,6872,Pemerintah Kota Banjarbaru,2.2605,Cukup
+2022,6871,Pemerintah Kota Banjarmasin,3.3065,Baik
+2022,8171,Pemerintah Kota Batam,2.852,Baik
+2022,6579,Pemerintah Kota Batu,2.411,Cukup
+2022,7472,Pemerintah Kota Bau Bau,1.375,Kurang
+2022,6175,Pemerintah Kota Bekasi,2.78,Baik
+2022,5871,Pemerintah Kota Bengkulu,2.1925,Cukup
+2022,7672,Pemerintah Kota Bima,1.9095,Cukup
+2022,5273,Pemerintah Kota Binjai,1.821,Cukup
+2022,7072,Pemerintah Kota Bitung,2.57,Cukup
+2022,6576,Pemerintah Kota Blitar,2.807,Baik
+2022,6172,Pemerintah Kota Bogor,2.7475,Baik
+2022,6973,Pemerintah Kota Bontang,2.702,Baik
+2022,5471,Pemerintah Kota Bukittinggi,2.462,Cukup
+2022,6272,Pemerintah Kota Cilegon,2.007,Cukup
+2022,6177,Pemerintah Kota Cimahi,3.087,Baik
+2022,6174,Pemerintah Kota Cirebon,3.165,Baik
+2022,7571,Pemerintah Kota Denpasar,3.6825,Sangat Baik
+2022,6176,Pemerintah Kota Depok,3.4235,Baik
+2022,5373,Pemerintah Kota Dumai,2.6275,Baik
+2022,7171,Pemerintah Kota Gorontalo,2.588,Cukup
+2022,5278,Pemerintah Kota Gunungsitoli,2.007,Cukup
+2022,5571,Pemerintah Kota Jambi,2.787,Baik
+2022,8072,Pemerintah Kota Jayapura,1.848,Cukup
+2022,6577,Pemerintah Kota Kediri,2.9625,Baik
+2022,7471,Pemerintah Kota Kendari,2.015,Cukup
+2022,7074,Pemerintah Kota Kotamobagu,2.2475,Cukup
+2022,7771,Pemerintah Kota Kupang,2.051,Cukup
+2022,5173,Pemerintah Kota Langsa,1.8245,Cukup
+2022,5673,Pemerintah Kota Lubuk Linggau,2.445,Cukup
+2022,6578,Pemerintah Kota Madiun,2.8585,Baik
+2022,6475,Pemerintah Kota Magelang,2.67,Baik
+2022,7371,Pemerintah Kota Makassar,2.4525,Cukup
+2022,6573,Pemerintah Kota Malang,2.6025,Baik
+2022,7071,Pemerintah Kota Manado,1.817,Cukup
+2022,7671,Pemerintah Kota Mataram,3.162,Baik
+2022,5971,Pemerintah Kota Metro,2.4855,Cukup
+2022,6572,Pemerintah Kota Mojokerto,3.3165,Baik
+2022,5475,Pemerintah Kota Padang,3.005,Baik
+2022,5472,Pemerintah Kota Padang Panjang,2.807,Baik
+2022,5277,Pemerintah Kota Padang Sidempuan,1.954,Cukup
+2022,5672,Pemerintah Kota Pagar Alam,2.0145,Cukup
+2022,6771,Pemerintah Kota Palangkaraya,2.655,Baik
+2022,7373,Pemerintah Kota Palopo,2.897,Baik
+2022,7271,Pemerintah Kota Palu,1.757,Kurang
+2022,5771,Pemerintah Kota Pangkal Pinang,2.215,Cukup
+2022,7372,Pemerintah Kota Parepare,2.502,Cukup
+2022,5477,Pemerintah Kota Pariaman,2.6435,Baik
+2022,6574,Pemerintah Kota Pasuruan,2.6625,Baik
+2022,5476,Pemerintah Kota Payakumbuh,3.016,Baik
+2022,5371,Pemerintah Kota Pekanbaru,2.8325,Baik
+2022,5274,Pemerintah Kota Pematangsiantar,2.353,Cukup
+2022,6671,Pemerintah Kota Pontianak,3.276,Baik
+2022,5674,Pemerintah Kota Prabumulih,2.6245,Baik
+2022,6575,Pemerintah Kota Probolinggo,1.974,Cukup
+2022,5171,Pemerintah Kota Sabang,1.586,Kurang
+2022,6472,Pemerintah Kota Salatiga,2.8365,Baik
+2022,6971,Pemerintah Kota Samarinda,2.437,Cukup
+2022,5473,Pemerintah Kota Sawahlunto,2.8425,Baik
+2022,6471,Pemerintah Kota Semarang,3.38,Baik
+2022,6273,Pemerintah Kota Serang,2.491,Cukup
+2022,5276,Pemerintah Kota Sibolga,1.7325,Kurang
+2022,5474,Pemerintah Kota Solok,2.7075,Baik
+2022,8271,Pemerintah Kota Sorong,1.7235,Kurang
+2022,5175,Pemerintah Kota Subulussalam,1.7625,Kurang
+2022,5572,Pemerintah Kota Sungai Penuh,1.9665,Cukup
+2022,6571,Pemerintah Kota Surabaya,3.6915,Sangat Baik
+2022,6476,Pemerintah Kota Surakarta,3.725,Sangat Baik
+2022,6271,Pemerintah Kota Tangerang,2.5965,Cukup
+2022,6274,Pemerintah Kota Tangerang Selatan,2.5365,Cukup
+2022,5275,Pemerintah Kota Tanjung Balai,2.301,Cukup
+2022,8172,Pemerintah Kota Tanjung Pinang,1.8535,Cukup
+2022,8471,Pemerintah Kota Tarakan,2.1085,Cukup
+2022,6178,Pemerintah Kota Tasikmalaya,2.6235,Baik
+2022,5272,Pemerintah Kota Tebing Tinggi,2.0365,Cukup
+2022,6474,Pemerintah Kota Tegal,3.046,Baik
+2022,7971,Pemerintah Kota Ternate,1.0575,Kurang
+2022,7972,Pemerintah Kota Tidore Kepulauan,1.7105,Kurang
+2022,7073,Pemerintah Kota Tomohon,1.7575,Kurang
+2022,7872,Pemerintah Kota Tual,2.0525,Cukup
+2022,5100,Pemerintah Provinsi Aceh,2.7615,Baik
+2022,6200,Pemerintah Provinsi Banten,3.029,Baik
+2022,5800,Pemerintah Provinsi Bengkulu,3.1085,Baik
+2022,6300,Pemerintah Provinsi Daerah Istimewa Yogyakarta,3.0175,Baik
+2022,6000,Pemerintah Provinsi Dki Jakarta,3.6695,Sangat Baik
+2022,7100,Pemerintah Provinsi Gorontalo,2.4755,Cukup
+2022,5500,Pemerintah Provinsi Jambi,2.1895,Cukup
+2022,6100,Pemerintah Provinsi Jawa Barat,3.3725,Baik
+2022,6400,Pemerintah Provinsi Jawa Tengah,3.3365,Baik
+2022,6500,Pemerintah Provinsi Jawa Timur,3.304,Baik
+2022,6600,Pemerintah Provinsi Kalimantan Barat,3.417,Baik
+2022,6700,Pemerintah Provinsi Kalimantan Tengah,1.9025,Cukup
+2022,6900,Pemerintah Provinsi Kalimantan Timur,2.112,Cukup
+2022,8400,Pemerintah Provinsi Kalimantan Utara,1.979,Cukup
+2022,5700,Pemerintah Provinsi Kepulauan Bangka Belitung,3.006,Baik
+2022,8100,Pemerintah Provinsi Kepulauan Riau,2.679,Baik
+2022,5900,Pemerintah Provinsi Lampung,3.366,Baik
+2022,7800,Pemerintah Provinsi Maluku,2.226,Cukup
+2022,7900,Pemerintah Provinsi Maluku Utara,2.4695,Cukup
+2022,7600,Pemerintah Provinsi Nusa Tenggara Barat,3.243,Baik
+2022,7700,Pemerintah Provinsi Nusa Tenggara Timur,3.3485,Baik
+2022,8000,Pemerintah Provinsi Papua,1.8755,Cukup
+2022,8200,Pemerintah Provinsi Papua Barat,2.0995,Cukup
+2022,5300,Pemerintah Provinsi Riau,3.0025,Baik
+2022,8300,Pemerintah Provinsi Sulawesi Barat,2.278,Cukup
+2022,7300,Pemerintah Provinsi Sulawesi Selatan,2.346,Cukup
+2022,7200,Pemerintah Provinsi Sulawesi Tengah,2.261,Cukup
+2022,7400,Pemerintah Provinsi Sulawesi Tenggara,1.7385,Kurang
+2022,7000,Pemerintah Provinsi Sulawesi Utara,2.279,Cukup
+2022,5400,Pemerintah Provinsi Sumatera Barat,3.1765,Baik
+2022,5200,Pemerintah Provinsi Sumatera Utara,2.808,Baik
+2022,4025,Perpustakaan Nasional,3.5145,Sangat Baik
+2022,4055,Pusat Pelaporan dan Analisis Transaksi Keuangan,2.851,Baik
+2022,4058,Radio Republik Indonesia,2.0065,Cukup
+2022,4008,Sekretariat Jenderal Badan Pemeriksa Keuangan,2.6845,Baik
+2022,4050,Sekretariat Jenderal Dewan Perwakilan Daerah,2.1845,Cukup
+2022,4006,Sekretariat Jenderal Dewan Perwakilan Rakyat,2.948,Baik
+2022,4049,Sekretariat Jenderal Komisi Yudisial,1.8195,Cukup
+2022,4007,Sekretariat Jenderal Mahkamah Agung RI,2.61,Baik
+2022,4046,Sekretariat Jenderal Mahkamah Konstitusi,1.802,Cukup
+2022,4004,Sekretariat Jenderal Majelis Permusyawaratan Rakyat,2.7675,Baik
+2022,4057,Televisi Republik Indonesia,2.086,Cukup
+2023,4019,Badan Informasi Geospasial,3.2805,Baik
+2023,4003,Badan Intelijen Negara,3.928,Sangat Baik
+2023,4052,Badan Keamanan Laut Republik Indonesia,3.1755,Baik
+2023,4011,Badan Kepegawaian Negara,3.664,Sangat Baik
+2023,4035,"Badan Meteorologi, Klimatologi, dan Geofisika",3.336,Baik
+2023,4040,Badan Narkotika Nasional,2.465,Cukup
+2023,4043,Badan Nasional Penanggulangan Bencana,2.6875,Baik
+2023,4060,Badan Nasional Penanggulangan Terorisme,2.455,Cukup
+2023,4053,Badan Nasional Pencarian dan Pertolongan,3.42,Baik
+2023,4059,Badan Nasional Pengelola Perbatasan,2.7595,Baik
+2023,4062,Badan Pengawas Pemilihan Umum,3.1235,Baik
+2023,4028,Badan Pengawas Tenaga Nuklir,3.256,Baik
+2023,4023,Badan Pengawasan Keuangan dan Pembangunan,4.134,Sangat Baik
+2023,4031,Badan Pengawasan Obat dan Makanan,4.075,Sangat Baik
+2023,4016,Badan Pusat Statistik,4.1685,Sangat Baik
+2023,4010,Badan Siber dan Sandi Negara,3.943,Sangat Baik
+2023,4027,Badan Standardisasi Nasional,3.3775,Baik
+2023,4212,Dewan Pers,1.4455,Kurang
+2023,4615,Dewan Pertahanan Nasional,3.1125,Baik
+2023,4604,Kantor Staf Presiden,3.3625,Baik
+2023,4002,Kejaksaan Agung,3.45,Baik
+2023,3012,Kementerian Agama,3.5845,Sangat Baik
+2023,4024,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,3.9535,Sangat Baik
+2023,3001,Kementerian Dalam Negeri,3.6355,Sangat Baik
+2023,2120,Kementerian Desa dan Pembangunan Daerah Tertinggal,3.8735,Sangat Baik
+2023,3008,Kementerian Energi dan Sumber Daya Mineral,3.5235,Sangat Baik
+2023,3004,Kementerian Hukum,4.209,Sangat Baik
+2023,4021,Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal,2.8255,Baik
+2023,3010,Kementerian Kebudayaan,3.904,Sangat Baik
+2023,3015,Kementerian Kehutanan,3.62,Sangat Baik
+2023,3016,Kementerian Kelautan dan Perikanan,3.5775,Sangat Baik
+2023,4020,Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional,3.2025,Baik
+2023,3011,Kementerian Kesehatan,3.313,Baik
+2023,3013,Kementerian Ketenagakerjaan,3.2665,Baik
+2023,3005,Kementerian Keuangan,4.6595,Memuaskan
+2023,3018,Kementerian Komunikasi dan Digital,4.515,Memuaskan
+2023,1030,Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan,3.1305,Baik
+2023,1020,Kementerian Koordinator Bidang Perekonomian,3.724,Sangat Baik
+2023,1010,Kementerian Koordinator Bidang Politik dan Keamanan,3.012,Baik
+2023,2010,Kementerian Koperasi,3.502,Sangat Baik
+2023,3002,Kementerian Luar Negeri,3.2575,Baik
+2023,3022,Kementerian Pariwisata,4.674,Memuaskan
+2023,3021,Kementerian Pekerjaan Umum,3.8075,Sangat Baik
+2023,2050,Kementerian Pemberdayaan Perempuan dan Perlindungan Anak,3.405,Baik
+2023,2100,Kementerian Pemuda dan Olahraga,3.3475,Baik
+2023,2060,Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi,3.968,Sangat Baik
+2023,2000,"Kementerian Pendidikan Tinggi, Sains, dan Teknologi",4.122,Sangat Baik
+2023,3019,Kementerian Perdagangan,4.1575,Sangat Baik
+2023,4017,Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional,4.111,Sangat Baik
+2023,3009,Kementerian Perhubungan,3.7085,Sangat Baik
+2023,3020,Kementerian Perindustrian,2.885,Baik
+2023,3003,Kementerian Pertahanan,3.428,Baik
+2023,3006,Kementerian Pertanian,3.8595,Sangat Baik
+2023,4105,Komisi Kejaksaan,1.46,Kurang
+2023,4044,Komisi Nasional Hak Asasi Manusia,2.8245,Baik
+2023,4047,Komisi Pemberantasan Tindak Pidana Korupsi,4.1035,Sangat Baik
+2023,4041,Komisi Pemilihan Umum,3.62,Sangat Baik
+2023,4100,Komisi Penyiaran Indonesia,2.64,Baik
+2023,4012,Lembaga Administrasi Negara,4.257,Sangat Baik
+2023,4054,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,3.4725,Baik
+2023,4502,Lembaga Perlindungan Saksi dan Korban,3.1875,Baik
+2023,4056,Ombudsman Republik Indonesia,3.7485,Sangat Baik
+2023,5106,Pemerintah Kabupaten Aceh Barat,2.6455,Baik
+2023,5101,Pemerintah Kabupaten Aceh Besar,1.8775,Cukup
+2023,5105,Pemerintah Kabupaten Aceh Selatan,1.9235,Cukup
+2023,5111,Pemerintah Kabupaten Aceh Singkil,1.9515,Cukup
+2023,5107,Pemerintah Kabupaten Aceh Tengah,1.881,Cukup
+2023,5104,Pemerintah Kabupaten Aceh Timur,2.2975,Cukup
+2023,5210,Pemerintah Kabupaten Asahan,1.9695,Cukup
+2023,8015,Pemerintah Kabupaten Asmat,1.0,Kurang
+2023,7507,Pemerintah Kabupaten Badung,3.6605,Sangat Baik
+2023,6811,Pemerintah Kabupaten Balangan,2.69,Baik
+2023,6108,Pemerintah Kabupaten Bandung,3.4825,Baik
+2023,6117,Pemerintah Kabupaten Bandung Barat,3.316,Baik
+2023,5705,Pemerintah Kabupaten Bangka Selatan,3.4375,Baik
+2023,6508,Pemerintah Kabupaten Bangkalan,2.6305,Baik
+2023,7506,Pemerintah Kabupaten Bangli,2.4815,Cukup
+2023,6301,Pemerintah Kabupaten Bantul,3.717,Sangat Baik
+2023,5607,Pemerintah Kabupaten Banyuasin,2.1345,Cukup
+2023,6415,Pemerintah Kabupaten Banyumas,3.3935,Baik
+2023,6511,Pemerintah Kabupaten Banyuwangi,4.4985,Sangat Baik
+2023,6806,Pemerintah Kabupaten Barito Kuala,2.593,Cukup
+2023,6702,Pemerintah Kabupaten Barito Utara,2.2075,Cukup
+2023,5501,Pemerintah Kabupaten Batanghari,3.107,Baik
+2023,6104,Pemerintah Kabupaten Bekasi,3.275,Baik
+2023,5702,Pemerintah Kabupaten Belitung,3.1085,Baik
+2023,5117,Pemerintah Kabupaten Bener Meriah,2.6085,Baik
+2023,5802,Pemerintah Kabupaten Bengkulu Selatan,2.453,Cukup
+2023,5801,Pemerintah Kabupaten Bengkulu Utara,2.904,Baik
+2023,6904,Pemerintah Kabupaten Berau,2.024,Cukup
+2023,8101,Pemerintah Kabupaten Bintan,3.3875,Baik
+2023,5110,Pemerintah Kabupaten Bireuen,2.12,Cukup
+2023,6521,Pemerintah Kabupaten Blitar,3.6335,Sangat Baik
+2023,7102,Pemerintah Kabupaten Boalemo,2.0225,Cukup
+2023,6527,Pemerintah Kabupaten Bojonegoro,3.645,Sangat Baik
+2023,7002,Pemerintah Kabupaten Bolaang Mongondow,3.518,Sangat Baik
+2023,7012,Pemerintah Kabupaten Bolaang Mongondow Selatan,2.3405,Cukup
+2023,6509,Pemerintah Kabupaten Bondowoso,2.898,Baik
+2023,7104,Pemerintah Kabupaten Bone Bolango,2.954,Baik
+2023,6425,Pemerintah Kabupaten Boyolali,3.6485,Sangat Baik
+2023,7501,Pemerintah Kabupaten Buleleng,3.4465,Baik
+2023,5503,Pemerintah Kabupaten Bungo,1.954,Cukup
+2023,7803,Pemerintah Kabupaten Buru,1.3925,Kurang
+2023,7808,Pemerintah Kabupaten Buru Selatan,1.4425,Kurang
+2023,7414,Pemerintah Kabupaten Buton Selatan,1.3225,Kurang
+2023,6112,Pemerintah Kabupaten Ciamis,3.085,Baik
+2023,6416,Pemerintah Kabupaten Cilacap,3.4625,Baik
+2023,6113,Pemerintah Kabupaten Cirebon,3.066,Baik
+2023,5207,Pemerintah Kabupaten Dairi,2.669,Baik
+2023,5201,Pemerintah Kabupaten Deli Serdang,3.4725,Baik
+2023,6403,Pemerintah Kabupaten Demak,3.6155,Sangat Baik
+2023,5411,Pemerintah Kabupaten Dharmasraya,2.8255,Baik
+2023,7708,Pemerintah Kabupaten Ende,1.975,Cukup
+2023,8207,Pemerintah Kabupaten Fak Fak,1.536,Kurang
+2023,6110,Pemerintah Kabupaten Garut,3.29,Baik
+2023,5113,Pemerintah Kabupaten Gayo Lues,2.465,Cukup
+2023,7504,Pemerintah Kabupaten Gianyar,3.1375,Baik
+2023,7302,Pemerintah Kabupaten Gowa,2.695,Baik
+2023,6501,Pemerintah Kabupaten Gresik,4.2825,Sangat Baik
+2023,6404,Pemerintah Kabupaten Grobogan,3.3685,Baik
+2023,6303,Pemerintah Kabupaten Gunungkidul,2.843,Baik
+2023,7905,Pemerintah Kabupaten Halmahera Utara,2.34,Cukup
+2023,6804,Pemerintah Kabupaten Hulu Sungai Selatan,3.5055,Sangat Baik
+2023,6805,Pemerintah Kabupaten Hulu Sungai Tengah,2.691,Baik
+2023,5305,Pemerintah Kabupaten Indragiri Hilir,2.229,Cukup
+2023,5304,Pemerintah Kabupaten Indragiri Hulu,2.875,Baik
+2023,6115,Pemerintah Kabupaten Indramayu,3.5255,Sangat Baik
+2023,8001,Pemerintah Kabupaten Jayapura,2.629,Baik
+2023,8008,Pemerintah Kabupaten Jayawijaya,1.5075,Kurang
+2023,7502,Pemerintah Kabupaten Jembrana,3.138,Baik
+2023,6412,Pemerintah Kabupaten Jepara,3.632,Sangat Baik
+2023,6504,Pemerintah Kabupaten Jombang,3.4885,Baik
+2023,6428,Pemerintah Kabupaten Karanganyar,3.5175,Sangat Baik
+2023,7505,Pemerintah Kabupaten Karangasem,2.295,Cukup
+2023,6105,Pemerintah Kabupaten Karawang,4.3775,Sangat Baik
+2023,8102,Pemerintah Kabupaten Karimun,2.005,Cukup
+2023,6711,Pemerintah Kabupaten Katingan,3.0215,Baik
+2023,6423,Pemerintah Kabupaten Kebumen,3.702,Sangat Baik
+2023,6517,Pemerintah Kabupaten Kediri,4.265,Sangat Baik
+2023,6402,Pemerintah Kabupaten Kendal,2.9515,Baik
+2023,7005,Pemerintah Kabupaten Kepulauan Talaud,2.1815,Cukup
+2023,7804,Pemerintah Kabupaten Kepulauan Tanimbar,2.0275,Cukup
+2023,5505,Pemerintah Kabupaten Kerinci,1.9525,Cukup
+2023,6424,Pemerintah Kabupaten Klaten,3.7,Sangat Baik
+2023,7503,Pemerintah Kabupaten Klungkung,3.0195,Baik
+2023,7404,Pemerintah Kabupaten Kolaka,3.4785,Baik
+2023,7401,Pemerintah Kabupaten Konawe,1.8415,Cukup
+2023,7413,Pemerintah Kabupaten Konawe Kepulauan,1.9625,Cukup
+2023,7405,Pemerintah Kabupaten Konawe Selatan,2.667,Baik
+2023,7411,Pemerintah Kabupaten Konawe Utara,2.1005,Cukup
+2023,5312,Pemerintah Kabupaten Kuantan Singingi,2.964,Baik
+2023,6611,Pemerintah Kabupaten Kubu Raya,3.07,Baik
+2023,6410,Pemerintah Kabupaten Kudus,4.2255,Sangat Baik
+2023,6304,Pemerintah Kabupaten Kulon Progo,4.0835,Sangat Baik
+2023,6907,Pemerintah Kabupaten Kutai Barat,2.504,Cukup
+2023,5206,Pemerintah Kabupaten Labuhanbatu,2.938,Baik
+2023,5222,Pemerintah Kabupaten Labuhanbatu Selatan,1.9375,Cukup
+2023,5223,Pemerintah Kabupaten Labuhanbatu Utara,2.6885,Baik
+2023,6529,Pemerintah Kabupaten Lamongan,3.9595,Sangat Baik
+2023,5904,Pemerintah Kabupaten Lampung Barat,2.755,Baik
+2023,5203,Pemerintah Kabupaten Langkat,3.032,Baik
+2023,6203,Pemerintah Kabupaten Lebak,3.2175,Baik
+2023,5808,Pemerintah Kabupaten Lebong,2.93,Baik
+2023,5403,Pemerintah Kabupaten Lima Puluh Kota,3.289,Baik
+2023,7601,Pemerintah Kabupaten Lombok Barat,2.765,Baik
+2023,7602,Pemerintah Kabupaten Lombok Tengah,2.6885,Baik
+2023,7603,Pemerintah Kabupaten Lombok Timur,2.456,Cukup
+2023,7608,Pemerintah Kabupaten Lombok Utara,2.402,Cukup
+2023,7322,Pemerintah Kabupaten Luwu Utara,3.1785,Baik
+2023,6522,Pemerintah Kabupaten Madiun,4.2975,Sangat Baik
+2023,6419,Pemerintah Kabupaten Magelang,3.128,Baik
+2023,6524,Pemerintah Kabupaten Magetan,2.7635,Baik
+2023,6912,Pemerintah Kabupaten Mahakam Ulu,1.1125,Kurang
+2023,8305,Pemerintah Kabupaten Majene,2.557,Cukup
+2023,7721,Pemerintah Kabupaten Malaka,2.0715,Cukup
+2023,6513,Pemerintah Kabupaten Malang,3.363,Baik
+2023,7801,Pemerintah Kabupaten Maluku Tengah,1.829,Cukup
+2023,7802,Pemerintah Kabupaten Maluku Tenggara,1.936,Cukup
+2023,8029,Pemerintah Kabupaten Mamberamo Tengah,1.4775,Kurang
+2023,8306,Pemerintah Kabupaten Mamuju Tengah,2.1945,Cukup
+2023,5213,Pemerintah Kabupaten Mandailing Natal,2.825,Baik
+2023,7716,Pemerintah Kabupaten Manggarai Timur,2.6235,Baik
+2023,8204,Pemerintah Kabupaten Manokwari,1.684,Kurang
+2023,7307,Pemerintah Kabupaten Maros,2.551,Cukup
+2023,8211,Pemerintah Kabupaten Maybrat,1.165,Kurang
+2023,6604,Pemerintah Kabupaten Mempawah,2.6105,Baik
+2023,5504,Pemerintah Kabupaten Merangin,2.368,Cukup
+2023,5912,Pemerintah Kabupaten Mesuji,3.565,Sangat Baik
+2023,8012,Pemerintah Kabupaten Mimika,2.0015,Cukup
+2023,7001,Pemerintah Kabupaten Minahasa,1.813,Cukup
+2023,7004,Pemerintah Kabupaten Minahasa Selatan,2.188,Cukup
+2023,7009,Pemerintah Kabupaten Minahasa Tenggara,2.8275,Baik
+2023,5603,Pemerintah Kabupaten Muara Enim,3.0035,Baik
+2023,7403,Pemerintah Kabupaten Muna,2.24,Cukup
+2023,7416,Pemerintah Kabupaten Muna Barat,1.805,Cukup
+2023,5601,Pemerintah Kabupaten Musi Banyuasin,2.847,Baik
+2023,5605,Pemerintah Kabupaten Musi Rawas,2.643,Baik
+2023,8103,Pemerintah Kabupaten Natuna,3.185,Baik
+2023,6519,Pemerintah Kabupaten Nganjuk,3.616,Sangat Baik
+2023,6523,Pemerintah Kabupaten Ngawi,3.228,Baik
+2023,5211,Pemerintah Kabupaten Nias,2.62,Baik
+2023,5224,Pemerintah Kabupaten Nias Barat,1.795,Kurang
+2023,5214,Pemerintah Kabupaten Nias Selatan,1.808,Cukup
+2023,5225,Pemerintah Kabupaten Nias Utara,1.5095,Kurang
+2023,8403,Pemerintah Kabupaten Nunukan,2.6145,Baik
+2023,5610,Pemerintah Kabupaten Ogan Ilir,2.9145,Baik
+2023,5606,Pemerintah Kabupaten Ogan Komering Ilir,3.0425,Baik
+2023,5602,Pemerintah Kabupaten Ogan Komering Ulu,2.6695,Baik
+2023,5609,Pemerintah Kabupaten Ogan Komering Ulu Selatan,2.3095,Cukup
+2023,5608,Pemerintah Kabupaten Ogan Komering Ulu Timur,2.957,Baik
+2023,5405,Pemerintah Kabupaten Padang Pariaman,2.621,Baik
+2023,5216,Pemerintah Kabupaten Pakpak Bharat,2.4065,Cukup
+2023,6902,Pemerintah Kabupaten Paser,2.9025,Baik
+2023,6409,Pemerintah Kabupaten Pati,3.738,Sangat Baik
+2023,8212,Pemerintah Kabupaten Pegunungan Arfak,1.165,Kurang
+2023,6405,Pemerintah Kabupaten Pekalongan,2.8605,Baik
+2023,6411,Pemerintah Kabupaten Pemalang,2.935,Baik
+2023,6910,Pemerintah Kabupaten Penajam Paser Utara,2.85,Baik
+2023,5913,Pemerintah Kabupaten Pesisir Barat,2.3185,Cukup
+2023,5406,Pemerintah Kabupaten Pesisir Selatan,4.172,Sangat Baik
+2023,5102,Pemerintah Kabupaten Pidie,2.043,Cukup
+2023,5118,Pemerintah Kabupaten Pidie Jaya,2.6295,Baik
+2023,7301,Pemerintah Kabupaten Pinrang,2.791,Baik
+2023,8304,Pemerintah Kabupaten Polewali Mandar,3.855,Sangat Baik
+2023,6706,Pemerintah Kabupaten Pulang Pisau,2.584,Cukup
+2023,7907,Pemerintah Kabupaten Pulau Morotai,2.001,Cukup
+2023,8035,Pemerintah Kabupaten Puncak,1.52,Kurang
+2023,6417,Pemerintah Kabupaten Purbalingga,3.8325,Sangat Baik
+2023,6106,Pemerintah Kabupaten Purwakarta,2.987,Baik
+2023,5803,Pemerintah Kabupaten Rejang Lebong,3.232,Baik
+2023,6413,Pemerintah Kabupaten Rembang,3.635,Sangat Baik
+2023,5307,Pemerintah Kabupaten Rokan Hulu,2.638,Baik
+2023,7714,Pemerintah Kabupaten Rote Ndao,2.992,Baik
+2023,7720,Pemerintah Kabupaten Sabu Raijua,2.43,Cukup
+2023,6505,Pemerintah Kabupaten Sampang,3.5675,Sangat Baik
+2023,6602,Pemerintah Kabupaten Sanggau,2.8815,Baik
+2023,5506,Pemerintah Kabupaten Sarolangun,2.905,Baik
+2023,6610,Pemerintah Kabupaten Sekadau,3.045,Baik
+2023,5805,Pemerintah Kabupaten Seluma,2.5425,Cukup
+2023,6401,Pemerintah Kabupaten Semarang,3.2615,Baik
+2023,7807,Pemerintah Kabupaten Seram Bagian Timur,1.8675,Cukup
+2023,6201,Pemerintah Kabupaten Serang,3.2285,Baik
+2023,6503,Pemerintah Kabupaten Sidoarjo,3.1085,Baik
+2023,7210,Pemerintah Kabupaten Sigi,2.155,Cukup
+2023,5408,Pemerintah Kabupaten Sijunjung,2.1775,Cukup
+2023,6510,Pemerintah Kabupaten Situbondo,4.1675,Sangat Baik
+2023,6302,Pemerintah Kabupaten Sleman,4.2855,Sangat Baik
+2023,5404,Pemerintah Kabupaten Solok,3.486,Baik
+2023,7319,Pemerintah Kabupaten Soppeng,2.665,Baik
+2023,8201,Pemerintah Kabupaten Sorong,2.2525,Cukup
+2023,6426,Pemerintah Kabupaten Sragen,4.257,Sangat Baik
+2023,6107,Pemerintah Kabupaten Subang,2.815,Baik
+2023,6427,Pemerintah Kabupaten Sukoharjo,4.3505,Sangat Baik
+2023,7719,Pemerintah Kabupaten Sumba Tengah,1.58,Kurang
+2023,7605,Pemerintah Kabupaten Sumbawa,2.747,Baik
+2023,6109,Pemerintah Kabupaten Sumedang,4.135,Sangat Baik
+2023,6507,Pemerintah Kabupaten Sumenep,3.179,Baik
+2023,7508,Pemerintah Kabupaten Tabanan,3.769,Sangat Baik
+2023,7306,Pemerintah Kabupaten Tana Toraja,1.704,Kurang
+2023,6810,Pemerintah Kabupaten Tanah Bumbu,3.1745,Baik
+2023,5407,Pemerintah Kabupaten Tanah Datar,3.2175,Baik
+2023,6802,Pemerintah Kabupaten Tanah Laut,3.123,Baik
+2023,5502,Pemerintah Kabupaten Tanjung Jabung Barat,1.7145,Kurang
+2023,5209,Pemerintah Kabupaten Tapanuli Selatan,2.6915,Baik
+2023,5208,Pemerintah Kabupaten Tapanuli Utara,2.6915,Baik
+2023,6111,Pemerintah Kabupaten Tasikmalaya,3.0055,Baik
+2023,6407,Pemerintah Kabupaten Tegal,3.074,Baik
+2023,8205,Pemerintah Kabupaten Teluk Bintuni,1.525,Kurang
+2023,8206,Pemerintah Kabupaten Teluk Wondama,1.9405,Cukup
+2023,6420,Pemerintah Kabupaten Temanggung,2.7965,Baik
+2023,7703,Pemerintah Kabupaten Timor Tengah Utara,2.0875,Cukup
+2023,7209,Pemerintah Kabupaten Tojo Una Una,2.126,Cukup
+2023,6520,Pemerintah Kabupaten Trenggalek,4.2095,Sangat Baik
+2023,6528,Pemerintah Kabupaten Tuban,3.8975,Sangat Baik
+2023,6518,Pemerintah Kabupaten Tulungagung,3.087,Baik
+2023,6421,Pemerintah Kabupaten Wonosobo,3.5425,Sangat Baik
+2023,7871,Pemerintah Kota Ambon,2.2465,Cukup
+2023,6972,Pemerintah Kota Balikpapan,3.748,Sangat Baik
+2023,6171,Pemerintah Kota Bandung,3.9825,Sangat Baik
+2023,6179,Pemerintah Kota Banjar,3.0035,Baik
+2023,6872,Pemerintah Kota Banjarbaru,2.676,Baik
+2023,6579,Pemerintah Kota Batu,3.348,Baik
+2023,7472,Pemerintah Kota Bau Bau,1.9535,Cukup
+2023,6175,Pemerintah Kota Bekasi,3.0115,Baik
+2023,5871,Pemerintah Kota Bengkulu,2.6065,Baik
+2023,5273,Pemerintah Kota Binjai,2.975,Baik
+2023,6172,Pemerintah Kota Bogor,3.721,Sangat Baik
+2023,5471,Pemerintah Kota Bukittinggi,2.49,Cukup
+2023,6177,Pemerintah Kota Cimahi,4.023,Sangat Baik
+2023,6174,Pemerintah Kota Cirebon,3.553,Sangat Baik
+2023,7571,Pemerintah Kota Denpasar,3.798,Sangat Baik
+2023,6176,Pemerintah Kota Depok,3.7015,Sangat Baik
+2023,7171,Pemerintah Kota Gorontalo,2.59,Cukup
+2023,5571,Pemerintah Kota Jambi,4.265,Sangat Baik
+2023,7074,Pemerintah Kota Kotamobagu,2.726,Baik
+2023,5173,Pemerintah Kota Langsa,1.8355,Cukup
+2023,5673,Pemerintah Kota Lubuk Linggau,2.8605,Baik
+2023,6578,Pemerintah Kota Madiun,4.4515,Sangat Baik
+2023,6475,Pemerintah Kota Magelang,3.359,Baik
+2023,7371,Pemerintah Kota Makassar,3.409,Baik
+2023,5271,Pemerintah Kota Medan,2.7655,Baik
+2023,6572,Pemerintah Kota Mojokerto,4.2625,Sangat Baik
+2023,5277,Pemerintah Kota Padang Sidempuan,2.4855,Cukup
+2023,5672,Pemerintah Kota Pagar Alam,2.139,Cukup
+2023,7373,Pemerintah Kota Palopo,3.307,Baik
+2023,7271,Pemerintah Kota Palu,2.5425,Cukup
+2023,5771,Pemerintah Kota Pangkal Pinang,2.8655,Baik
+2023,5477,Pemerintah Kota Pariaman,2.6505,Baik
+2023,6574,Pemerintah Kota Pasuruan,3.615,Sangat Baik
+2023,6473,Pemerintah Kota Pekalongan,3.2925,Baik
+2023,5371,Pemerintah Kota Pekanbaru,3.415,Baik
+2023,6472,Pemerintah Kota Salatiga,3.257,Baik
+2023,6971,Pemerintah Kota Samarinda,3.138,Baik
+2023,6471,Pemerintah Kota Semarang,3.8925,Sangat Baik
+2023,6273,Pemerintah Kota Serang,2.5985,Cukup
+2023,6672,Pemerintah Kota Singkawang,3.3295,Baik
+2023,6173,Pemerintah Kota Sukabumi,2.978,Baik
+2023,6571,Pemerintah Kota Surabaya,4.485,Sangat Baik
+2023,6476,Pemerintah Kota Surakarta,3.7415,Sangat Baik
+2023,6271,Pemerintah Kota Tangerang,2.9685,Baik
+2023,6274,Pemerintah Kota Tangerang Selatan,3.1775,Baik
+2023,5272,Pemerintah Kota Tebing Tinggi,3.0065,Baik
+2023,6474,Pemerintah Kota Tegal,3.763,Sangat Baik
+2023,7971,Pemerintah Kota Ternate,1.2025,Kurang
+2023,7073,Pemerintah Kota Tomohon,3.004,Baik
+2023,5100,Pemerintah Provinsi Aceh,3.6185,Sangat Baik
+2023,7500,Pemerintah Provinsi Bali,4.068,Sangat Baik
+2023,6200,Pemerintah Provinsi Banten,3.39,Baik
+2023,5800,Pemerintah Provinsi Bengkulu,3.1165,Baik
+2023,6300,Pemerintah Provinsi Daerah Istimewa Yogyakarta,4.224,Sangat Baik
+2023,6000,Pemerintah Provinsi Dki Jakarta,4.205,Sangat Baik
+2023,7100,Pemerintah Provinsi Gorontalo,3.2195,Baik
+2023,5500,Pemerintah Provinsi Jambi,3.3065,Baik
+2023,6100,Pemerintah Provinsi Jawa Barat,4.141,Sangat Baik
+2023,6400,Pemerintah Provinsi Jawa Tengah,4.259,Sangat Baik
+2023,6500,Pemerintah Provinsi Jawa Timur,3.623,Sangat Baik
+2023,6600,Pemerintah Provinsi Kalimantan Barat,3.576,Sangat Baik
+2023,6800,Pemerintah Provinsi Kalimantan Selatan,2.6905,Baik
+2023,6900,Pemerintah Provinsi Kalimantan Timur,2.9075,Baik
+2023,8400,Pemerintah Provinsi Kalimantan Utara,2.8325,Baik
+2023,5700,Pemerintah Provinsi Kepulauan Bangka Belitung,3.137,Baik
+2023,8100,Pemerintah Provinsi Kepulauan Riau,2.6805,Baik
+2023,5900,Pemerintah Provinsi Lampung,3.81,Sangat Baik
+2023,7900,Pemerintah Provinsi Maluku Utara,2.485,Cukup
+2023,7700,Pemerintah Provinsi Nusa Tenggara Timur,3.832,Sangat Baik
+2023,8000,Pemerintah Provinsi Papua,1.9115,Cukup
+2023,8800,Pemerintah Provinsi Papua Barat Daya,1.76,Kurang
+2023,8700,Pemerintah Provinsi Papua Pegunungan,1.0,Kurang
+2023,8500,Pemerintah Provinsi Papua Selatan,1.973,Cukup
+2023,5300,Pemerintah Provinsi Riau,3.005,Baik
+2023,8300,Pemerintah Provinsi Sulawesi Barat,2.887,Baik
+2023,7300,Pemerintah Provinsi Sulawesi Selatan,3.0855,Baik
+2023,7200,Pemerintah Provinsi Sulawesi Tengah,3.143,Baik
+2023,7400,Pemerintah Provinsi Sulawesi Tenggara,2.5875,Cukup
+2023,7000,Pemerintah Provinsi Sulawesi Utara,2.302,Cukup
+2023,5400,Pemerintah Provinsi Sumatera Barat,3.7495,Sangat Baik
+2023,5600,Pemerintah Provinsi Sumatera Selatan,2.616,Baik
+2023,4025,Perpustakaan Nasional,3.5645,Sangat Baik
+2023,4058,Radio Republik Indonesia,3.315,Baik
+2023,4008,Sekretariat Jenderal Badan Pemeriksa Keuangan,3.6295,Sangat Baik
+2023,4050,Sekretariat Jenderal Dewan Perwakilan Daerah,2.242,Cukup
+2023,4006,Sekretariat Jenderal Dewan Perwakilan Rakyat,3.569,Sangat Baik
+2023,4049,Sekretariat Jenderal Komisi Yudisial,3.21,Baik
+2023,4007,Sekretariat Jenderal Mahkamah Agung RI,3.185,Baik
+2023,4046,Sekretariat Jenderal Mahkamah Konstitusi,3.3595,Baik
+2023,4004,Sekretariat Jenderal Majelis Permusyawaratan Rakyat,2.9325,Baik
+2023,4057,Televisi Republik Indonesia,2.473,Cukup
+2024,4018,Arsip Nasional Republik Indonesia,3.8755,Sangat Baik
+2024,4019,Badan Informasi Geospasial,3.881,Sangat Baik
+2024,4003,Badan Intelijen Negara,4.202,Sangat Baik
+2024,4052,Badan Keamanan Laut Republik Indonesia,3.572,Sangat Baik
+2024,4011,Badan Kepegawaian Negara,4.1925,Sangat Baik
+2024,4040,Badan Narkotika Nasional,3.381,Baik
+2024,4053,Badan Nasional Pencarian dan Pertolongan,3.63,Sangat Baik
+2024,4059,Badan Nasional Pengelola Perbatasan,3.7515,Sangat Baik
+2024,4062,Badan Pengawas Pemilihan Umum,3.465,Baik
+2024,4028,Badan Pengawas Tenaga Nuklir,3.9115,Sangat Baik
+2024,4023,Badan Pengawasan Keuangan dan Pembangunan,4.314,Sangat Baik
+2024,4031,Badan Pengawasan Obat dan Makanan,4.528,Memuaskan
+2024,4016,Badan Pusat Statistik,4.531,Memuaskan
+2024,4010,Badan Siber dan Sandi Negara,4.0645,Sangat Baik
+2024,4027,Badan Standardisasi Nasional,3.805,Sangat Baik
+2024,4615,Dewan Pertahanan Nasional,4.065,Sangat Baik
+2024,4604,Kantor Staf Presiden,3.9325,Sangat Baik
+2024,4002,Kejaksaan Agung,4.13,Sangat Baik
+2024,3012,Kementerian Agama,4.63,Memuaskan
+2024,4024,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,4.097,Sangat Baik
+2024,3001,Kementerian Dalam Negeri,4.2075,Sangat Baik
+2024,2120,Kementerian Desa dan Pembangunan Daerah Tertinggal,4.4575,Sangat Baik
+2024,3008,Kementerian Energi dan Sumber Daya Mineral,3.6,Sangat Baik
+2024,3004,Kementerian Hukum,4.361,Sangat Baik
+2024,4021,Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal,3.538,Sangat Baik
+2024,3010,Kementerian Kebudayaan,4.0185,Sangat Baik
+2024,3015,Kementerian Kehutanan,3.988,Sangat Baik
+2024,3016,Kementerian Kelautan dan Perikanan,3.99,Sangat Baik
+2024,4020,Kementerian Kependudukan dan Pembangunan Keluarga/Badan Kependudukan dan Keluarga Berencana Nasional,3.505,Sangat Baik
+2024,3011,Kementerian Kesehatan,3.7255,Sangat Baik
+2024,3013,Kementerian Ketenagakerjaan,3.4225,Baik
+2024,3005,Kementerian Keuangan,4.7425,Memuaskan
+2024,3018,Kementerian Komunikasi dan Digital,4.745,Memuaskan
+2024,1030,Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan,3.459,Baik
+2024,1020,Kementerian Koordinator Bidang Perekonomian,3.9975,Sangat Baik
+2024,1010,Kementerian Koordinator Bidang Politik dan Keamanan,3.084,Baik
+2024,2010,Kementerian Koperasi,3.9835,Sangat Baik
+2024,3002,Kementerian Luar Negeri,3.927,Sangat Baik
+2024,3022,Kementerian Pariwisata,4.675,Memuaskan
+2024,3021,Kementerian Pekerjaan Umum,4.349,Sangat Baik
+2024,2100,Kementerian Pemuda dan Olahraga,3.75,Sangat Baik
+2024,2060,Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi,4.326,Sangat Baik
+2024,2000,"Kementerian Pendidikan Tinggi, Sains, dan Teknologi",4.1875,Sangat Baik
+2024,3019,Kementerian Perdagangan,4.2175,Sangat Baik
+2024,4017,Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional,4.152,Sangat Baik
+2024,3009,Kementerian Perhubungan,4.5975,Memuaskan
+2024,3020,Kementerian Perindustrian,3.4415,Baik
+2024,3003,Kementerian Pertahanan,3.8775,Sangat Baik
+2024,3006,Kementerian Pertanian,4.004,Sangat Baik
+2024,4001,Kementerian Sekretariat Negara,3.948,Sangat Baik
+2024,3014,Kementerian Sosial,3.5785,Sangat Baik
+2024,4106,Komisi Kepolisian Nasional,2.2195,Cukup
+2024,4047,Komisi Pemberantasan Tindak Pidana Korupsi,4.364,Sangat Baik
+2024,4041,Komisi Pemilihan Umum,3.53,Sangat Baik
+2024,4100,Komisi Penyiaran Indonesia,2.651,Baik
+2024,4054,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,3.952,Sangat Baik
+2024,4056,Ombudsman Republik Indonesia,3.925,Sangat Baik
+2024,5114,Pemerintah Kabupaten Aceh Tamiang,2.8565,Baik
+2024,5401,Pemerintah Kabupaten Agam,2.5605,Cukup
+2024,7705,Pemerintah Kabupaten Alor,2.192,Cukup
+2024,8015,Pemerintah Kabupaten Asmat,1.025,Kurang
+2024,7507,Pemerintah Kabupaten Badung,3.871,Sangat Baik
+2024,6108,Pemerintah Kabupaten Bandung,3.9805,Sangat Baik
+2024,7204,Pemerintah Kabupaten Banggai,3.585,Sangat Baik
+2024,5703,Pemerintah Kabupaten Bangka Barat,3.159,Baik
+2024,5704,Pemerintah Kabupaten Bangka Tengah,4.0685,Sangat Baik
+2024,6301,Pemerintah Kabupaten Bantul,4.175,Sangat Baik
+2024,6415,Pemerintah Kabupaten Banyumas,4.09,Sangat Baik
+2024,6511,Pemerintah Kabupaten Banyuwangi,4.765,Memuaskan
+2024,6406,Pemerintah Kabupaten Batang,3.5465,Sangat Baik
+2024,5501,Pemerintah Kabupaten Batanghari,3.548,Sangat Baik
+2024,6104,Pemerintah Kabupaten Bekasi,4.076,Sangat Baik
+2024,5706,Pemerintah Kabupaten Belitung Timur,4.16,Sangat Baik
+2024,6414,Pemerintah Kabupaten Blora,3.28,Baik
+2024,7102,Pemerintah Kabupaten Boalemo,2.4025,Cukup
+2024,6101,Pemerintah Kabupaten Bogor,4.1,Sangat Baik
+2024,6527,Pemerintah Kabupaten Bojonegoro,4.138,Sangat Baik
+2024,7002,Pemerintah Kabupaten Bolaang Mongondow,2.7265,Baik
+2024,6425,Pemerintah Kabupaten Boyolali,3.8925,Sangat Baik
+2024,6408,Pemerintah Kabupaten Brebes,2.844,Baik
+2024,7501,Pemerintah Kabupaten Buleleng,3.686,Sangat Baik
+2024,7415,Pemerintah Kabupaten Buton Tengah,2.6295,Baik
+2024,6112,Pemerintah Kabupaten Ciamis,3.6475,Sangat Baik
+2024,6103,Pemerintah Kabupaten Cianjur,3.7505,Sangat Baik
+2024,5207,Pemerintah Kabupaten Dairi,2.6915,Baik
+2024,6403,Pemerintah Kabupaten Demak,3.933,Sangat Baik
+2024,8033,Pemerintah Kabupaten Dogiyai,1.53,Kurang
+2024,6110,Pemerintah Kabupaten Garut,3.89,Sangat Baik
+2024,7101,Pemerintah Kabupaten Gorontalo,2.683,Baik
+2024,6501,Pemerintah Kabupaten Gresik,4.32,Sangat Baik
+2024,6303,Pemerintah Kabupaten Gunungkidul,3.9645,Sangat Baik
+2024,6804,Pemerintah Kabupaten Hulu Sungai Selatan,4.0865,Sangat Baik
+2024,5304,Pemerintah Kabupaten Indragiri Hulu,2.887,Baik
+2024,6115,Pemerintah Kabupaten Indramayu,3.9305,Sangat Baik
+2024,7313,Pemerintah Kabupaten Jeneponto,3.1005,Baik
+2024,6412,Pemerintah Kabupaten Jepara,3.509,Sangat Baik
+2024,6105,Pemerintah Kabupaten Karawang,4.4045,Sangat Baik
+2024,6423,Pemerintah Kabupaten Kebumen,4.0705,Sangat Baik
+2024,6517,Pemerintah Kabupaten Kediri,4.625,Memuaskan
+2024,7805,Pemerintah Kabupaten Kepulauan Aru,2.4115,Cukup
+2024,6424,Pemerintah Kabupaten Klaten,4.07,Sangat Baik
+2024,6410,Pemerintah Kabupaten Kudus,4.229,Sangat Baik
+2024,6529,Pemerintah Kabupaten Lamongan,4.18,Sangat Baik
+2024,5203,Pemerintah Kabupaten Langkat,3.6575,Sangat Baik
+2024,7309,Pemerintah Kabupaten Luwu,2.596,Cukup
+2024,6522,Pemerintah Kabupaten Madiun,4.31,Sangat Baik
+2024,6116,Pemerintah Kabupaten Majalengka,2.937,Baik
+2024,8305,Pemerintah Kabupaten Majene,3.0375,Baik
+2024,6513,Pemerintah Kabupaten Malang,3.742,Sangat Baik
+2024,7802,Pemerintah Kabupaten Maluku Tenggara,1.96,Cukup
+2024,8302,Pemerintah Kabupaten Mamuju,2.4185,Cukup
+2024,8306,Pemerintah Kabupaten Mamuju Tengah,2.2795,Cukup
+2024,7715,Pemerintah Kabupaten Manggarai Barat,3.4695,Baik
+2024,7716,Pemerintah Kabupaten Manggarai Timur,2.64,Baik
+2024,5912,Pemerintah Kabupaten Mesuji,3.991,Sangat Baik
+2024,7004,Pemerintah Kabupaten Minahasa Selatan,2.477,Cukup
+2024,7006,Pemerintah Kabupaten Minahasa Utara,3.367,Baik
+2024,6502,Pemerintah Kabupaten Mojokerto,4.16,Sangat Baik
+2024,7416,Pemerintah Kabupaten Muna Barat,1.817,Cukup
+2024,5115,Pemerintah Kabupaten Nagan Raya,2.944,Baik
+2024,6519,Pemerintah Kabupaten Nganjuk,3.8435,Sangat Baik
+2024,5224,Pemerintah Kabupaten Nias Barat,1.7975,Kurang
+2024,5602,Pemerintah Kabupaten Ogan Komering Ulu,2.617,Baik
+2024,5609,Pemerintah Kabupaten Ogan Komering Ulu Selatan,2.4025,Cukup
+2024,6526,Pemerintah Kabupaten Pacitan,3.4985,Baik
+2024,6506,Pemerintah Kabupaten Pamekasan,3.92,Sangat Baik
+2024,6118,Pemerintah Kabupaten Pangandaran,3.555,Sangat Baik
+2024,6514,Pemerintah Kabupaten Pasuruan,3.8775,Sangat Baik
+2024,6409,Pemerintah Kabupaten Pati,3.745,Sangat Baik
+2024,6910,Pemerintah Kabupaten Penajam Paser Utara,2.87,Baik
+2024,5406,Pemerintah Kabupaten Pesisir Selatan,4.225,Sangat Baik
+2024,5118,Pemerintah Kabupaten Pidie Jaya,2.6125,Baik
+2024,7301,Pemerintah Kabupaten Pinrang,3.494,Baik
+2024,5911,Pemerintah Kabupaten Pringsewu,3.053,Baik
+2024,7907,Pemerintah Kabupaten Pulau Morotai,1.9735,Cukup
+2024,6417,Pemerintah Kabupaten Purbalingga,3.927,Sangat Baik
+2024,6413,Pemerintah Kabupaten Rembang,3.987,Sangat Baik
+2024,5217,Pemerintah Kabupaten Samosir,2.703,Baik
+2024,6401,Pemerintah Kabupaten Semarang,3.3065,Baik
+2024,7806,Pemerintah Kabupaten Seram Bagian Barat,1.9025,Cukup
+2024,6201,Pemerintah Kabupaten Serang,3.725,Sangat Baik
+2024,5309,Pemerintah Kabupaten Siak,3.5395,Sangat Baik
+2024,6503,Pemerintah Kabupaten Sidoarjo,3.9615,Sangat Baik
+2024,6510,Pemerintah Kabupaten Situbondo,4.206,Sangat Baik
+2024,6426,Pemerintah Kabupaten Sragen,4.335,Sangat Baik
+2024,6427,Pemerintah Kabupaten Sukoharjo,4.447,Sangat Baik
+2024,6109,Pemerintah Kabupaten Sumedang,4.505,Memuaskan
+2024,7508,Pemerintah Kabupaten Tabanan,3.5385,Sangat Baik
+2024,6802,Pemerintah Kabupaten Tanah Laut,3.1205,Baik
+2024,6204,Pemerintah Kabupaten Tangerang,3.9075,Sangat Baik
+2024,5209,Pemerintah Kabupaten Tapanuli Selatan,3.1355,Baik
+2024,5208,Pemerintah Kabupaten Tapanuli Utara,2.849,Baik
+2024,6111,Pemerintah Kabupaten Tasikmalaya,3.7595,Sangat Baik
+2024,6407,Pemerintah Kabupaten Tegal,3.162,Baik
+2024,6420,Pemerintah Kabupaten Temanggung,3.6415,Sangat Baik
+2024,6520,Pemerintah Kabupaten Trenggalek,4.219,Sangat Baik
+2024,6528,Pemerintah Kabupaten Tuban,4.2385,Sangat Baik
+2024,6429,Pemerintah Kabupaten Wonogiri,4.2,Sangat Baik
+2024,6421,Pemerintah Kabupaten Wonosobo,3.7885,Sangat Baik
+2024,6972,Pemerintah Kota Balikpapan,3.96,Sangat Baik
+2024,5172,Pemerintah Kota Banda Aceh,3.695,Sangat Baik
+2024,6171,Pemerintah Kota Bandung,4.5925,Memuaskan
+2024,6179,Pemerintah Kota Banjar,3.5825,Sangat Baik
+2024,6871,Pemerintah Kota Banjarmasin,4.055,Sangat Baik
+2024,8171,Pemerintah Kota Batam,3.7655,Sangat Baik
+2024,6579,Pemerintah Kota Batu,3.5735,Sangat Baik
+2024,6175,Pemerintah Kota Bekasi,3.8255,Sangat Baik
+2024,5871,Pemerintah Kota Bengkulu,2.625,Baik
+2024,6576,Pemerintah Kota Blitar,4.114,Sangat Baik
+2024,6172,Pemerintah Kota Bogor,4.078,Sangat Baik
+2024,5471,Pemerintah Kota Bukittinggi,2.4905,Cukup
+2024,6177,Pemerintah Kota Cimahi,4.149,Sangat Baik
+2024,6174,Pemerintah Kota Cirebon,4.1285,Sangat Baik
+2024,7571,Pemerintah Kota Denpasar,3.9605,Sangat Baik
+2024,6176,Pemerintah Kota Depok,4.317,Sangat Baik
+2024,5373,Pemerintah Kota Dumai,3.9015,Sangat Baik
+2024,5571,Pemerintah Kota Jambi,4.32,Sangat Baik
+2024,7471,Pemerintah Kota Kendari,3.232,Baik
+2024,6578,Pemerintah Kota Madiun,4.5715,Memuaskan
+2024,7371,Pemerintah Kota Makassar,4.015,Sangat Baik
+2024,6573,Pemerintah Kota Malang,4.241,Sangat Baik
+2024,7071,Pemerintah Kota Manado,3.93,Sangat Baik
+2024,7671,Pemerintah Kota Mataram,3.554,Sangat Baik
+2024,5971,Pemerintah Kota Metro,3.336,Baik
+2024,6572,Pemerintah Kota Mojokerto,4.315,Sangat Baik
+2024,5475,Pemerintah Kota Padang,3.961,Sangat Baik
+2024,5672,Pemerintah Kota Pagar Alam,2.535,Cukup
+2024,7271,Pemerintah Kota Palu,2.5755,Cukup
+2024,6574,Pemerintah Kota Pasuruan,4.0745,Sangat Baik
+2024,6473,Pemerintah Kota Pekalongan,3.7595,Sangat Baik
+2024,6575,Pemerintah Kota Probolinggo,4.0405,Sangat Baik
+2024,6471,Pemerintah Kota Semarang,3.95,Sangat Baik
+2024,6273,Pemerintah Kota Serang,2.6115,Baik
+2024,8271,Pemerintah Kota Sorong,1.7825,Kurang
+2024,6571,Pemerintah Kota Surabaya,4.54,Memuaskan
+2024,6476,Pemerintah Kota Surakarta,4.3025,Sangat Baik
+2024,6271,Pemerintah Kota Tangerang,3.849,Sangat Baik
+2024,6274,Pemerintah Kota Tangerang Selatan,3.482,Baik
+2024,8471,Pemerintah Kota Tarakan,3.106,Baik
+2024,5272,Pemerintah Kota Tebing Tinggi,3.7895,Sangat Baik
+2024,6474,Pemerintah Kota Tegal,3.95,Sangat Baik
+2024,7971,Pemerintah Kota Ternate,1.894,Cukup
+2024,7073,Pemerintah Kota Tomohon,3.0315,Baik
+2024,5100,Pemerintah Provinsi Aceh,3.635,Sangat Baik
+2024,7500,Pemerintah Provinsi Bali,4.304,Sangat Baik
+2024,6200,Pemerintah Provinsi Banten,3.4695,Baik
+2024,5800,Pemerintah Provinsi Bengkulu,3.919,Sangat Baik
+2024,6300,Pemerintah Provinsi Daerah Istimewa Yogyakarta,4.5325,Memuaskan
+2024,6000,Pemerintah Provinsi Dki Jakarta,4.457,Sangat Baik
+2024,7100,Pemerintah Provinsi Gorontalo,4.13,Sangat Baik
+2024,6100,Pemerintah Provinsi Jawa Barat,4.725,Memuaskan
+2024,6400,Pemerintah Provinsi Jawa Tengah,4.4195,Sangat Baik
+2024,6500,Pemerintah Provinsi Jawa Timur,4.4255,Sangat Baik
+2024,6600,Pemerintah Provinsi Kalimantan Barat,3.581,Sangat Baik
+2024,6800,Pemerintah Provinsi Kalimantan Selatan,3.627,Sangat Baik
+2024,6900,Pemerintah Provinsi Kalimantan Timur,3.7885,Sangat Baik
+2024,8400,Pemerintah Provinsi Kalimantan Utara,3.7875,Sangat Baik
+2024,5700,Pemerintah Provinsi Kepulauan Bangka Belitung,4.1075,Sangat Baik
+2024,5900,Pemerintah Provinsi Lampung,4.0915,Sangat Baik
+2024,7700,Pemerintah Provinsi Nusa Tenggara Timur,3.891,Sangat Baik
+2024,8200,Pemerintah Provinsi Papua Barat,2.282,Cukup
+2024,5300,Pemerintah Provinsi Riau,3.754,Sangat Baik
+2024,8300,Pemerintah Provinsi Sulawesi Barat,3.7035,Sangat Baik
+2024,5400,Pemerintah Provinsi Sumatera Barat,3.8485,Sangat Baik
+2024,5600,Pemerintah Provinsi Sumatera Selatan,3.0,Baik
+2024,5200,Pemerintah Provinsi Sumatera Utara,3.855,Sangat Baik
+2024,4025,Perpustakaan Nasional,4.1205,Sangat Baik
+2024,4055,Pusat Pelaporan dan Analisis Transaksi Keuangan,4.66,Memuaskan
+2024,4008,Sekretariat Jenderal Badan Pemeriksa Keuangan,3.813,Sangat Baik
+2024,4050,Sekretariat Jenderal Dewan Perwakilan Daerah,2.989,Baik
+2024,4006,Sekretariat Jenderal Dewan Perwakilan Rakyat,4.2335,Sangat Baik
+2024,4007,Sekretariat Jenderal Mahkamah Agung RI,3.519,Sangat Baik
+2024,4004,Sekretariat Jenderal Majelis Permusyawaratan Rakyat,3.0035,Baik
+2025,4018,Arsip Nasional Republik Indonesia,4.0125,Sangat Baik
+2025,4019,Badan Informasi Geospasial,4.2795,Sangat Baik
+2025,4052,Badan Keamanan Laut Republik Indonesia,3.707,Sangat Baik
+2025,4011,Badan Kepegawaian Negara,4.56,Memuaskan
+2025,4060,Badan Nasional Penanggulangan Terorisme,3.334,Baik
+2025,4023,Badan Pengawasan Keuangan dan Pembangunan,4.447,Sangat Baik
+2025,4024,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,4.314,Sangat Baik
+2025,3008,Kementerian Energi dan Sumber Daya Mineral,4.1075,Sangat Baik
+2025,4021,Kementerian Investasi dan Hilirisasi/Badan Koordinasi Penanaman Modal,3.7245,Sangat Baik
+2025,3013,Kementerian Ketenagakerjaan,4.0515,Sangat Baik
+2025,3018,Kementerian Komunikasi dan Digital,4.7625,Memuaskan
+2025,1030,Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan,4.2125,Sangat Baik
+2025,2060,Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi,4.88,Memuaskan
+2025,2000,"Kementerian Pendidikan Tinggi, Sains, dan Teknologi",4.47,Sangat Baik
+2025,4017,Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional,4.562,Memuaskan
+2025,3020,Kementerian Perindustrian,3.6525,Sangat Baik
+2025,3003,Kementerian Pertahanan,4.1975,Sangat Baik
+2025,3006,Kementerian Pertanian,4.2325,Sangat Baik
+2025,4106,Komisi Kepolisian Nasional,2.6535,Baik
+2025,4041,Komisi Pemilihan Umum,3.69,Sangat Baik
+2025,4061,Komisi Pengawas Persaingan Usaha,3.2305,Baik
+2025,4012,Lembaga Administrasi Negara,4.3945,Sangat Baik
+2025,4054,Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah,4.204,Sangat Baik
+2025,5112,Pemerintah Kabupaten Aceh Barat Daya,3.003,Baik
+2025,5116,Pemerintah Kabupaten Aceh Jaya,2.9795,Baik
+2025,5105,Pemerintah Kabupaten Aceh Selatan,2.9525,Baik
+2025,5107,Pemerintah Kabupaten Aceh Tengah,2.594,Cukup
+2025,5103,Pemerintah Kabupaten Aceh Utara,2.156,Cukup
+2025,5401,Pemerintah Kabupaten Agam,2.9605,Baik
+2025,8015,Pemerintah Kabupaten Asmat,1.4,Kurang
+2025,7507,Pemerintah Kabupaten Badung,4.439,Sangat Baik
+2025,6811,Pemerintah Kabupaten Balangan,3.825,Sangat Baik
+2025,5701,Pemerintah Kabupaten Bangka,3.0025,Baik
+2025,7506,Pemerintah Kabupaten Bangli,2.786,Baik
+2025,6415,Pemerintah Kabupaten Banyumas,4.45,Sangat Baik
+2025,6511,Pemerintah Kabupaten Banyuwangi,4.87,Memuaskan
+2025,6806,Pemerintah Kabupaten Barito Kuala,3.2765,Baik
+2025,6703,Pemerintah Kabupaten Barito Selatan,3.667,Sangat Baik
+2025,7316,Pemerintah Kabupaten Barru,3.21,Baik
+2025,5501,Pemerintah Kabupaten Batanghari,3.669,Sangat Baik
+2025,5221,Pemerintah Kabupaten Batu Bara,2.74,Baik
+2025,6104,Pemerintah Kabupaten Bekasi,4.48,Sangat Baik
+2025,5702,Pemerintah Kabupaten Belitung,4.15,Sangat Baik
+2025,5302,Pemerintah Kabupaten Bengkalis,3.0075,Baik
+2025,5802,Pemerintah Kabupaten Bengkulu Selatan,3.0885,Baik
+2025,5801,Pemerintah Kabupaten Bengkulu Utara,3.3805,Baik
+2025,6904,Pemerintah Kabupaten Berau,2.4815,Cukup
+2025,8002,Pemerintah Kabupaten Biak Numfor,1.4125,Kurang
+2025,8101,Pemerintah Kabupaten Bintan,3.408,Baik
+2025,6521,Pemerintah Kabupaten Blitar,3.8835,Sangat Baik
+2025,6101,Pemerintah Kabupaten Bogor,4.339,Sangat Baik
+2025,7012,Pemerintah Kabupaten Bolaang Mongondow Selatan,2.8545,Baik
+2025,7407,Pemerintah Kabupaten Bombana,3.2905,Baik
+2025,7104,Pemerintah Kabupaten Bone Bolango,3.115,Baik
+2025,6408,Pemerintah Kabupaten Brebes,3.29,Baik
+2025,7205,Pemerintah Kabupaten Buol,3.5975,Sangat Baik
+2025,7402,Pemerintah Kabupaten Buton,2.2605,Cukup
+2025,7415,Pemerintah Kabupaten Buton Tengah,2.7575,Baik
+2025,7410,Pemerintah Kabupaten Buton Utara,2.3325,Cukup
+2025,6103,Pemerintah Kabupaten Cianjur,4.177,Sangat Baik
+2025,6113,Pemerintah Kabupaten Cirebon,3.7285,Sangat Baik
+2025,5207,Pemerintah Kabupaten Dairi,2.7615,Baik
+2025,5201,Pemerintah Kabupaten Deli Serdang,3.8645,Sangat Baik
+2025,6403,Pemerintah Kabupaten Demak,4.086,Sangat Baik
+2025,7606,Pemerintah Kabupaten Dompu,2.9855,Baik
+2025,7708,Pemerintah Kabupaten Ende,2.605,Baik
+2025,8207,Pemerintah Kabupaten Fak Fak,2.285,Cukup
+2025,7105,Pemerintah Kabupaten Gorontalo Utara,3.163,Baik
+2025,6707,Pemerintah Kabupaten Gunung Mas,2.8045,Baik
+2025,6303,Pemerintah Kabupaten Gunungkidul,4.0685,Sangat Baik
+2025,6804,Pemerintah Kabupaten Hulu Sungai Selatan,4.3125,Sangat Baik
+2025,6805,Pemerintah Kabupaten Hulu Sungai Tengah,3.483,Baik
+2025,6809,Pemerintah Kabupaten Hulu Sungai Utara,2.903,Baik
+2025,5305,Pemerintah Kabupaten Indragiri Hilir,2.961,Baik
+2025,5304,Pemerintah Kabupaten Indragiri Hulu,3.2345,Baik
+2025,6412,Pemerintah Kabupaten Jepara,3.749,Sangat Baik
+2025,8208,Pemerintah Kabupaten Kaimana,2.21,Cukup
+2025,6701,Pemerintah Kabupaten Kapuas,3.174,Baik
+2025,6605,Pemerintah Kabupaten Kapuas Hulu,3.282,Baik
+2025,6428,Pemerintah Kabupaten Karanganyar,4.03,Sangat Baik
+2025,7505,Pemerintah Kabupaten Karangasem,2.977,Baik
+2025,5202,Pemerintah Kabupaten Karo,3.294,Baik
+2025,6711,Pemerintah Kabupaten Katingan,4.039,Sangat Baik
+2025,5804,Pemerintah Kabupaten Kaur,2.642,Baik
+2025,5409,Pemerintah Kabupaten Kepulauan Mentawai,2.604,Baik
+2025,7314,Pemerintah Kabupaten Kepulauan Selayar,2.774,Baik
+2025,7903,Pemerintah Kabupaten Kepulauan Sula,2.15,Cukup
+2025,8004,Pemerintah Kabupaten Kepulauan Yapen,2.07,Cukup
+2025,5505,Pemerintah Kabupaten Kerinci,2.3535,Cukup
+2025,6424,Pemerintah Kabupaten Klaten,4.215,Sangat Baik
+2025,7503,Pemerintah Kabupaten Klungkung,3.6675,Sangat Baik
+2025,7404,Pemerintah Kabupaten Kolaka,3.785,Sangat Baik
+2025,7406,Pemerintah Kabupaten Kolaka Utara,2.708,Baik
+2025,7401,Pemerintah Kabupaten Konawe,3.041,Baik
+2025,7405,Pemerintah Kabupaten Konawe Selatan,3.8665,Sangat Baik
+2025,6705,Pemerintah Kabupaten Kotawaringin Barat,3.1765,Baik
+2025,6611,Pemerintah Kabupaten Kubu Raya,3.4795,Baik
+2025,6114,Pemerintah Kabupaten Kuningan,3.769,Sangat Baik
+2025,6907,Pemerintah Kabupaten Kutai Barat,2.651,Baik
+2025,6901,Pemerintah Kabupaten Kutai Kartanegara,3.2285,Baik
+2025,6908,Pemerintah Kabupaten Kutai Timur,3.16,Baik
+2025,5904,Pemerintah Kabupaten Lampung Barat,3.1935,Baik
+2025,5901,Pemerintah Kabupaten Lampung Selatan,3.336,Baik
+2025,5903,Pemerintah Kabupaten Lampung Utara,3.2455,Baik
+2025,6608,Pemerintah Kabupaten Landak,2.453,Cukup
+2025,5203,Pemerintah Kabupaten Langkat,4.13,Sangat Baik
+2025,5808,Pemerintah Kabupaten Lebong,3.447,Baik
+2025,5403,Pemerintah Kabupaten Lima Puluh Kota,3.393,Baik
+2025,7601,Pemerintah Kabupaten Lombok Barat,3.1675,Baik
+2025,7309,Pemerintah Kabupaten Luwu,2.7565,Baik
+2025,7325,Pemerintah Kabupaten Luwu Timur,3.3375,Baik
+2025,7322,Pemerintah Kabupaten Luwu Utara,3.2835,Baik
+2025,6419,Pemerintah Kabupaten Magelang,4.017,Sangat Baik
+2025,6116,Pemerintah Kabupaten Majalengka,3.9115,Sangat Baik
+2025,8028,Pemerintah Kabupaten Mamberamo Raya,1.9725,Cukup
+2025,8302,Pemerintah Kabupaten Mamuju,2.6295,Baik
+2025,8306,Pemerintah Kabupaten Mamuju Tengah,2.6205,Baik
+2025,7307,Pemerintah Kabupaten Maros,3.3045,Baik
+2025,6604,Pemerintah Kabupaten Mempawah,2.888,Baik
+2025,5504,Pemerintah Kabupaten Merangin,3.5,Sangat Baik
+2025,5912,Pemerintah Kabupaten Mesuji,4.066,Sangat Baik
+2025,8012,Pemerintah Kabupaten Mimika,2.52,Cukup
+2025,7004,Pemerintah Kabupaten Minahasa Selatan,2.671,Baik
+2025,5603,Pemerintah Kabupaten Muara Enim,3.7445,Sangat Baik
+2025,5601,Pemerintah Kabupaten Musi Banyuasin,3.7765,Sangat Baik
+2025,5605,Pemerintah Kabupaten Musi Rawas,3.2515,Baik
+2025,5115,Pemerintah Kabupaten Nagan Raya,2.944,Baik
+2025,8103,Pemerintah Kabupaten Natuna,3.6825,Sangat Baik
+2025,5211,Pemerintah Kabupaten Nias,3.8125,Sangat Baik
+2025,8403,Pemerintah Kabupaten Nunukan,3.49,Baik
+2025,5610,Pemerintah Kabupaten Ogan Ilir,2.962,Baik
+2025,6526,Pemerintah Kabupaten Pacitan,3.5565,Sangat Baik
+2025,5219,Pemerintah Kabupaten Padang Lawas,2.361,Cukup
+2025,5220,Pemerintah Kabupaten Padang Lawas Utara,2.573,Cukup
+2025,5405,Pemerintah Kabupaten Padang Pariaman,4.0695,Sangat Baik
+2025,6506,Pemerintah Kabupaten Pamekasan,4.05,Sangat Baik
+2025,6202,Pemerintah Kabupaten Pandeglang,3.7315,Sangat Baik
+2025,6411,Pemerintah Kabupaten Pemalang,3.3755,Baik
+2025,6910,Pemerintah Kabupaten Penajam Paser Utara,3.275,Baik
+2025,5675,Pemerintah Kabupaten Penukal Abab Lematang Ilir,2.9415,Baik
+2025,5909,Pemerintah Kabupaten Pesawaran,3.635,Sangat Baik
+2025,5913,Pemerintah Kabupaten Pesisir Barat,3.479,Baik
+2025,5406,Pemerintah Kabupaten Pesisir Selatan,4.625,Memuaskan
+2025,7301,Pemerintah Kabupaten Pinrang,3.7515,Sangat Baik
+2025,8304,Pemerintah Kabupaten Polewali Mandar,3.9965,Sangat Baik
+2025,7201,Pemerintah Kabupaten Poso,2.6825,Baik
+2025,5803,Pemerintah Kabupaten Rejang Lebong,3.6195,Sangat Baik
+2025,6413,Pemerintah Kabupaten Rembang,4.283,Sangat Baik
+2025,5307,Pemerintah Kabupaten Rokan Hulu,3.6925,Sangat Baik
+2025,7714,Pemerintah Kabupaten Rote Ndao,3.7575,Sangat Baik
+2025,7720,Pemerintah Kabupaten Sabu Raijua,2.6575,Baik
+2025,6505,Pemerintah Kabupaten Sampang,4.0355,Sangat Baik
+2025,6610,Pemerintah Kabupaten Sekadau,3.174,Baik
+2025,5805,Pemerintah Kabupaten Seluma,2.4305,Cukup
+2025,6401,Pemerintah Kabupaten Semarang,3.908,Sangat Baik
+2025,6201,Pemerintah Kabupaten Serang,3.9675,Sangat Baik
+2025,5218,Pemerintah Kabupaten Serdang Bedagai,2.8145,Baik
+2025,6712,Pemerintah Kabupaten Seruyan,2.9605,Baik
+2025,5408,Pemerintah Kabupaten Sijunjung,3.524,Sangat Baik
+2025,7706,Pemerintah Kabupaten Sikka,2.1275,Cukup
+2025,7310,Pemerintah Kabupaten Sinjai,3.5495,Sangat Baik
+2025,6510,Pemerintah Kabupaten Situbondo,4.3315,Sangat Baik
+2025,5404,Pemerintah Kabupaten Solok,3.7125,Sangat Baik
+2025,5410,Pemerintah Kabupaten Solok Selatan,3.5005,Sangat Baik
+2025,6709,Pemerintah Kabupaten Sukamara,2.962,Baik
+2025,7712,Pemerintah Kabupaten Sumba Barat,3.267,Baik
+2025,7717,Pemerintah Kabupaten Sumba Barat Daya,2.2395,Cukup
+2025,7719,Pemerintah Kabupaten Sumba Tengah,2.3055,Cukup
+2025,7711,Pemerintah Kabupaten Sumba Timur,2.788,Baik
+2025,7607,Pemerintah Kabupaten Sumbawa Barat,3.5085,Sangat Baik
+2025,6109,Pemerintah Kabupaten Sumedang,4.625,Memuaskan
+2025,6507,Pemerintah Kabupaten Sumenep,3.7785,Sangat Baik
+2025,7315,Pemerintah Kabupaten Takalar,2.9335,Baik
+2025,8404,Pemerintah Kabupaten Tana Tidung,3.2445,Baik
+2025,5906,Pemerintah Kabupaten Tanggamus,3.578,Sangat Baik
+2025,6803,Pemerintah Kabupaten Tapin,3.953,Sangat Baik
+2025,6111,Pemerintah Kabupaten Tasikmalaya,4.0035,Sangat Baik
+2025,6407,Pemerintah Kabupaten Tegal,3.9735,Sangat Baik
+2025,6420,Pemerintah Kabupaten Temanggung,3.8035,Sangat Baik
+2025,7703,Pemerintah Kabupaten Timor Tengah Utara,2.511,Cukup
+2025,7209,Pemerintah Kabupaten Tojo Una Una,3.1725,Baik
+2025,7203,Pemerintah Kabupaten Toli Toli,2.705,Baik
+2025,5905,Pemerintah Kabupaten Tulang Bawang,3.382,Baik
+2025,5910,Pemerintah Kabupaten Tulang Bawang Barat,2.621,Baik
+2025,8026,Pemerintah Kabupaten Waropen,1.765,Kurang
+2025,8031,Pemerintah Kabupaten Yalimo,1.2475,Kurang
+2025,6972,Pemerintah Kota Balikpapan,4.2185,Sangat Baik
+2025,5172,Pemerintah Kota Banda Aceh,3.7025,Sangat Baik
+2025,5972,Pemerintah Kota Bandar Lampung,3.205,Baik
+2025,6171,Pemerintah Kota Bandung,4.6575,Memuaskan
+2025,6179,Pemerintah Kota Banjar,3.99,Sangat Baik
+2025,6871,Pemerintah Kota Banjarmasin,4.11,Sangat Baik
+2025,8171,Pemerintah Kota Batam,4.2305,Sangat Baik
+2025,6175,Pemerintah Kota Bekasi,3.9595,Sangat Baik
+2025,5871,Pemerintah Kota Bengkulu,2.688,Baik
+2025,7672,Pemerintah Kota Bima,2.856,Baik
+2025,6973,Pemerintah Kota Bontang,3.7605,Sangat Baik
+2025,5471,Pemerintah Kota Bukittinggi,2.5605,Cukup
+2025,7571,Pemerintah Kota Denpasar,4.279,Sangat Baik
+2025,6176,Pemerintah Kota Depok,4.6325,Memuaskan
+2025,5373,Pemerintah Kota Dumai,4.023,Sangat Baik
+2025,7171,Pemerintah Kota Gorontalo,3.223,Baik
+2025,8072,Pemerintah Kota Jayapura,2.565,Cukup
+2025,7771,Pemerintah Kota Kupang,3.336,Baik
+2025,7671,Pemerintah Kota Mataram,3.963,Sangat Baik
+2025,5971,Pemerintah Kota Metro,3.6795,Sangat Baik
+2025,5475,Pemerintah Kota Padang,4.1725,Sangat Baik
+2025,5672,Pemerintah Kota Pagar Alam,2.585,Cukup
+2025,6771,Pemerintah Kota Palangkaraya,3.94,Sangat Baik
+2025,5671,Pemerintah Kota Palembang,3.5455,Sangat Baik
+2025,7373,Pemerintah Kota Palopo,3.26,Baik
+2025,7271,Pemerintah Kota Palu,2.83,Baik
+2025,5771,Pemerintah Kota Pangkal Pinang,4.344,Sangat Baik
+2025,7372,Pemerintah Kota Parepare,2.7265,Baik
+2025,5477,Pemerintah Kota Pariaman,4.175,Sangat Baik
+2025,5476,Pemerintah Kota Payakumbuh,3.894,Sangat Baik
+2025,6473,Pemerintah Kota Pekalongan,3.8375,Sangat Baik
+2025,5371,Pemerintah Kota Pekanbaru,3.894,Sangat Baik
+2025,5274,Pemerintah Kota Pematangsiantar,3.1935,Baik
+2025,6671,Pemerintah Kota Pontianak,3.728,Sangat Baik
+2025,6472,Pemerintah Kota Salatiga,4.112,Sangat Baik
+2025,5473,Pemerintah Kota Sawahlunto,3.6785,Sangat Baik
+2025,6471,Pemerintah Kota Semarang,4.2725,Sangat Baik
+2025,6273,Pemerintah Kota Serang,3.0385,Baik
+2025,6672,Pemerintah Kota Singkawang,3.5965,Sangat Baik
+2025,5474,Pemerintah Kota Solok,4.1985,Sangat Baik
+2025,6571,Pemerintah Kota Surabaya,4.78,Memuaskan
+2025,6476,Pemerintah Kota Surakarta,4.405,Sangat Baik
+2025,6271,Pemerintah Kota Tangerang,4.0905,Sangat Baik
+2025,6274,Pemerintah Kota Tangerang Selatan,3.693,Sangat Baik
+2025,8172,Pemerintah Kota Tanjung Pinang,3.3955,Baik
+2025,6178,Pemerintah Kota Tasikmalaya,4.177,Sangat Baik
+2025,7971,Pemerintah Kota Ternate,2.7595,Baik
+2025,7073,Pemerintah Kota Tomohon,3.122,Baik
+2025,7872,Pemerintah Kota Tual,2.3735,Cukup
+2025,6371,Pemerintah Kota Yogyakarta,3.6,Sangat Baik
+2025,5100,Pemerintah Provinsi Aceh,4.0175,Sangat Baik
+2025,7500,Pemerintah Provinsi Bali,4.6525,Memuaskan
+2025,6200,Pemerintah Provinsi Banten,3.693,Sangat Baik
+2025,5800,Pemerintah Provinsi Bengkulu,3.945,Sangat Baik
+2025,6000,Pemerintah Provinsi Dki Jakarta,4.55,Memuaskan
+2025,7100,Pemerintah Provinsi Gorontalo,4.2975,Sangat Baik
+2025,5500,Pemerintah Provinsi Jambi,3.3105,Baik
+2025,6100,Pemerintah Provinsi Jawa Barat,4.7975,Memuaskan
+2025,6400,Pemerintah Provinsi Jawa Tengah,4.5585,Memuaskan
+2025,6500,Pemerintah Provinsi Jawa Timur,4.79,Memuaskan
+2025,6600,Pemerintah Provinsi Kalimantan Barat,3.885,Sangat Baik
+2025,6700,Pemerintah Provinsi Kalimantan Tengah,3.405,Baik
+2025,6900,Pemerintah Provinsi Kalimantan Timur,4.1265,Sangat Baik
+2025,8400,Pemerintah Provinsi Kalimantan Utara,3.8725,Sangat Baik
+2025,8100,Pemerintah Provinsi Kepulauan Riau,3.265,Baik
+2025,5900,Pemerintah Provinsi Lampung,4.1455,Sangat Baik
+2025,7800,Pemerintah Provinsi Maluku,2.6755,Baik
+2025,7900,Pemerintah Provinsi Maluku Utara,3.0575,Baik
+2025,7600,Pemerintah Provinsi Nusa Tenggara Barat,4.1955,Sangat Baik
+2025,5300,Pemerintah Provinsi Riau,3.891,Sangat Baik
+2025,7400,Pemerintah Provinsi Sulawesi Tenggara,3.0275,Baik
+2025,7000,Pemerintah Provinsi Sulawesi Utara,3.4625,Baik
+2025,5600,Pemerintah Provinsi Sumatera Selatan,3.129,Baik
+2025,5200,Pemerintah Provinsi Sumatera Utara,3.9065,Sangat Baik
+2025,4049,Sekretariat Jenderal Komisi Yudisial,2.7595,Baik
