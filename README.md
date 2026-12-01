@@ -15,12 +15,14 @@ The SPBE index was replaced in 2026 by an evaluation of digital government perfo
 3. **The Java gap did not widen steadily.** Among the 335 regions scored in all four rounds, the gap between Java and the rest of Indonesia went from **0.62** (2021) to **0.45** (2022), **0.73** (2023) and **0.84** points (2024). It widened in the two rounds in which new guides on what counts as evidence took effect (Pedoman MenPANRB 6/2023 and 3/2024).
 4. **The break came mostly from one province.**
    - East Java's regions went from 0.12 points behind comparable regions in 2021–2022 to **0.54 points ahead** in 2022–2023 (comparable = same previous score, human development, poverty, population, city status and provincial internet use).
+   - Estimated province by province, East Java's jump in 2022–2023 (0.48 points) was more than three times that of any other province.
+   - It does not depend on the 2022 monitoring round: over 2021–2023, East Java's regions gained 0.49 points more than comparable regions.
    - The other four Java provinces held a steady lead of about 0.13 points in every step, before and after the rule changes.
    - Between 2022 and 2023, 66% of East Java's regions gained at least 0.8 points, against 16% in the rest of Java and 15% outside Java.
-5. **It was not a general advantage for strong administrations.** Cities, high-HDI regions and large regions outside Java did not pull ahead after the evidence rules changed. Something specific to Java, and above all to East Java, changed in 2023. Public records do not say what.
+5. **It was not a general advantage for strong administrations.** Cities, high-HDI regions and large regions outside Java did not pull ahead by anything near East Java's margin after the evidence rules changed, although smaller gains, like the other Java provinces', cannot be ruled out. Something specific to East Java changed in 2023, mainly at the regency and city level. Public records do not say what.
 6. **How sure is this?**
    - The step-by-step Java estimates survive a measurement-error correction and a wild cluster bootstrap.
-   - Randomisation inference over all sets of five provinces is weaker: two-sided p-values are 0.06 and 0.08 (one-sided 0.02).
+   - Randomisation inference over all sets of five provinces is weaker: two-sided p-values are 0.060 and 0.087 for the two steps (one-sided 0.02). Over 2021–2023 as a whole, p = 0.014.
    - The province decomposition was not planned in advance, so it is a lead to investigate, not a confirmed finding.
 
 ![Catch-up](figures/fig2_catch_up.png)
@@ -50,14 +52,14 @@ The 2022 and 2023 rounds are in [`revision/`](revision/):
 | `revision/data_2023/spbe_2023_clean.csv` | SPBE 2023, 524 regional governments | Keputusan Menteri PANRB No. 13 Tahun 2024. No official copy is online, so a re-distributed digital copy was used. |
 | `revision/data_satudata/spbe_satudata_clean.csv` | Official unrounded scores, 2018–2025 (partial for 2023–2025) | Satu Data Aparatur Negara, KemenPAN-RB |
 
-**Validation:** every round was checked against the ministry's open data. After rounding, the values agree with all 476 overlapping 2022 values, 287 of 289 overlapping 2023 values and all 165 overlapping 2024 values. The quality-assurance logs are in `revision/data_2022/QA_LOG_2022.md` and `revision/data_2023/QA_LOG_2023.md`.
+**Validation:** every round was checked against the ministry's open data where the two overlap. After rounding, the values agree with all 476 overlapping 2022 values, 287 of 289 overlapping 2023 values and all 165 overlapping 2024 values. The quality-assurance logs are in `revision/data_2022/QA_LOG_2022.md` and `revision/data_2023/QA_LOG_2023.md`.
 
 ## How to reproduce
 
 ```
 pip install -r requirements.txt
 python analysis.py              # original 2021–2024 results and figures 1–2
-bash revision/run_all.sh        # all revision results and figure 5 (about two minutes)
+bash revision/run_all.sh        # all revision results and the four-round figure (about three minutes)
 ```
 
 `run_all.sh` has been tested from a fresh copy of the repository. It regenerates every committed result without changes.

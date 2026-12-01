@@ -1,0 +1,43 @@
+== 2021->2022: n=338, clusters=35, Java regions=98
+  Java with previous score    0.023  p_t 0.826  p_wcr 0.842  RI two-sided 0.879  one-sided 0.408  (sets 324632)
+  Java without previous score -0.169  p_t 0.093  p_wcr 0.293
+  leave-one-Java-province-out range -0.083 to 0.122
+  East Java -0.116  other Java +0.139
+  province effects: East Java rank 25 of 30 (-0.18); next highest Sulawesi Barat +0.51
+  placebo top-tercile HDI          -0.004  p 0.96  95% CI [-0.16, +0.15]
+  placebo cities                   -0.004  p 0.97  95% CI [-0.23, +0.22]
+  placebo top-tercile population   +0.017  p 0.75  95% CI [-0.09, +0.12]
+
+== 2022->2023: n=335, clusters=34, Java regions=98
+  Java with previous score    0.327  p_t 0.014  p_wcr 0.020  RI two-sided 0.060  one-sided 0.021  (sets 278256)
+  Java without previous score 0.252  p_t 0.101  p_wcr 0.258
+  IV Java 0.327  p_t 0.008  first-stage F 180
+  leave-one-Java-province-out range 0.134 to 0.378
+  East Java +0.538  other Java +0.135
+  province effects: East Java rank 1 of 30 (+0.48); next highest Kepulauan Bangka Belitung +0.14
+  placebo top-tercile HDI          +0.067  p 0.30  95% CI [-0.06, +0.20]
+  placebo cities                   +0.133  p 0.21  95% CI [-0.08, +0.35]
+  placebo top-tercile population   +0.063  p 0.25  95% CI [-0.05, +0.17]
+
+== 2023->2024: n=335, clusters=34, Java regions=98
+  Java with previous score    0.188  p_t 0.011  p_wcr 0.044  RI two-sided 0.087  one-sided 0.023  (sets 278256)
+  Java without previous score 0.057  p_t 0.301  p_wcr 0.377
+  IV Java 0.221  p_t 0.009  first-stage F 319
+  leave-one-Java-province-out range 0.125 to 0.240
+  East Java +0.270  other Java +0.128
+  province effects: East Java rank 1 of 30 (+0.21); next highest Kepulauan Bangka Belitung +0.18
+  placebo top-tercile HDI          -0.043  p 0.39  95% CI [-0.14, +0.06]
+  placebo cities                   +0.027  p 0.73  95% CI [-0.13, +0.19]
+  placebo top-tercile population   -0.039  p 0.30  95% CI [-0.11, +0.04]
+
+== 2021->2023: n=366, clusters=34, Java regions=113
+  Java with previous score    0.348  p_t 0.001  p_wcr 0.026  RI two-sided 0.014  one-sided 0.007  (sets 278256)
+  Java without previous score 0.083  p_t 0.437  p_wcr 0.576
+  leave-one-Java-province-out range 0.238 to 0.373
+  East Java +0.488  other Java +0.240
+  province effects: East Java rank 1 of 31 (+0.37); next highest Sulawesi Barat +0.34
+  placebo top-tercile HDI          +0.106  p 0.20  95% CI [-0.06, +0.27]
+  placebo cities                   +0.173  p 0.21  95% CI [-0.10, +0.45]
+  placebo top-tercile population   +0.052  p 0.38  95% CI [-0.07, +0.17]
+
+East Java provincial government: 2022 3.30 -> 2023 3.62 (+0.32); its regencies/cities: 2.54 -> 3.53 (+0.99)
