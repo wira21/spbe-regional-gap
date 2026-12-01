@@ -20,6 +20,8 @@ echo "== Analyses"
 "$PY" analysis_rev4.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv
 "$PY" analysis_rev5_checks.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv
 "$PY" analysis_rev6_todos.py "$PANEL"
+"$PY" analysis_rev7_critique_checks.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv
+"$PY" analysis_rev8_tables.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv
 "$PY" make_fig5.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv ../figures/fig5_waves.png
 
 echo "== Done. Compare the regenerated results_*.txt and CSV files with the committed versions: git status"

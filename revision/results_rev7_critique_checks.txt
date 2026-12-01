@@ -1,0 +1,21 @@
+(a) Each province's own effect (one province dummy at a time, change on previous score + 2021 controls)
+  2021->2022: 30 provinces with >= 3 regions; East Java rank 25; provinces with effect >= +0.30: 2, <= -0.30: 1
+    top 5: Sulawesi Barat +0.51 (n=3); Sumatera Barat +0.32 (n=18); Jawa Tengah +0.27 (n=29); Kalimantan Selatan +0.19 (n=10); Nusa Tenggara Timur +0.17 (n=13)
+    bottom 3: Banten -0.26 (n=8); Kepulauan Riau -0.28 (n=5); Papua Barat -0.49 (n=3)
+  2022->2023: 30 provinces with >= 3 regions; East Java rank 1; provinces with effect >= +0.30: 1, <= -0.30: 1
+    top 5: Jawa Timur +0.48 (n=35); Kepulauan Bangka Belitung +0.14 (n=7); Kepulauan Riau +0.14 (n=5); Kalimantan Tengah +0.12 (n=10); Sulawesi Tengah +0.12 (n=6)
+    bottom 3: Papua Barat -0.22 (n=3); Banten -0.22 (n=8); Maluku -0.38 (n=3)
+  2023->2024: 31 provinces with >= 3 regions; East Java rank 2; provinces with effect >= +0.30: 0, <= -0.30: 0
+    top 5: Sulawesi Tenggara +0.22 (n=7); Jawa Timur +0.21 (n=38); Kepulauan Bangka Belitung +0.18 (n=7); Kalimantan Tengah +0.14 (n=10); Jawa Barat +0.13 (n=27)
+    bottom 3: Maluku -0.18 (n=3); Kepulauan Riau -0.19 (n=5); Gorontalo -0.19 (n=3)
+
+(b) East Java vs other Java over each step, including 2021->2023 without the 2022 round
+  2021->2022               n=338  East Java -0.116  other Java +0.139
+  2022->2023               n=335  East Java +0.538  other Java +0.135
+  2023->2024               n=366  East Java +0.267  other Java +0.121
+  2021->2023 (skips 2022)  n=366  East Java +0.488  other Java +0.240
+
+(c) Capacity placebos: 95% CI (t, df = clusters - 1)
+  top-tercile HDI          2022->2023 +0.067 [-0.06, +0.20]; 2023->2024 -0.038 [-0.14, +0.07]
+  cities                   2022->2023 +0.133 [-0.08, +0.35]; 2023->2024 +0.029 [-0.13, +0.19]
+  top-tercile population   2022->2023 +0.063 [-0.05, +0.17]; 2023->2024 -0.015 [-0.08, +0.06]
