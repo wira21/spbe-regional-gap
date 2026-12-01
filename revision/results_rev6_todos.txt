@@ -1,0 +1,36 @@
+1. Table 1 (n=370)
+  SPBE 2021                    mean     2.20  sd    0.57  min    1.03  max     3.62
+  SPBE 2024                    mean     3.23  sd    0.65  min    1.14  max     4.77
+  Change 2021-2024             mean     1.02  sd    0.52  min   -0.46  max     2.63
+  HDI 2021                     mean    71.43  sd    5.13  min   57.03  max    87.18
+  Poverty 2021                 mean    10.59  sd    5.60  min    2.38  max    37.09
+  Population 2021 (thousands)  mean   620.61  sd  701.05  min   26.72  max  6042.31
+  Internet 2021                mean    59.48  sd    7.65  min   26.49  max    81.03
+  Internet 2024                mean    71.61  sd    6.77  min    6.76  max    89.26
+  Innovation 2024 (all)        n 344  mean 50.80  sd 17.90  min 0.00  max 98.86
+  Innovation 2024 (0 = missing) n 343  mean 50.95  sd 17.71  min 0.40  max 98.86
+  share rated Good or better (>= 2.6): 2021 0.251, 2024 0.838
+Table 2
+  Java     n=113  mean21 2.67  mean24 3.83  change 1.16  Good21 0.549  Good24 0.991
+  Outside  n=257  mean21 2.00  mean24 2.96  change 0.96  Good21 0.121  Good24 0.770
+  SD 2021 0.57, 2024 0.65; CV 2021 0.26, 2024 0.20
+
+2. Model A2, innovation 0.00 treated as missing
+  as printed (0 kept)  n=344 R2=0.576  innovation 0.0081 (t 4.93, p 0.0000)  Java 0.543 (t 6.00)
+  0 = missing          n=343 R2=0.586  innovation 0.0084 (t 5.30, p 0.0000)  Java 0.540 (t 5.55)
+
+3. Model B including regions scored exactly 1.00 in 2021
+  regions with 2021 = 1.00 and full controls: 10
+  excluded (paper)   n=370 R2=0.368  SPBE 2021 -0.662 (t -14.90)  Java 0.423 (t 4.01, p 0.0003)
+  included           n=380 R2=0.384  SPBE 2021 -0.693 (t -16.56)  Java 0.421 (t 4.03, p 0.0003)
+
+4. Limitation 6: regencies/cities scored in 2024
+  n scored in 2024: 485; without a 2021 score: 102 (Java 0); 2024 gap 1.017
+  regions without 2021 score that have all predictors: 100 of 102
+  (a) predicted    n=483  2021 gap 0.785
+  (b) set to 1.00  n=485  2021 gap 0.974
+
+5. Table 3 p-values, t(G-1)
+  A: SPBE 2024    hdi_2024 p=0.003, poverty_2024 p=0.038, log_pop p=0.000, kota p=0.666, java p=0.000, internet_2024 p=0.059
+  B: change       spbe_2021 p=0.000, hdi_2021 p=0.017, poverty_2021 p=0.067, log_pop p=0.002, kota p=0.799, java p=0.000, internet_2021 p=0.025
+  C: rank change  spbe_2021 p=0.000, hdi_2021 p=0.004, poverty_2021 p=0.117, log_pop p=0.009, kota p=0.498, java p=0.000, internet_2021 p=0.015

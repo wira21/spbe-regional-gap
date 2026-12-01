@@ -1,0 +1,525 @@
+page,province_heading,no,name,type,spbe_2023,predikat_2023,predikat_consistent,satudata_2023
+7,Aceh,1,Pemerintah Aceh,Provinsi,3.62,Sangat Baik,True,
+7,Aceh,2,Pemerintah Kab. Aceh Besar,Kabupaten,1.88,Cukup,True,1.8775
+7,Aceh,3,Pemerintah Kab. Pidie,Kabupaten,2.04,Cukup,True,2.043
+7,Aceh,4,Pemerintah Kab. Aceh Utara,Kabupaten,1.7,Kurang,True,
+7,Aceh,5,Pemerintah Kab. Aceh Timur,Kabupaten,2.3,Cukup,True,2.2975
+7,Aceh,6,Pemerintah Kab. Aceh Selatan,Kabupaten,1.92,Cukup,True,1.9235
+7,Aceh,7,Pemerintah Kab. Aceh Barat,Kabupaten,2.65,Baik,True,2.6455
+8,Aceh,8,Pemerintah Kab. Aceh Tengah,Kabupaten,1.88,Cukup,True,1.881
+8,Aceh,9,Pemerintah Kab. Aceh Tenggara,Kabupaten,1.74,Kurang,True,
+8,Aceh,10,Pemerintah Kab. Simeulue,Kabupaten,1.86,Cukup,True,
+8,Aceh,11,Pemerintah Kab. Bireuen,Kabupaten,2.12,Cukup,True,2.12
+8,Aceh,12,Pemerintah Kab. Aceh Singkil,Kabupaten,1.95,Cukup,True,1.9515
+8,Aceh,13,Pemerintah Kab. Aceh Barat Daya,Kabupaten,2.61,Baik,True,
+8,Aceh,14,Pemerintah Kab. Gayo Lues,Kabupaten,2.47,Cukup,True,2.465
+8,Aceh,15,Pemerintah Kab. Aceh Tamiang,Kabupaten,2.81,Baik,True,
+8,Aceh,16,Pemerintah Kab. Nagan Raya,Kabupaten,2.62,Baik,True,
+8,Aceh,17,Pemerintah Kab. Aceh Jaya,Kabupaten,2.42,Cukup,True,
+8,Aceh,18,Pemerintah Kab. Bener Meriah,Kabupaten,2.61,Baik,True,2.6085
+8,Aceh,19,Pemerintah Kab. Pidie Jaya,Kabupaten,2.63,Baik,True,2.6295
+8,Aceh,20,Pemerintah Kota Sabang,Kota,2.44,Cukup,True,
+8,Aceh,21,Pemerintah Kota Banda Aceh,Kota,3.54,Sangat Baik,True,
+8,Aceh,22,Pemerintah Kota Langsa,Kota,1.84,Cukup,True,1.8355
+8,Aceh,23,Pemerintah Kota Lhokseumawe,Kota,2.35,Cukup,True,
+8,Aceh,24,Pemerintah Kota Subulussalam,Kota,2.11,Cukup,True,
+8,Sumatera Utara,1,Pemerintah Provinsi Sumatera Utara,Provinsi,3.21,Baik,True,
+8,Sumatera Utara,2,Pemerintah Kab. Deli Serdang,Kabupaten,3.47,Baik,True,3.4725
+8,Sumatera Utara,3,Pemerintah Kab. Karo,Kabupaten,2.57,Cukup,True,
+8,Sumatera Utara,4,Pemerintah Kab. Langkat,Kabupaten,3.03,Baik,True,3.032
+8,Sumatera Utara,5,Pemerintah Kab. Tapanuli Tengah,Kabupaten,1.87,Cukup,True,
+8,Sumatera Utara,6,Pemerintah Kab. Simalungun,Kabupaten,2.32,Cukup,True,
+8,Sumatera Utara,7,Pemerintah Kab. Labuhanbatu,Kabupaten,2.94,Baik,True,2.938
+8,Sumatera Utara,8,Pemerintah Kab. Dairi,Kabupaten,2.67,Baik,True,2.669
+8,Sumatera Utara,9,Pemerintah Kab. Tapanuli Utara,Kabupaten,2.69,Baik,True,2.6915
+8,Sumatera Utara,10,Pemerintah Kab. Tapanuli Selatan,Kabupaten,2.69,Baik,True,2.6915
+8,Sumatera Utara,11,Pemerintah Kab. Asahan,Kabupaten,1.97,Cukup,True,1.9695
+8,Sumatera Utara,12,Pemerintah Kab. Nias,Kabupaten,2.62,Baik,True,2.62
+8,Sumatera Utara,13,Pemerintah Kab. Toba,Kabupaten,2.16,Cukup,True,
+8,Sumatera Utara,14,Pemerintah Kab. Mandailing Natal,Kabupaten,2.83,Baik,True,2.825
+8,Sumatera Utara,15,Pemerintah Kab. Nias Selatan,Kabupaten,1.81,Cukup,True,1.808
+8,Sumatera Utara,16,Pemerintah Kab. Humbang Hasundutan,Kabupaten,2.3,Cukup,True,
+8,Sumatera Utara,17,Pemerintah Kab. Pakpak Bharat,Kabupaten,2.41,Cukup,True,2.4065
+8,Sumatera Utara,18,Pemerintah Kab. Samosir,Kabupaten,2.69,Baik,True,
+8,Sumatera Utara,19,Pemerintah Kab. Serdang Bedagai,Kabupaten,2.59,Cukup,True,
+8,Sumatera Utara,20,Pemerintah Kab. Padang Lawas,Kabupaten,2.02,Cukup,True,
+8,Sumatera Utara,21,Pemerintah Kab. Padang Lawas Utara,Kabupaten,1.98,Cukup,True,
+8,Sumatera Utara,22,Pemerintah Kab. Batubara,Kabupaten,2.34,Cukup,True,
+9,Sumatera Utara,23,Pemerintah Kab. Labuhanbatu Selatan,Kabupaten,1.94,Cukup,True,1.9375
+9,Sumatera Utara,24,Pemerintah Kab. Labuhanbatu Utara,Kabupaten,2.69,Baik,True,2.6885
+9,Sumatera Utara,25,Pemerintah Kab. Nias Barat,Kabupaten,1.8,Cukup,True,1.795
+9,Sumatera Utara,26,Pemerintah Kab. Nias Utara,Kabupaten,1.51,Kurang,True,1.5095
+9,Sumatera Utara,27,Pemerintah Kota Medan,Kota,2.77,Baik,True,2.7655
+9,Sumatera Utara,28,Pemerintah Kota Tebing Tinggi,Kota,3.01,Baik,True,3.0065
+9,Sumatera Utara,29,Pemerintah Kota Binjai,Kota,2.98,Baik,True,2.975
+9,Sumatera Utara,30,Pemerintah Kota Pematang Siantar,Kota,2.84,Baik,True,
+9,Sumatera Utara,31,Pemerintah Kota Tanjung Balai,Kota,2.8,Baik,True,
+9,Sumatera Utara,32,Pemerintah Kota Sibolga,Kota,2.24,Cukup,True,
+9,Sumatera Utara,33,Pemerintah Kota Padangsidimpuan,Kota,2.49,Cukup,True,
+9,Sumatera Utara,34,Pemerintah Kota Gunung Sitoli,Kota,2.13,Cukup,True,
+9,Riau,1,Pemerintah Provinsi Riau,Provinsi,3.01,Baik,True,3.005
+9,Riau,2,Pemerintah Kab. Kampar,Kabupaten,2.96,Baik,True,
+9,Riau,3,Pemerintah Kab. Bengkalis,Kabupaten,2.7,Baik,True,
+9,Riau,4,Pemerintah Kab. Indragiri Hulu,Kabupaten,2.88,Baik,True,2.875
+9,Riau,5,Pemerintah Kab. Indragiri Hilir,Kabupaten,2.23,Cukup,True,2.229
+9,Riau,6,Pemerintah Kab. Pelalawan,Kabupaten,2.27,Cukup,True,
+9,Riau,7,Pemerintah Kab. Rokan Hulu,Kabupaten,2.64,Baik,True,2.638
+9,Riau,8,Pemerintah Kab. Rokan Hilir,Kabupaten,2.5,Cukup,True,
+9,Riau,9,Pemerintah Kab. Siak,Kabupaten,3.01,Baik,True,
+9,Riau,10,Pemerintah Kab. Kuantan Singingi,Kabupaten,2.96,Baik,True,2.964
+9,Riau,11,Pemerintah Kab. Kepulauan Meranti,Kabupaten,2.74,Baik,True,
+9,Riau,12,Pemerintah Kota Pekanbaru,Kota,3.42,Baik,True,3.415
+9,Riau,13,Pemerintah Kota Dumai,Kota,3.43,Baik,True,
+9,Kepulauan Riau,1,Pemerintah Provinsi Kepulauan Riau,Provinsi,2.68,Baik,True,2.6805
+9,Kepulauan Riau,2,Pemerintah Kab. Bintan,Kabupaten,3.39,Baik,True,3.3875
+9,Kepulauan Riau,3,Pemerintah Kab. Karimun,Kabupaten,2.01,Cukup,True,2.005
+9,Kepulauan Riau,4,Pemerintah Kab. Natuna,Kabupaten,3.19,Baik,True,3.185
+9,Kepulauan Riau,5,Pemerintah Kab. Lingga,Kabupaten,2.53,Cukup,True,
+9,Kepulauan Riau,6,Pemerintah Kab. Kepulauan Anambas,Kabupaten,2.51,Cukup,True,
+9,Kepulauan Riau,7,Pemerintah Kota Batam,Kota,3.77,Sangat Baik,True,
+9,Kepulauan Riau,8,Pemerintah Kota Tanjungpinang,Kota,2.81,Baik,True,
+10,Sumatera Barat,1,Pemerintah Provinsi Sumatera Barat,Provinsi,3.75,Sangat Baik,True,3.7495
+10,Sumatera Barat,2,Pemerintah Kab. Agam,Kabupaten,2.55,Cukup,True,
+10,Sumatera Barat,3,Pemerintah Kab. Pasaman,Kabupaten,2.38,Cukup,True,
+10,Sumatera Barat,4,Pemerintah Kab. Limapuluh Kota,Kota,3.29,Baik,True,3.289
+10,Sumatera Barat,5,Pemerintah Kab. Solok,Kabupaten,3.49,Baik,True,3.486
+10,Sumatera Barat,6,Pemerintah Kab. Padang Pariaman,Kabupaten,2.62,Baik,True,2.621
+10,Sumatera Barat,7,Pemerintah Kab. Pesisir Selatan,Kabupaten,4.17,Sangat Baik,True,4.172
+10,Sumatera Barat,8,Pemerintah Kab. Tanah Datar,Kabupaten,3.22,Baik,True,3.2175
+10,Sumatera Barat,9,Pemerintah Kab. Sijunjung,Kabupaten,2.18,Cukup,True,2.1775
+10,Sumatera Barat,10,Pemerintah Kab. Kep. Mentawai,Kabupaten,1.53,Kurang,True,
+10,Sumatera Barat,11,Pemerintah Kab. Solok Selatan,Kabupaten,2.98,Baik,True,
+10,Sumatera Barat,12,Pemerintah Kab. Dharmasraya,Kabupaten,2.83,Baik,True,2.8255
+10,Sumatera Barat,13,Pemerintah Kab. Pasaman Barat,Kabupaten,2.82,Baik,True,
+10,Sumatera Barat,14,Pemerintah Kota Bukittinggi,Kota,2.49,Cukup,True,2.49
+10,Sumatera Barat,15,Pemerintah Kota Padang Panjang,Kota,2.92,Baik,True,
+10,Sumatera Barat,16,Pemerintah Kota Sawahlunto,Kota,3.09,Baik,True,
+10,Sumatera Barat,17,Pemerintah Kota Solok,Kota,3.37,Baik,True,
+10,Sumatera Barat,18,Pemerintah Kota Padang,Kota,3.54,Sangat Baik,True,
+10,Sumatera Barat,19,Pemerintah Kota Payakumbuh,Kota,3.17,Baik,True,
+10,Sumatera Barat,20,Pemerintah Kota Pariaman,Kota,2.65,Baik,True,2.6505
+10,Jambi,1,Pemerintah Provinsi Jambi,Provinsi,3.31,Baik,True,3.3065
+10,Jambi,2,Pemerintah Kab. Batang Hari,Kabupaten,3.11,Baik,True,3.107
+10,Jambi,3,Pemerintah Kab. Tanjung Jabung Barat,Kabupaten,1.71,Kurang,True,1.7145
+10,Jambi,4,Pemerintah Kab. Bungo,Kabupaten,1.95,Cukup,True,1.954
+10,Jambi,5,Pemerintah Kab. Merangin,Kabupaten,2.37,Cukup,True,2.368
+10,Jambi,6,Pemerintah Kab. Kerinci,Kabupaten,1.95,Cukup,True,1.9525
+10,Jambi,7,Pemerintah Kab. Sarolangun,Kabupaten,2.91,Baik,True,2.905
+10,Jambi,8,Pemerintah Kab. Tebo,Kabupaten,2.62,Baik,True,
+10,Jambi,9,Pemerintah Kab. Muaro Jambi,Kabupaten,2.13,Cukup,True,
+10,Jambi,10,Pemerintah Kab. Tanjung Jabung Timur,Kabupaten,2.81,Baik,True,
+10,Jambi,11,Pemerintah Kota Jambi,Kota,4.27,Memuaskan,True,4.265
+10,Jambi,12,Pemerintah Kota Sungai Penuh,Kota,2.38,Cukup,True,
+11,Sumatera Selatan,1,Pemerintah Provinsi Sumatera Selatan,Provinsi,2.62,Baik,True,2.616
+11,Sumatera Selatan,2,Pemerintah Kab. Musi Banyuasin,Kabupaten,2.85,Baik,True,2.847
+11,Sumatera Selatan,3,Pemerintah Kab. Ogan Komering Ulu,Kabupaten,2.67,Baik,True,2.6695
+11,Sumatera Selatan,4,Pemerintah Kab. Muara Enim,Kabupaten,3.0,Baik,True,3.0035
+11,Sumatera Selatan,5,Pemerintah Kab. Lahat,Kabupaten,2.23,Cukup,True,
+11,Sumatera Selatan,6,Pemerintah Kab. Musi Rawas,Kabupaten,2.64,Baik,True,2.643
+11,Sumatera Selatan,7,Pemerintah Kab. Ogan Komering Ilir,Kabupaten,3.04,Baik,True,3.0425
+11,Sumatera Selatan,8,Pemerintah Kab. Banyuasin,Kabupaten,2.13,Cukup,True,2.1345
+11,Sumatera Selatan,9,Pemerintah Kab. Ogan Komering Ulu Timur,Kabupaten,2.96,Baik,True,2.957
+11,Sumatera Selatan,10,Pemerintah Kab. Ogan Komering Ulu Selatan,Kabupaten,2.31,Cukup,True,2.3095
+11,Sumatera Selatan,11,Pemerintah Kab. Ogan Ilir,Kabupaten,2.91,Baik,True,2.9145
+11,Sumatera Selatan,12,Pemerintah Kab. Empat Lawang,Kabupaten,1.97,Cukup,True,
+11,Sumatera Selatan,13,Pemerintah Kab. Musi Rawas Utara,Kabupaten,2.35,Cukup,True,
+11,Sumatera Selatan,14,Pemerintah Kota Palembang,Kota,2.66,Baik,True,
+11,Sumatera Selatan,15,Pemerintah Kota Pagar Alam,Kota,2.14,Cukup,True,2.139
+11,Sumatera Selatan,16,Pemerintah Kota Lubuk Linggau,Kota,2.86,Baik,True,2.8605
+11,Sumatera Selatan,17,Pemerintah Kota Prabumulih,Kota,3.35,Baik,True,
+11,Sumatera Selatan,18,Pemerintah Kab. Penukal Abab Lematang Ilir,Kabupaten,2.45,Cukup,True,
+11,Kepulauan Bangka Belitung,1,Pemerintah Provinsi Kep. Bangka Belitung,Provinsi,3.14,Baik,True,3.137
+11,Kepulauan Bangka Belitung,2,Pemerintah Kab. Bangka,Kabupaten,2.44,Cukup,True,
+11,Kepulauan Bangka Belitung,3,Pemerintah Kab. Belitung,Kabupaten,3.11,Baik,True,3.1085
+11,Kepulauan Bangka Belitung,4,Pemerintah Kab. Bangka Barat,Kabupaten,2.61,Baik,True,
+11,Kepulauan Bangka Belitung,5,Pemerintah Kab. Bangka Tengah,Kabupaten,3.72,Sangat Baik,True,
+11,Kepulauan Bangka Belitung,6,Pemerintah Kab. Bangka Selatan,Kabupaten,3.44,Baik,True,3.4375
+11,Kepulauan Bangka Belitung,7,Pemerintah Kab. Belitung Timur,Kabupaten,3.56,Sangat Baik,True,
+11,Kepulauan Bangka Belitung,8,Pemerintah Kota Pangkal Pinang,Kota,2.87,Baik,True,2.8655
+11,Bengkulu,1,Pemerintah Provinsi Bengkulu,Provinsi,3.12,Baik,True,3.1165
+11,Bengkulu,2,Pemerintah Kab. Bengkulu Utara,Kabupaten,2.9,Baik,True,2.904
+11,Bengkulu,3,Pemerintah Kab. Bengkulu Selatan,Kabupaten,2.45,Cukup,True,2.453
+11,Bengkulu,4,Pemerintah Kab. Rejang Lebong,Kabupaten,3.23,Baik,True,3.232
+11,Bengkulu,5,Pemerintah Kab. Kaur,Kabupaten,2.24,Cukup,True,
+11,Bengkulu,6,Pemerintah Kab. Seluma,Kabupaten,2.54,Cukup,True,2.5425
+12,Bengkulu,7,Pemerintah Kab. Mukomuko,Kabupaten,2.07,Cukup,True,
+12,Bengkulu,8,Pemerintah Kab. Kepahiang,Kabupaten,2.28,Cukup,True,
+12,Bengkulu,9,Pemerintah Kab. Lebong,Kabupaten,2.93,Baik,True,2.93
+12,Bengkulu,10,Pemerintah Kab. Bengkulu Tengah,Kabupaten,2.55,Cukup,True,
+12,Bengkulu,11,Pemerintah Kota Bengkulu,Kota,2.61,Baik,True,2.6065
+12,Lampung,1,Pemerintah Provinsi Lampung,Provinsi,3.81,Sangat Baik,True,3.81
+12,Lampung,2,Pemerintah Kab. Lampung Selatan,Kabupaten,2.74,Baik,True,
+12,Lampung,3,Pemerintah Kab. Lampung Tengah,Kabupaten,2.68,Baik,True,
+12,Lampung,4,Pemerintah Kab. Lampung Utara,Kabupaten,2.7,Baik,True,
+12,Lampung,5,Pemerintah Kab. Lampung Barat,Kabupaten,2.76,Baik,True,2.755
+12,Lampung,6,Pemerintah Kab. Tulang Bawang,Kabupaten,2.55,Cukup,True,
+12,Lampung,7,Pemerintah Kab. Tanggamus,Kabupaten,2.6,Baik,True,
+12,Lampung,8,Pemerintah Kab. Way Kanan,Kabupaten,3.08,Baik,True,
+12,Lampung,9,Pemerintah Kab. Lampung Timur,Kabupaten,2.27,Cukup,True,
+12,Lampung,10,Pemerintah Kab. Pesawaran,Kabupaten,2.91,Baik,True,
+12,Lampung,11,Pemerintah Kab. Tulang Bawang Barat,Kabupaten,2.27,Cukup,True,
+12,Lampung,12,Pemerintah Kab. Pringsewu,Kabupaten,2.97,Baik,True,
+12,Lampung,13,Pemerintah Kab. Mesuji,Kabupaten,3.57,Sangat Baik,True,3.565
+12,Lampung,14,Pemerintah Kab. Pesisir Barat,Kabupaten,2.32,Cukup,True,2.3185
+12,Lampung,15,Pemerintah Kota Metro,Kota,3.04,Baik,True,
+12,Lampung,16,Pemerintah Kota Bandar Lampung,Kota,2.15,Cukup,True,
+12,DKI Jakarta,1,Pemerintah Provinsi DKI Jakarta,Provinsi,4.21,Memuaskan,True,4.205
+12,Jawa Barat,1,Pemerintah Provinsi Jawa Barat,Provinsi,4.14,Sangat Baik,True,4.141
+12,Jawa Barat,2,Pemerintah Kab. Bogor,Kabupaten,3.71,Sangat Baik,True,
+12,Jawa Barat,3,Pemerintah Kab. Sukabumi,Kabupaten,3.08,Baik,True,
+12,Jawa Barat,4,Pemerintah Kab. Cianjur,Kabupaten,3.05,Baik,True,
+12,Jawa Barat,5,Pemerintah Kab. Bekasi,Kabupaten,3.28,Baik,True,3.275
+12,Jawa Barat,6,Pemerintah Kab. Karawang,Kabupaten,4.38,Memuaskan,True,4.3775
+12,Jawa Barat,7,Pemerintah Kab. Purwakarta,Kabupaten,2.99,Baik,True,2.987
+12,Jawa Barat,8,Pemerintah Kab. Subang,Kabupaten,2.82,Baik,True,2.815
+13,Jawa Barat,9,Pemerintah Kab. Bandung,Kabupaten,3.48,Baik,True,3.4825
+13,Jawa Barat,10,Pemerintah Kab. Sumedang,Kabupaten,4.14,Sangat Baik,True,4.135
+13,Jawa Barat,11,Pemerintah Kab. Garut,Kabupaten,3.29,Baik,True,3.29
+13,Jawa Barat,12,Pemerintah Kab. Tasikmalaya,Kabupaten,3.01,Baik,True,3.0055
+13,Jawa Barat,13,Pemerintah Kab. Ciamis,Kabupaten,3.09,Baik,True,3.085
+13,Jawa Barat,14,Pemerintah Kab. Cirebon,Kabupaten,3.07,Baik,True,3.066
+13,Jawa Barat,15,Pemerintah Kab. Kuningan,Kabupaten,3.39,Baik,True,
+13,Jawa Barat,16,Pemerintah Kab. Indramayu,Kabupaten,3.53,Sangat Baik,True,3.5255
+13,Jawa Barat,17,Pemerintah Kab. Majalengka,Kabupaten,2.89,Baik,True,
+13,Jawa Barat,18,Pemerintah Kab. Bandung Barat,Kabupaten,3.32,Baik,True,3.316
+13,Jawa Barat,19,Pemerintah Kab. Pangandaran,Kabupaten,3.53,Sangat Baik,True,
+13,Jawa Barat,20,Pemerintah Kota Bandung,Kota,3.98,Sangat Baik,True,3.9825
+13,Jawa Barat,21,Pemerintah Kota Bogor,Kota,3.72,Sangat Baik,True,3.721
+13,Jawa Barat,22,Pemerintah Kota Sukabumi,Kota,2.98,Baik,True,2.978
+13,Jawa Barat,23,Pemerintah Kota Cirebon,Kota,3.55,Sangat Baik,True,3.553
+13,Jawa Barat,24,Pemerintah Kota Bekasi,Kota,3.01,Baik,True,3.0115
+13,Jawa Barat,25,Pemerintah Kota Depok,Kota,3.7,Sangat Baik,True,3.7015
+13,Jawa Barat,26,Pemerintah Kota Cimahi,Kota,4.02,Sangat Baik,True,4.023
+13,Jawa Barat,27,Pemerintah Kota Tasikmalaya,Kota,3.25,Baik,True,
+13,Jawa Barat,28,Pemerintah Kota Banjar,Kota,3.0,Baik,True,3.0035
+13,Banten,1,Pemerintah Provinsi Banten,Provinsi,3.39,Baik,True,3.39
+13,Banten,2,Pemerintah Kab. Serang,Kabupaten,3.23,Baik,True,3.2285
+13,Banten,3,Pemerintah Kab. Pandeglang,Kabupaten,3.14,Baik,True,
+13,Banten,4,Pemerintah Kab. Lebak,Kabupaten,3.22,Baik,True,3.2175
+13,Banten,5,Pemerintah Kab. Tangerang,Kabupaten,3.37,Baik,True,
+13,Banten,6,Pemerintah Kota Tangerang,Kota,2.97,Baik,True,2.9685
+13,Banten,7,Pemerintah Kota Cilegon,Kota,2.3,Cukup,True,
+13,Banten,8,Pemerintah Kota Serang,Kota,2.6,Baik,True,2.5985
+13,Banten,9,Pemerintah Kota Tangerang Selatan,Kota,3.18,Baik,True,3.1775
+13,D.I Yogyakarta,1,Pemerintah D.I. Yogyakarta,Provinsi,4.22,Memuaskan,True,
+13,D.I Yogyakarta,2,Pemerintah Kab. Bantul,Kabupaten,3.72,Sangat Baik,True,3.717
+13,D.I Yogyakarta,3,Pemerintah Kab. Sleman,Kabupaten,4.29,Memuaskan,True,4.2855
+13,D.I Yogyakarta,4,Pemerintah Kab. Gunungkidul,Kabupaten,2.84,Baik,True,2.843
+13,D.I Yogyakarta,5,Pemerintah Kab. Kulon Progo,Kabupaten,4.08,Sangat Baik,True,4.0835
+13,D.I Yogyakarta,6,Pemerintah Kota Yogyakarta,Kota,3.41,Baik,True,
+14,Jawa Tengah,1,Pemerintah Provinsi Jawa Tengah,Provinsi,4.26,Memuaskan,True,4.259
+14,Jawa Tengah,2,Pemerintah Kab. Semarang,Kabupaten,3.26,Baik,True,3.2615
+14,Jawa Tengah,3,Pemerintah Kab. Kendal,Kabupaten,2.95,Baik,True,2.9515
+14,Jawa Tengah,4,Pemerintah Kab. Demak,Kabupaten,3.62,Sangat Baik,True,3.6155
+14,Jawa Tengah,5,Pemerintah Kab. Grobogan,Kabupaten,3.37,Baik,True,3.3685
+14,Jawa Tengah,6,Pemerintah Kab. Pekalongan,Kabupaten,2.86,Baik,True,2.8605
+14,Jawa Tengah,7,Pemerintah Kab. Batang,Kabupaten,3.53,Sangat Baik,True,
+14,Jawa Tengah,8,Pemerintah Kab. Tegal,Kabupaten,3.07,Baik,True,3.074
+14,Jawa Tengah,9,Pemerintah Kab. Brebes,Kabupaten,2.83,Baik,True,
+14,Jawa Tengah,10,Pemerintah Kab. Pati,Kabupaten,3.74,Sangat Baik,True,3.738
+14,Jawa Tengah,11,Pemerintah Kab. Kudus,Kabupaten,4.23,Memuaskan,True,4.2255
+14,Jawa Tengah,12,Pemerintah Kab. Pemalang,Kabupaten,2.94,Baik,True,2.935
+14,Jawa Tengah,13,Pemerintah Kab. Jepara,Kabupaten,3.63,Sangat Baik,True,3.632
+14,Jawa Tengah,14,Pemerintah Kab. Rembang,Kabupaten,3.64,Sangat Baik,True,3.635
+14,Jawa Tengah,15,Pemerintah Kab. Blora,Kabupaten,3.27,Baik,True,
+14,Jawa Tengah,16,Pemerintah Kab. Banyumas,Kabupaten,3.39,Baik,True,3.3935
+14,Jawa Tengah,17,Pemerintah Kab. Cilacap,Kabupaten,3.46,Baik,True,3.4625
+14,Jawa Tengah,18,Pemerintah Kab. Purbalingga,Kabupaten,3.83,Sangat Baik,True,3.8325
+14,Jawa Tengah,19,Pemerintah Kab. Banjarnegara,Kabupaten,3.29,Baik,True,
+14,Jawa Tengah,20,Pemerintah Kab. Magelang,Kabupaten,3.13,Baik,True,3.128
+14,Jawa Tengah,21,Pemerintah Kab. Temanggung,Kabupaten,2.8,Baik,True,2.7965
+14,Jawa Tengah,22,Pemerintah Kab. Wonosobo,Kabupaten,3.54,Sangat Baik,True,3.5425
+14,Jawa Tengah,23,Pemerintah Kab. Purworejo,Kabupaten,3.19,Baik,True,
+14,Jawa Tengah,24,Pemerintah Kab. Kebumen,Kabupaten,3.7,Sangat Baik,True,3.702
+14,Jawa Tengah,25,Pemerintah Kab. Klaten,Kabupaten,3.7,Sangat Baik,True,3.7
+14,Jawa Tengah,26,Pemerintah Kab. Boyolali,Kabupaten,3.65,Sangat Baik,True,3.6485
+14,Jawa Tengah,27,Pemerintah Kab. Sragen,Kabupaten,4.26,Memuaskan,True,4.257
+14,Jawa Tengah,28,Pemerintah Kab. Sukoharjo,Kabupaten,4.35,Memuaskan,True,4.3505
+14,Jawa Tengah,29,Pemerintah Kab. Karanganyar,Kabupaten,3.52,Sangat Baik,True,3.5175
+14,Jawa Tengah,30,Pemerintah Kab. Wonogiri,Kabupaten,3.94,Sangat Baik,True,
+14,Jawa Tengah,31,Pemerintah Kota Semarang,Kota,3.89,Sangat Baik,True,3.8925
+14,Jawa Tengah,32,Pemerintah Kota Salatiga,Kota,3.26,Baik,True,3.257
+14,Jawa Tengah,33,Pemerintah Kota Pekalongan,Kota,3.29,Baik,True,3.2925
+14,Jawa Tengah,34,Pemerintah Kota Tegal,Kota,3.76,Sangat Baik,True,3.763
+14,Jawa Tengah,35,Pemerintah Kota Magelang,Kota,3.36,Baik,True,3.359
+14,Jawa Tengah,36,Pemerintah Kota Surakarta,Kota,3.74,Sangat Baik,True,3.7415
+15,Jawa Timur,1,Pemerintah Provinsi Jawa Timur,Provinsi,3.62,Sangat Baik,True,3.623
+15,Jawa Timur,2,Pemerintah Kab. Gresik,Kabupaten,4.28,Memuaskan,True,4.2825
+15,Jawa Timur,3,Pemerintah Kab. Mojokerto,Kabupaten,3.52,Sangat Baik,True,
+15,Jawa Timur,4,Pemerintah Kab. Sidoarjo,Kabupaten,3.11,Baik,True,3.1085
+15,Jawa Timur,5,Pemerintah Kab. Jombang,Kabupaten,3.49,Baik,True,3.4885
+15,Jawa Timur,6,Pemerintah Kab. Sampang,Kabupaten,3.57,Sangat Baik,True,3.5675
+15,Jawa Timur,7,Pemerintah Kab. Pamekasan,Kabupaten,2.89,Baik,True,
+15,Jawa Timur,8,Pemerintah Kab. Sumenep,Kabupaten,3.18,Baik,True,3.179
+15,Jawa Timur,9,Pemerintah Kab. Bangkalan,Kabupaten,2.63,Baik,True,2.6305
+15,Jawa Timur,10,Pemerintah Kab. Bondowoso,Kabupaten,2.9,Baik,True,2.898
+15,Jawa Timur,11,Pemerintah Kab. Situbondo,Kabupaten,4.17,Sangat Baik,True,4.1675
+15,Jawa Timur,12,Pemerintah Kab. Banyuwangi,Kabupaten,4.5,Memuaskan,True,4.4985
+15,Jawa Timur,13,Pemerintah Kab. Jember,Kabupaten,2.56,Cukup,True,
+15,Jawa Timur,14,Pemerintah Kab. Malang,Kabupaten,3.36,Baik,True,3.363
+15,Jawa Timur,15,Pemerintah Kab. Pasuruan,Kabupaten,2.47,Cukup,True,
+15,Jawa Timur,16,Pemerintah Kab. Probolinggo,Kabupaten,3.33,Baik,True,
+15,Jawa Timur,17,Pemerintah Kab. Lumajang,Kabupaten,2.93,Baik,True,
+15,Jawa Timur,18,Pemerintah Kab. Kediri,Kabupaten,4.27,Memuaskan,True,4.265
+15,Jawa Timur,19,Pemerintah Kab. Tulungagung,Kabupaten,3.09,Baik,True,3.087
+15,Jawa Timur,20,Pemerintah Kab. Nganjuk,Kabupaten,3.62,Sangat Baik,True,3.616
+15,Jawa Timur,21,Pemerintah Kab. Trenggalek,Kabupaten,4.21,Memuaskan,True,4.2095
+15,Jawa Timur,22,Pemerintah Kab. Blitar,Kabupaten,3.63,Sangat Baik,True,3.6335
+15,Jawa Timur,23,Pemerintah Kab. Madiun,Kabupaten,4.3,Memuaskan,True,4.2975
+15,Jawa Timur,24,Pemerintah Kab. Ngawi,Kabupaten,3.23,Baik,True,3.228
+15,Jawa Timur,25,Pemerintah Kab. Magetan,Kabupaten,2.76,Baik,True,2.7635
+15,Jawa Timur,26,Pemerintah Kab. Ponorogo,Kabupaten,2.94,Baik,True,
+15,Jawa Timur,27,Pemerintah Kab. Pacitan,Kabupaten,3.34,Baik,True,
+15,Jawa Timur,28,Pemerintah Kab. Bojonegoro,Kabupaten,3.65,Sangat Baik,True,3.645
+15,Jawa Timur,29,Pemerintah Kab. Tuban,Kabupaten,3.9,Sangat Baik,True,3.8975
+15,Jawa Timur,30,Pemerintah Kab. Lamongan,Kabupaten,3.96,Sangat Baik,True,3.9595
+15,Jawa Timur,31,Pemerintah Kota Surabaya,Kota,4.49,Memuaskan,True,4.485
+15,Jawa Timur,32,Pemerintah Kota Mojokerto,Kota,4.26,Memuaskan,True,4.2625
+15,Jawa Timur,33,Pemerintah Kota Malang,Kota,3.82,Sangat Baik,True,
+15,Jawa Timur,34,Pemerintah Kota Pasuruan,Kota,3.62,Sangat Baik,True,3.615
+15,Jawa Timur,35,Pemerintah Kota Probolinggo,Kota,3.1,Baik,True,
+15,Jawa Timur,36,Pemerintah Kota Blitar,Kota,3.68,Sangat Baik,True,
+15,Jawa Timur,37,Pemerintah Kota Kediri,Kota,3.65,Sangat Baik,True,
+15,Jawa Timur,38,Pemerintah Kota Madiun,Kota,4.45,Memuaskan,True,4.4515
+15,Jawa Timur,39,Pemerintah Kota Batu,Kota,3.35,Baik,True,3.348
+16,Kalimantan Barat,1,Pemerintah Provinsi Kalimantan Barat,Provinsi,3.58,Sangat Baik,True,3.576
+16,Kalimantan Barat,2,Pemerintah Kab. Sambas,Kabupaten,2.65,Baik,True,
+16,Kalimantan Barat,3,Pemerintah Kab. Sanggau,Kabupaten,2.88,Baik,True,2.8815
+16,Kalimantan Barat,4,Pemerintah Kab. Sintang,Kabupaten,1.89,Cukup,True,
+16,Kalimantan Barat,5,Pemerintah Kab. Mempawah,Kabupaten,2.61,Baik,True,2.6105
+16,Kalimantan Barat,6,Pemerintah Kab. Kapuas Hulu,Kabupaten,2.78,Baik,True,
+16,Kalimantan Barat,7,Pemerintah Kab. Ketapang,Kabupaten,3.0,Baik,True,
+16,Kalimantan Barat,8,Pemerintah Kab. Bengkayang,Kabupaten,2.46,Cukup,True,
+16,Kalimantan Barat,9,Pemerintah Kab. Landak,Kabupaten,2.21,Cukup,True,
+16,Kalimantan Barat,10,Pemerintah Kab. Melawi,Kabupaten,2.26,Cukup,True,
+16,Kalimantan Barat,11,Pemerintah Kab. Sekadau,Kabupaten,3.05,Baik,True,3.045
+16,Kalimantan Barat,12,Pemerintah Kab. Kubu Raya,Kabupaten,3.07,Baik,True,3.07
+16,Kalimantan Barat,13,Pemerintah Kab. Kayong Utara,Kabupaten,2.15,Cukup,True,
+16,Kalimantan Barat,14,Pemerintah Kota Pontianak,Kota,3.43,Baik,True,
+16,Kalimantan Barat,15,Pemerintah Kota Singkawang,Kota,3.33,Baik,True,3.3295
+16,Kalimantan Tengah,1,Pemerintah Provinsi Kalimantan Tengah,Provinsi,2.75,Baik,True,
+16,Kalimantan Tengah,2,Pemerintah Kab. Kapuas,Kabupaten,2.21,Cukup,True,
+16,Kalimantan Tengah,3,Pemerintah Kab. Barito Utara,Kabupaten,2.21,Cukup,True,2.2075
+16,Kalimantan Tengah,4,Pemerintah Kab. Barito Selatan,Kabupaten,3.19,Baik,True,
+16,Kalimantan Tengah,5,Pemerintah Kab. Kotawaringin Timur,Kabupaten,3.11,Baik,True,
+16,Kalimantan Tengah,6,Pemerintah Kab. Kotawaringin Barat,Kabupaten,2.55,Cukup,True,
+16,Kalimantan Tengah,7,Pemerintah Kab. Pulang Pisau,Kabupaten,2.58,Cukup,True,2.584
+16,Kalimantan Tengah,8,Pemerintah Kab. Gunung Mas,Kabupaten,2.31,Cukup,True,
+16,Kalimantan Tengah,9,Pemerintah Kab. Lamandau,Kabupaten,2.59,Cukup,True,
+16,Kalimantan Tengah,10,Pemerintah Kab. Sukamara,Kabupaten,2.48,Cukup,True,
+16,Kalimantan Tengah,11,Pemerintah Kab. Murung Raya,Kabupaten,2.44,Cukup,True,
+16,Kalimantan Tengah,12,Pemerintah Kab. Katingan,Kabupaten,3.02,Baik,True,3.0215
+16,Kalimantan Tengah,13,Pemerintah Kab. Seruyan,Kabupaten,1.91,Cukup,True,
+16,Kalimantan Tengah,14,Pemerintah Kab. Barito Timur,Kabupaten,1.86,Cukup,True,
+16,Kalimantan Tengah,15,Pemerintah Kota Palangka Raya,Kota,3.03,Baik,True,
+16,Kalimantan Selatan,1,Pemerintah Provinsi Kalimantan Selatan,Provinsi,2.69,Baik,True,2.6905
+16,Kalimantan Selatan,2,Pemerintah Kab. Banjar,Kabupaten,2.87,Baik,True,
+16,Kalimantan Selatan,3,Pemerintah Kab. Tanah Laut,Kabupaten,3.12,Baik,True,3.123
+17,Kalimantan Selatan,4,Pemerintah Kab. Tapin,Kabupaten,3.09,Baik,True,
+17,Kalimantan Selatan,5,Pemerintah Kab. Hulu Sungai Selatan,Kabupaten,3.51,Sangat Baik,True,3.5055
+17,Kalimantan Selatan,6,Pemerintah Kab. Hulu Sungai Tengah,Kabupaten,2.69,Baik,True,2.691
+17,Kalimantan Selatan,7,Pemerintah Kab. Barito Kuala,Kabupaten,2.59,Cukup,True,2.593
+17,Kalimantan Selatan,8,Pemerintah Kab. Tabalong,Kabupaten,3.21,Baik,True,
+17,Kalimantan Selatan,9,Pemerintah Kab. Kotabaru,Kabupaten,2.28,Cukup,True,
+17,Kalimantan Selatan,10,Pemerintah Kab. Hulu Sungai Utara,Kabupaten,2.18,Cukup,True,
+17,Kalimantan Selatan,11,Pemerintah Kab. Tanah Bumbu,Kabupaten,3.17,Baik,True,3.1745
+17,Kalimantan Selatan,12,Pemerintah Kab. Balangan,Kabupaten,2.69,Baik,True,2.69
+17,Kalimantan Selatan,13,Pemerintah Kota Banjarmasin,Kota,4.0,Sangat Baik,True,
+17,Kalimantan Selatan,14,Pemerintah Kota Banjarbaru,Kota,2.68,Baik,True,2.676
+17,Kalimantan Timur,1,Pemerintah Provinsi Kalimantan Timur,Provinsi,2.91,Baik,True,2.9075
+17,Kalimantan Timur,2,Pemerintah Kab. Kutai Kartanegara,Kabupaten,2.54,Cukup,True,
+17,Kalimantan Timur,3,Pemerintah Kab. Paser,Kabupaten,2.9,Baik,True,2.9025
+17,Kalimantan Timur,4,Pemerintah Kab. Berau,Kabupaten,2.02,Cukup,True,2.024
+17,Kalimantan Timur,5,Pemerintah Kab. Kutai Barat,Kabupaten,2.5,Cukup,True,2.504
+17,Kalimantan Timur,6,Pemerintah Kab. Kutai Timur,Kabupaten,3.2,Baik,True,
+17,Kalimantan Timur,7,Pemerintah Kab. Penajam Paser Utara,Kabupaten,2.85,Baik,True,2.85
+17,Kalimantan Timur,8,Pemerintah Kab. Mahakam Ulu,Kabupaten,1.11,Kurang,True,1.1125
+17,Kalimantan Timur,9,Pemerintah Kota Samarinda,Kota,3.14,Baik,True,3.138
+17,Kalimantan Timur,10,Pemerintah Kota Balikpapan,Kota,3.75,Sangat Baik,True,3.748
+17,Kalimantan Timur,11,Pemerintah Kota Bontang,Kota,2.83,Baik,True,
+17,Kalimantan Utara,1,Pemerintah Provinsi Kalimantan Utara,Provinsi,2.83,Baik,True,2.8325
+17,Kalimantan Utara,2,Pemerintah Kab. Bulungan,Kabupaten,3.34,Baik,True,
+17,Kalimantan Utara,3,Pemerintah Kab. Malinau,Kabupaten,2.34,Cukup,True,
+17,Kalimantan Utara,4,Pemerintah Kab. Nunukan,Kabupaten,2.61,Baik,True,2.6145
+17,Kalimantan Utara,5,Pemerintah Kab. Tana Tidung,Kabupaten,2.34,Cukup,True,
+17,Kalimantan Utara,6,Pemerintah Kota Tarakan,Kota,2.92,Baik,True,
+18,Sulawesi Utara,1,Pemerintah Provinsi Sulawesi Utara,Provinsi,2.3,Cukup,True,2.302
+18,Sulawesi Utara,2,Pemerintah Kab. Minahasa,Kabupaten,1.81,Cukup,True,1.813
+18,Sulawesi Utara,3,Pemerintah Kab. Bolaang Mongondow,Kabupaten,3.52,Sangat Baik,True,3.518
+18,Sulawesi Utara,4,Pemerintah Kab. Kepulauan Sangihe,Kabupaten,2.29,Cukup,True,
+18,Sulawesi Utara,5,Pemerintah Kab. Minahasa Selatan,Kabupaten,2.19,Cukup,True,2.188
+18,Sulawesi Utara,6,Pemerintah Kab. Kepulauan Talaud,Kabupaten,2.18,Cukup,True,2.1815
+18,Sulawesi Utara,7,Pemerintah Kab. Minahasa Utara,Kabupaten,2.68,Baik,True,
+18,Sulawesi Utara,8,Pemerintah Kab. Bolaang Mongondow Utara,Kabupaten,2.19,Cukup,True,
+18,Sulawesi Utara,9,Pemerintah Kab. Siau Tagulandang Biaro,Kabupaten,2.15,Cukup,True,
+18,Sulawesi Utara,10,Pemerintah Kab. Minahasa Tenggara,Kabupaten,2.83,Baik,True,2.8275
+18,Sulawesi Utara,11,Pemerintah Kab. Bolaang Mongondow Selatan,Kabupaten,2.34,Cukup,True,2.3405
+18,Sulawesi Utara,12,Pemerintah Kab. Bolaang Mongondow Timur,Kabupaten,2.46,Cukup,True,
+18,Sulawesi Utara,13,Pemerintah Kota Manado,Kota,2.95,Baik,True,
+18,Sulawesi Utara,14,Pemerintah Kota Bitung,Kota,2.83,Baik,True,
+18,Sulawesi Utara,15,Pemerintah Kota Tomohon,Kota,3.0,Baik,True,3.004
+18,Sulawesi Utara,16,Pemerintah Kota Kotamobagu,Kota,2.73,Baik,True,2.726
+18,Gorontalo,1,Pemerintah Provinsi Gorontalo,Provinsi,3.22,Baik,True,3.2195
+18,Gorontalo,2,Pemerintah Kab. Gorontalo,Kabupaten,2.68,Baik,True,
+18,Gorontalo,3,Pemerintah Kab. Boalemo,Kabupaten,2.02,Cukup,True,2.0225
+18,Gorontalo,4,Pemerintah Kab. Pohuwato,Kabupaten,2.41,Cukup,True,
+18,Gorontalo,5,Pemerintah Kab. Bone Bolango,Kabupaten,2.95,Baik,True,2.954
+18,Gorontalo,6,Pemerintah Kab. Gorontalo Utara,Kabupaten,2.64,Baik,True,
+18,Gorontalo,7,Pemerintah Kota Gorontalo,Kota,2.59,Cukup,True,2.59
+18,Sulawesi Tengah,1,Pemerintah Provinsi Sulawesi Tengah,Provinsi,3.14,Baik,True,3.143
+18,Sulawesi Tengah,2,Pemerintah Kab. Poso,Kabupaten,2.13,Cukup,True,
+18,Sulawesi Tengah,3,Pemerintah Kab. Donggala,Kabupaten,1.64,Kurang,True,
+18,Sulawesi Tengah,4,Pemerintah Kab. Tolitoli,Kabupaten,2.18,Cukup,True,
+18,Sulawesi Tengah,5,Pemerintah Kab. Banggai,Kabupaten,3.23,Baik,True,
+18,Sulawesi Tengah,6,Pemerintah Kab. Buol,Kabupaten,2.95,Baik,True,
+18,Sulawesi Tengah,7,Pemerintah Kab. Morowali,Kabupaten,2.88,Baik,True,
+18,Sulawesi Tengah,8,Pemerintah Kab. Banggai Kepulauan,Kabupaten,2.32,Cukup,True,
+18,Sulawesi Tengah,9,Pemerintah Kab. Parigi Moutong,Kabupaten,2.68,Baik,True,
+18,Sulawesi Tengah,10,Pemerintah Kab. Tojo Una Una,Kabupaten,2.13,Cukup,True,2.126
+19,Sulawesi Tengah,11,Pemerintah Kab. Sigi,Kabupaten,2.16,Cukup,True,2.155
+19,Sulawesi Tengah,12,Pemerintah Kab. Banggai Laut,Kabupaten,1.47,Kurang,True,
+19,Sulawesi Tengah,13,Pemerintah Kab. Morowali Utara,Kabupaten,2.08,Cukup,True,
+19,Sulawesi Tengah,14,Pemerintah Kota Palu,Kota,2.54,Cukup,True,2.5425
+19,Sulawesi Selatan,1,Pemerintah Provinsi Sulawesi Selatan,Provinsi,3.09,Baik,True,3.0855
+19,Sulawesi Selatan,2,Pemerintah Kab. Pinrang,Kabupaten,2.79,Baik,True,2.791
+19,Sulawesi Selatan,3,Pemerintah Kab. Gowa,Kabupaten,2.7,Baik,True,2.695
+19,Sulawesi Selatan,4,Pemerintah Kab. Wajo,Kabupaten,2.67,Baik,True,
+19,Sulawesi Selatan,5,Pemerintah Kab. Bone,Kabupaten,2.85,Baik,True,
+19,Sulawesi Selatan,6,Pemerintah Kab. Tana Toraja,Kabupaten,1.7,Kurang,True,1.704
+19,Sulawesi Selatan,7,Pemerintah Kab. Maros,Kabupaten,2.55,Cukup,True,2.551
+19,Sulawesi Selatan,8,Pemerintah Kab. Luwu,Kabupaten,2.58,Cukup,True,
+19,Sulawesi Selatan,9,Pemerintah Kab. Sinjai,Kabupaten,2.67,Baik,True,
+19,Sulawesi Selatan,10,Pemerintah Kab. Bulukumba,Kabupaten,2.3,Cukup,True,
+19,Sulawesi Selatan,11,Pemerintah Kab. Bantaeng,Kabupaten,3.04,Baik,True,
+19,Sulawesi Selatan,12,Pemerintah Kab. Jeneponto,Kabupaten,3.09,Baik,True,
+19,Sulawesi Selatan,13,Pemerintah Kab. Kepulauan Selayar,Kabupaten,1.93,Cukup,True,
+19,Sulawesi Selatan,14,Pemerintah Kab. Takalar,Kabupaten,2.27,Cukup,True,
+19,Sulawesi Selatan,15,Pemerintah Kab. Barru,Kabupaten,2.39,Cukup,True,
+19,Sulawesi Selatan,16,Pemerintah Kab. Sidenreng Rappang,Kabupaten,2.87,Baik,True,
+19,Sulawesi Selatan,17,Pemerintah Kab. Pangkajene dan Kepulauan,Kabupaten,2.31,Cukup,True,
+19,Sulawesi Selatan,18,Pemerintah Kab. Soppeng,Kabupaten,2.67,Baik,True,2.665
+19,Sulawesi Selatan,19,Pemerintah Kab. Enrekang,Kabupaten,2.66,Baik,True,
+19,Sulawesi Selatan,20,Pemerintah Kab. Luwu Utara,Kabupaten,3.18,Baik,True,3.1785
+19,Sulawesi Selatan,21,Pemerintah Kab. Luwu Timur,Kabupaten,3.05,Baik,True,
+19,Sulawesi Selatan,22,Pemerintah Kab. Toraja Utara,Kabupaten,2.3,Cukup,True,
+19,Sulawesi Selatan,23,Pemerintah Kota Makassar,Kota,3.41,Baik,True,3.409
+19,Sulawesi Selatan,24,Pemerintah Kota Parepare,Kota,2.62,Baik,True,
+19,Sulawesi Selatan,25,Pemerintah Kota Palopo,Kota,3.31,Baik,True,3.307
+19,Sulawesi Tenggara,1,Pemerintah Provinsi Sulawesi Tenggara,Provinsi,2.59,Cukup,True,2.5875
+19,Sulawesi Tenggara,2,Pemerintah Kab. Konawe,Kabupaten,1.84,Cukup,True,1.8415
+19,Sulawesi Tenggara,3,Pemerintah Kab. Buton,Kabupaten,2.02,Cukup,True,
+19,Sulawesi Tenggara,4,Pemerintah Kab. Muna,Kabupaten,2.24,Cukup,True,2.24
+19,Sulawesi Tenggara,5,Pemerintah Kab. Kolaka,Kabupaten,3.48,Baik,True,3.4785
+19,Sulawesi Tenggara,6,Pemerintah Kab. Konawe Selatan,Kabupaten,2.67,Baik,True,2.667
+20,Sulawesi Tenggara,7,Pemerintah Kab. Kolaka Utara,Kabupaten,2.04,Cukup,True,
+20,Sulawesi Tenggara,8,Pemerintah Kab. Bombana,Kabupaten,2.13,Cukup,True,
+20,Sulawesi Tenggara,9,Pemerintah Kab. Wakatobi,Kabupaten,1.5,Kurang,True,
+20,Sulawesi Tenggara,10,Pemerintah Kab. Buton Utara,Kabupaten,2.05,Cukup,True,
+20,Sulawesi Tenggara,11,Pemerintah Kab. Konawe Utara,Kabupaten,2.1,Cukup,True,2.1005
+20,Sulawesi Tenggara,12,Pemerintah Kab. Kolaka Timur,Kabupaten,2.33,Cukup,True,
+20,Sulawesi Tenggara,13,Pemerintah Kab. Konawe Kepulauan,Kabupaten,1.96,Cukup,True,1.9625
+20,Sulawesi Tenggara,14,Pemerintah Kab. Buton Selatan,Kabupaten,1.32,Kurang,True,1.3225
+20,Sulawesi Tenggara,15,Pemerintah Kab. Buton Tengah,Kabupaten,2.61,Baik,True,
+20,Sulawesi Tenggara,16,Pemerintah Kab. Muna Barat,Kabupaten,1.81,Cukup,True,1.805
+20,Sulawesi Tenggara,17,Pemerintah Kota Kendari,Kota,2.42,Cukup,True,
+20,Sulawesi Tenggara,18,Pemerintah Kota Baubau,Kota,1.95,Cukup,True,1.9535
+20,Sulawesi Barat,1,Pemerintah Provinsi Sulawesi Barat,Provinsi,2.89,Baik,True,2.887
+20,Sulawesi Barat,2,Pemerintah Kab. Pasangkayu,Kabupaten,1.75,Kurang,True,
+20,Sulawesi Barat,3,Pemerintah Kab. Mamuju,Kabupaten,2.15,Cukup,True,
+20,Sulawesi Barat,4,Pemerintah Kab. Mamasa,Kabupaten,1.23,Kurang,True,
+20,Sulawesi Barat,5,Pemerintah Kab. Polewali Mandar,Kabupaten,3.86,Sangat Baik,True,3.855
+20,Sulawesi Barat,6,Pemerintah Kab. Majene,Kabupaten,2.56,Cukup,True,2.557
+20,Sulawesi Barat,7,Pemerintah Kab. Mamuju Tengah,Kabupaten,2.19,Cukup,True,2.1945
+20,Bali,1,Pemerintah Provinsi Bali,Provinsi,4.07,Sangat Baik,True,4.068
+20,Bali,2,Pemerintah Kab. Buleleng,Kabupaten,3.45,Baik,True,3.4465
+20,Bali,3,Pemerintah Kab. Jembrana,Kabupaten,3.14,Baik,True,3.138
+20,Bali,4,Pemerintah Kab. Klungkung,Kabupaten,3.02,Baik,True,3.0195
+20,Bali,5,Pemerintah Kab. Gianyar,Kabupaten,3.14,Baik,True,3.1375
+20,Bali,6,Pemerintah Kab. Karangasem,Kabupaten,2.3,Cukup,True,2.295
+20,Bali,7,Pemerintah Kab. Bangli,Kabupaten,2.48,Cukup,True,2.4815
+20,Bali,8,Pemerintah Kab. Badung,Kabupaten,3.66,Sangat Baik,True,3.6605
+20,Bali,9,Pemerintah Kab. Tabanan,Kabupaten,3.77,Sangat Baik,True,3.769
+20,Bali,10,Pemerintah Kota Denpasar,Kota,3.8,Sangat Baik,True,3.798
+21,Nusa Tenggara Barat,1,Pemerintah Provinsi Nusa Tenggara Barat,Provinsi,3.4,Baik,True,
+21,Nusa Tenggara Barat,2,Pemerintah Kab. Lombok Barat,Kabupaten,2.77,Baik,True,2.765
+21,Nusa Tenggara Barat,3,Pemerintah Kab. Lombok Tengah,Kabupaten,2.69,Baik,True,2.6885
+21,Nusa Tenggara Barat,4,Pemerintah Kab. Lombok Timur,Kabupaten,2.46,Cukup,True,2.456
+21,Nusa Tenggara Barat,5,Pemerintah Kab. Bima,Kabupaten,1.88,Cukup,True,
+21,Nusa Tenggara Barat,6,Pemerintah Kab. Sumbawa,Kabupaten,2.75,Baik,True,2.747
+21,Nusa Tenggara Barat,7,Pemerintah Kab. Dompu,Kabupaten,1.95,Cukup,True,
+21,Nusa Tenggara Barat,8,Pemerintah Kab. Sumbawa Barat,Kabupaten,3.13,Baik,True,
+21,Nusa Tenggara Barat,9,Pemerintah Kab. Lombok Utara,Kabupaten,2.4,Cukup,True,2.402
+21,Nusa Tenggara Barat,10,Pemerintah Kota Mataram,Kota,3.47,Baik,True,
+21,Nusa Tenggara Barat,11,Pemerintah Kota Bima,Kota,2.41,Cukup,True,
+21,Nusa Tenggara Timur,1,Pemerintah Provinsi Nusa Tenggara Timur,Provinsi,3.83,Sangat Baik,True,3.832
+21,Nusa Tenggara Timur,2,Pemerintah Kab. Kupang,Kabupaten,1.91,Cukup,True,
+21,Nusa Tenggara Timur,3,Pemerintah Kab. Belu,Kabupaten,2.29,Cukup,True,
+21,Nusa Tenggara Timur,4,Pemerintah Kab. Timor Tengah Utara,Kabupaten,2.09,Cukup,True,2.0875
+21,Nusa Tenggara Timur,5,Pemerintah Kab. Timor Tengah Selatan,Kabupaten,2.62,Baik,True,
+21,Nusa Tenggara Timur,6,Pemerintah Kab. Alor,Kabupaten,2.18,Cukup,True,
+21,Nusa Tenggara Timur,7,Pemerintah Kab. Sikka,Kabupaten,1.94,Cukup,True,
+21,Nusa Tenggara Timur,8,Pemerintah Kab. Flores Timur,Kabupaten,2.07,Cukup,True,
+21,Nusa Tenggara Timur,9,Pemerintah Kab. Ende,Kabupaten,1.98,Cukup,True,1.975
+21,Nusa Tenggara Timur,10,Pemerintah Kab. Ngada,Kabupaten,1.36,Kurang,True,
+21,Nusa Tenggara Timur,11,Pemerintah Kab. Manggarai,Kabupaten,2.68,Baik,True,
+21,Nusa Tenggara Timur,12,Pemerintah Kab. Sumba Timur,Kabupaten,2.4,Cukup,True,
+21,Nusa Tenggara Timur,13,Pemerintah Kab. Sumba Barat,Kabupaten,2.55,Cukup,True,
+21,Nusa Tenggara Timur,14,Pemerintah Kab. Lembata,Kabupaten,2.15,Cukup,True,
+21,Nusa Tenggara Timur,15,Pemerintah Kab. Rote Ndao,Kabupaten,2.99,Baik,True,2.992
+21,Nusa Tenggara Timur,16,Pemerintah Kab. Manggarai Barat,Kabupaten,3.44,Baik,True,
+21,Nusa Tenggara Timur,17,Pemerintah Kab. Manggarai Timur,Kabupaten,2.62,Baik,True,2.6235
+21,Nusa Tenggara Timur,18,Pemerintah Kab. Sumba Barat Daya,Kabupaten,1.68,Kurang,True,
+21,Nusa Tenggara Timur,19,Pemerintah Kab. Nagekeo,Kabupaten,1.77,Kurang,True,
+21,Nusa Tenggara Timur,20,Pemerintah Kab. Sumba Tengah,Kabupaten,1.58,Kurang,True,1.58
+21,Nusa Tenggara Timur,21,Pemerintah Kab. Sabu Raijua,Kabupaten,2.43,Cukup,True,2.43
+21,Nusa Tenggara Timur,22,Pemerintah Kab. Malaka,Kabupaten,2.07,Cukup,True,2.0715
+21,Nusa Tenggara Timur,23,Pemerintah Kota Kupang,Kota,2.2,Cukup,True,
+22,Maluku,1,Pemerintah Provinsi Maluku,Provinsi,2.23,Cukup,True,
+22,Maluku,2,Pemerintah Kab. Maluku Tengah,Kabupaten,1.83,Cukup,True,1.829
+22,Maluku,3,Pemerintah Kab. Maluku Tenggara,Kabupaten,1.94,Cukup,True,1.936
+22,Maluku,4,Pemerintah Kab. Buru,Kabupaten,1.39,Kurang,True,1.3925
+22,Maluku,5,Pemerintah Kab. Kepulauan Tanimbar,Kabupaten,2.03,Cukup,True,2.0275
+22,Maluku,6,Pemerintah Kab. Kepulauan Aru,Kabupaten,2.17,Cukup,True,
+22,Maluku,7,Pemerintah Kab. Seram Bagian Barat,Kabupaten,1.86,Cukup,True,
+22,Maluku,8,Pemerintah Kab. Seram Bagian Timur,Kabupaten,1.87,Cukup,True,1.8675
+22,Maluku,9,Pemerintah Kab. Buru Selatan,Kabupaten,1.44,Kurang,True,1.4425
+22,Maluku,10,Pemerintah Kab. Maluku Barat Daya,Kabupaten,1.95,Cukup,True,
+22,Maluku,11,Pemerintah Kota Ambon,Kota,2.25,Cukup,True,2.2465
+22,Maluku,12,Pemerintah Kota Tual,Kota,2.13,Cukup,True,
+22,Maluku Utara,1,Pemerintah Provinsi Maluku Utara,Provinsi,2.49,Cukup,True,2.485
+22,Maluku Utara,2,Pemerintah Kab. Halmahera Barat,Kabupaten,1.79,Kurang,True,
+22,Maluku Utara,3,Pemerintah Kab. Halmahera Tengah,Kabupaten,1.85,Cukup,True,
+22,Maluku Utara,4,Pemerintah Kab. Kepulauan Sula,Kabupaten,1.38,Kurang,True,
+22,Maluku Utara,5,Pemerintah Kab. Halmahera Selatan,Kabupaten,2.21,Cukup,True,
+22,Maluku Utara,6,Pemerintah Kab. Halmahera Utara,Kabupaten,2.34,Cukup,True,2.34
+22,Maluku Utara,7,Pemerintah Kab. Halmahera Timur,Kabupaten,1.01,Kurang,True,
+22,Maluku Utara,8,Pemerintah Kab. Pulau Morotai,Kabupaten,2.0,Cukup,True,2.001
+22,Maluku Utara,9,Pemerintah Kab. Pulau Taliabu,Kabupaten,1.73,Kurang,True,
+22,Maluku Utara,10,Pemerintah Kota Ternate,Kota,1.2,Kurang,True,1.2025
+22,Maluku Utara,11,Pemerintah Kota Tidore Kepulauan,Kota,2.26,Cukup,True,
+22,Papua,1,Pemerintah Provinsi Papua,Provinsi,1.91,Cukup,True,1.9115
+22,Papua,2,Pemerintah Kab. Jayapura,Kabupaten,2.63,Baik,True,2.629
+22,Papua,3,Pemerintah Kab. Keerom,Kabupaten,1.43,Kurang,True,
+22,Papua,4,Pemerintah Kota Jayapura,Kota,2.3,Cukup,True,
+23,Papua Barat,1,Pemerintah Provinsi Papua Barat,Provinsi,2.28,Cukup,True,
+23,Papua Barat,2,Pemerintah Kab. Manokwari,Kabupaten,1.68,Kurang,True,1.684
+23,Papua Barat,3,Pemerintah Kab. Teluk Bintuni,Kabupaten,1.53,Kurang,True,1.525
+23,Papua Barat,4,Pemerintah Kab. Teluk Wondama,Kabupaten,1.94,Cukup,True,1.9405
+23,Papua Barat,5,Pemerintah Kab. Fak-Fak,Kabupaten,1.54,Kurang,True,1.536
+23,Papua Barat,6,Pemerintah Kab. Kaimana,Kabupaten,2.09,Cukup,True,
+23,Papua Barat,7,Pemerintah Kab. Pegunungan Arfak,Kabupaten,1.17,Kurang,True,1.165
+23,Papua Barat,8,Pemerintah Kab. Manokwari Selatan,Kabupaten,1.55,Kurang,True,
+23,Papua Selatan,1,Pemerintah Provinsi Papua Selatan,Provinsi,1.0,Kurang,True,1.973
+23,Papua Selatan,2,Pemerintah Kab. Merauke,Kabupaten,1.66,Kurang,True,
+23,Papua Selatan,3,Pemerintah Kab. Boven Digoel,Kabupaten,1.8,Cukup,True,
+23,Papua Selatan,4,Pemerintah Kab. Mappi,Kabupaten,1.73,Kurang,True,
+23,Papua Selatan,5,Pemerintah Kab. Asmat,Kabupaten,1.0,Kurang,True,1.0
+23,Papua Tengah,1,Pemerintah Provinsi Papua Tengah,Provinsi,1.76,Kurang,True,
+23,Papua Tengah,2,Pemerintah Kab. Puncak Jaya,Kabupaten,1.88,Cukup,True,
+23,Papua Tengah,3,Pemerintah Kab. Paniai,Kabupaten,1.0,Kurang,True,
+23,Papua Tengah,4,Pemerintah Kab. Mimika,Kabupaten,2.0,Cukup,True,2.0015
+23,Papua Tengah,5,Pemerintah Kab. Puncak,Kabupaten,1.52,Kurang,True,1.52
+23,Papua Tengah,6,Pemerintah Kab. Deiyai,Kabupaten,1.0,Kurang,True,
+23,Papua Pegunungan,1,Pemerintah Provinsi Papua Pegunungan,Provinsi,1.25,Kurang,True,1.0
+23,Papua Pegunungan,2,Pemerintah Kab. Jayawijaya,Kabupaten,1.51,Kurang,True,1.5075
+23,Papua Pegunungan,3,Pemerintah Kab. Mamberamo Tengah,Kabupaten,1.48,Kurang,True,1.4775

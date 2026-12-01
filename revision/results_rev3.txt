@@ -1,0 +1,47 @@
+Revision step 4a - three-wave panel 2021, 2022, 2024 (2023 not yet available)
+Paper sample n=370; with verified 2022 score n=338 (Java 98 of 113); province clusters 35
+All matched 2022 scores come from Lampiran I (pemantauan): ['pemantauan']
+
+Mean SPBE by wave, balanced three-wave sample
+                   2021   2022   2024
+  Java             2.62   2.74   3.82
+  Outside Java     2.00   2.28   2.97
+  Gap              0.62   0.46   0.85
+  SD (all)         0.54   0.51   0.64
+  CV (all)         0.25   0.21   0.20
+  correlations: 2021-2022 0.69, 2022-2024 0.67, 2021-2024 0.62
+
+== A. Change 2021-2024 on 2021 score + controls (paper's Model B, balanced sample)  (n=338, R2=0.377)
+  spbe_2021   -0.669  se 0.043  t -15.68  p[t(34)] 0.000
+  java         0.441  se 0.106  t   4.17  p[t(34)] 0.000
+  Java wild-cluster restricted bootstrap p = 0.006
+
+== B. Change 2021-2024 without 2021 score  (n=338, R2=0.074)
+  java         0.148  se 0.114  t   1.29  p[t(34)] 0.204
+  Java wild-cluster restricted bootstrap p = 0.391
+
+== C. Change 2021-2022 on 2021 score + controls (old evidence guide)  (n=338, R2=0.252)
+  spbe_2021   -0.436  se 0.042  t -10.46  p[t(34)] 0.000
+  java         0.023  se 0.102  t   0.22  p[t(34)] 0.826
+  Java wild-cluster restricted bootstrap p = 0.836
+
+== D. Change 2021-2022 without 2021 score  (n=338, R2=0.051)
+  java        -0.169  se 0.098  t  -1.73  p[t(34)] 0.093
+  Java wild-cluster restricted bootstrap p = 0.288
+
+== E. Change 2022-2024 on 2022 score + controls (spans Pedoman 6/2023 and 3/2024)  (n=338, R2=0.389)
+  spbe_2022   -0.501  se 0.051  t  -9.86  p[t(34)] 0.000
+  java         0.452  se 0.147  t   3.08  p[t(34)] 0.004
+  Java wild-cluster restricted bootstrap p = 0.008
+
+== F. Change 2022-2024 without 2022 score  (n=338, R2=0.186)
+  java         0.317  se 0.185  t   1.71  p[t(34)] 0.096
+  Java wild-cluster restricted bootstrap p = 0.346
+
+== G. 2SLS: SPBE 2024 on SPBE 2022 (instrument: SPBE 2021) + controls + Java
+  first stage: SPBE 2021 -> 2022 coef 0.564, cluster-robust F = 183.0
+  spbe_2022    0.587  se 0.080  t   7.31  p[t(34)] 0.000
+  java         0.428  se 0.147  t   2.91  p[t(34)] 0.006
+  (OLS for comparison: spbe_2022 0.499, java 0.452)
+  Read: SPBE 2024 = b*SPBE 2022 + ... ; the Java coefficient is the Java advantage in 2024
+  among regions with the same true 2022 level, after correcting for 2022 measurement error.

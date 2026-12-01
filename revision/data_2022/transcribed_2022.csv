@@ -1,0 +1,484 @@
+page,lampiran,province_heading,no,name,index,predikat
+7,pemantauan,Aceh,1,Pemerintah Aceh,2.76,Baik
+7,pemantauan,Aceh,2,Pemerintah Kab. Aceh Timur,2.29,Cukup
+7,pemantauan,Aceh,3,Pemerintah Kab. Aceh Barat,2.63,Baik
+7,pemantauan,Aceh,4,Pemerintah Kab. Bireuen,2.10,Cukup
+7,pemantauan,Aceh,5,Pemerintah Kab. Aceh Tamiang,2.62,Baik
+7,pemantauan,Aceh,6,Pemerintah Kab. Nagan Raya,2.20,Cukup
+7,pemantauan,Aceh,7,Pemerintah Kab. Bener Meriah,2.60,Baik
+7,pemantauan,Aceh,8,Pemerintah Kota Sabang,1.59,Kurang
+7,pemantauan,Aceh,9,Pemerintah Kota Banda Aceh,3.15,Baik
+7,pemantauan,Aceh,10,Pemerintah Kota Langsa,1.82,Cukup
+7,pemantauan,Aceh,11,Pemerintah Kota Subulussalam,1.76,Kurang
+7,pemantauan,Sumatera Utara,1,Pemerintah Provinsi Sumatera Utara,2.81,Baik
+7,pemantauan,Sumatera Utara,2,Pemerintah Kab. Deli Serdang,3.32,Baik
+7,pemantauan,Sumatera Utara,3,Pemerintah Kab. Karo,2.42,Cukup
+7,pemantauan,Sumatera Utara,4,Pemerintah Kab. Langkat,3.02,Baik
+7,pemantauan,Sumatera Utara,5,Pemerintah Kab. Tapanuli Tengah,1.62,Kurang
+7,pemantauan,Sumatera Utara,6,Pemerintah Kab. Labuhanbatu,1.85,Cukup
+7,pemantauan,Sumatera Utara,7,Pemerintah Kab. Dairi,2.05,Cukup
+7,pemantauan,Sumatera Utara,8,Pemerintah Kab. Tapanuli Utara,2.39,Cukup
+7,pemantauan,Sumatera Utara,9,Pemerintah Kab. Tapanuli Selatan,2.68,Baik
+7,pemantauan,Sumatera Utara,10,Pemerintah Kab. Asahan,1.49,Kurang
+7,pemantauan,Sumatera Utara,11,Pemerintah Kab. Toba,1.86,Cukup
+7,pemantauan,Sumatera Utara,12,Pemerintah Kab. Mandailing Natal,2.58,Cukup
+7,pemantauan,Sumatera Utara,13,Pemerintah Kab. Humbang Hasundutan,1.84,Cukup
+7,pemantauan,Sumatera Utara,14,Pemerintah Kab. Pakpak Bharat,2.40,Cukup
+7,pemantauan,Sumatera Utara,15,Pemerintah Kab. Samosir,2.62,Baik
+20,evaluasi,Aceh,1,Pemerintah Kab. Aceh Besar,1.85,Cukup
+20,evaluasi,Aceh,2,Pemerintah Kab. Pidie,2.03,Cukup
+20,evaluasi,Aceh,3,Pemerintah Kab. Aceh Utara,1.62,Kurang
+20,evaluasi,Aceh,4,Pemerintah Kab. Aceh Selatan,1.47,Kurang
+20,evaluasi,Aceh,5,Pemerintah Kab. Aceh Tengah,1.13,Kurang
+20,evaluasi,Aceh,6,Pemerintah Kab. Aceh Tenggara,1.65,Kurang
+20,evaluasi,Aceh,7,Pemerintah Kab. Aceh Barat Daya,1.62,Kurang
+20,evaluasi,Aceh,8,Pemerintah Kab. Gayo Lues,1.62,Kurang
+20,evaluasi,Aceh,9,Pemerintah Kab. Aceh Jaya,2.01,Cukup
+8,pemantauan,Sumatera Utara,16,Pemerintah Kab. Serdang Bedagai,1.92,Cukup
+8,pemantauan,Sumatera Utara,17,Pemerintah Kab. Padang Lawas Utara,1.91,Cukup
+8,pemantauan,Sumatera Utara,18,Pemerintah Kab. Batubara,2.18,Cukup
+8,pemantauan,Sumatera Utara,19,Pemerintah Kota Tebing Tinggi,2.04,Cukup
+8,pemantauan,Sumatera Utara,20,Pemerintah Kota Binjai,1.82,Cukup
+8,pemantauan,Sumatera Utara,21,Pemerintah Kota Pematang Siantar,2.35,Cukup
+8,pemantauan,Sumatera Utara,22,Pemerintah Kota Tanjung Balai,2.30,Cukup
+8,pemantauan,Sumatera Utara,23,Pemerintah Kota Sibolga,1.73,Kurang
+8,pemantauan,Sumatera Utara,24,Pemerintah Kota Padangsidimpuan,1.95,Cukup
+8,pemantauan,Sumatera Utara,25,Pemerintah Kota Gunung Sitoli,2.01,Cukup
+8,pemantauan,Riau,1,Pemerintah Provinsi Riau,3.00,Baik
+8,pemantauan,Riau,2,Pemerintah Kab. Kampar,2.22,Cukup
+8,pemantauan,Riau,3,Pemerintah Kab. Indragiri Hulu,2.24,Cukup
+8,pemantauan,Riau,4,Pemerintah Kab. Rokan Hulu,2.38,Cukup
+8,pemantauan,Riau,5,Pemerintah Kab. Siak,2.34,Cukup
+8,pemantauan,Riau,6,Pemerintah Kab. Kepulauan Meranti,2.12,Cukup
+8,pemantauan,Riau,7,Pemerintah Kota Pekanbaru,2.83,Baik
+8,pemantauan,Riau,8,Pemerintah Kota Dumai,2.63,Baik
+8,pemantauan,Kepulauan Riau,1,Pemerintah Provinsi Kepulauan Riau,2.68,Baik
+8,pemantauan,Kepulauan Riau,2,Pemerintah Kab. Bintan,2.10,Cukup
+8,pemantauan,Kepulauan Riau,3,Pemerintah Kab. Natuna,2.50,Cukup
+8,pemantauan,Kepulauan Riau,4,Pemerintah Kab. Kepulauan Anambas,1.85,Cukup
+8,pemantauan,Kepulauan Riau,5,Pemerintah Kota Batam,2.85,Baik
+8,pemantauan,Kepulauan Riau,6,Pemerintah Kota Tanjungpinang,1.85,Cukup
+8,pemantauan,Sumatera Barat,1,Pemerintah Provinsi Sumatera Barat,3.18,Baik
+8,pemantauan,Sumatera Barat,2,Pemerintah Kab. Agam,2.38,Cukup
+8,pemantauan,Sumatera Barat,3,Pemerintah Kab. Pasaman,1.91,Cukup
+8,pemantauan,Sumatera Barat,4,Pemerintah Kab. Limapuluh Kota,3.29,Baik
+8,pemantauan,Sumatera Barat,5,Pemerintah Kab. Solok,3.12,Baik
+8,pemantauan,Sumatera Barat,6,Pemerintah Kab. Padang Pariaman,2.60,Baik
+9,pemantauan,Sumatera Barat,7,Pemerintah Kab. Pesisir Selatan,3.48,Baik
+9,pemantauan,Sumatera Barat,8,Pemerintah Kab. Tanah Datar,3.21,Baik
+9,pemantauan,Sumatera Barat,9,Pemerintah Kab. Sijunjung,2.18,Cukup
+9,pemantauan,Sumatera Barat,10,Pemerintah Kab. Solok Selatan,2.26,Cukup
+9,pemantauan,Sumatera Barat,11,Pemerintah Kab. Dharmasraya,2.41,Cukup
+9,pemantauan,Sumatera Barat,12,Pemerintah Kab. Pasaman Barat,2.36,Cukup
+9,pemantauan,Sumatera Barat,13,Pemerintah Kota Bukittinggi,2.46,Cukup
+9,pemantauan,Sumatera Barat,14,Pemerintah Kota Padang Panjang,2.81,Baik
+9,pemantauan,Sumatera Barat,15,Pemerintah Kota Sawahlunto,2.84,Baik
+9,pemantauan,Sumatera Barat,16,Pemerintah Kota Solok,2.71,Baik
+9,pemantauan,Sumatera Barat,17,Pemerintah Kota Padang,3.01,Baik
+9,pemantauan,Sumatera Barat,18,Pemerintah Kota Payakumbuh,3.02,Baik
+9,pemantauan,Sumatera Barat,19,Pemerintah Kota Pariaman,2.64,Baik
+9,pemantauan,Jambi,1,Pemerintah Provinsi Jambi,2.19,Cukup
+9,pemantauan,Jambi,2,Pemerintah Kab. Batang Hari,3.04,Baik
+9,pemantauan,Jambi,3,Pemerintah Kab. Tanjung Jabung Barat,1.63,Kurang
+9,pemantauan,Jambi,4,Pemerintah Kab. Bungo,1.50,Kurang
+9,pemantauan,Jambi,5,Pemerintah Kab. Merangin,1.56,Kurang
+9,pemantauan,Jambi,6,Pemerintah Kab. Kerinci,1.52,Kurang
+9,pemantauan,Jambi,7,Pemerintah Kab. Sarolangun,2.63,Baik
+9,pemantauan,Jambi,8,Pemerintah Kab. Tebo,2.11,Cukup
+9,pemantauan,Jambi,9,Pemerintah Kab. Muaro Jambi,1.92,Cukup
+9,pemantauan,Jambi,10,Pemerintah Kab. Tanjung Jabung Timur,2.16,Cukup
+9,pemantauan,Jambi,11,Pemerintah Kota Jambi,2.79,Baik
+9,pemantauan,Jambi,12,Pemerintah Kota Sungai Penuh,1.97,Cukup
+9,pemantauan,Sumatera Selatan,1,Pemerintah Kab. Musi Banyuasin,2.80,Baik
+9,pemantauan,Sumatera Selatan,2,Pemerintah Kab. Ogan Komering Ulu,2.67,Baik
+9,pemantauan,Sumatera Selatan,3,Pemerintah Kab. Muara Enim,2.91,Baik
+9,pemantauan,Sumatera Selatan,4,Pemerintah Kab. Lahat,2.14,Cukup
+9,pemantauan,Sumatera Selatan,5,Pemerintah Kab. Musi Rawas,1.92,Cukup
+9,pemantauan,Sumatera Selatan,6,Pemerintah Kab. Ogan Komering Ilir,2.39,Cukup
+9,pemantauan,Sumatera Selatan,7,Pemerintah Kab. Banyuasin,1.86,Cukup
+9,pemantauan,Sumatera Selatan,8,Pemerintah Kab. Ogan Komering Ulu Sel.,1.93,Cukup
+9,pemantauan,Sumatera Selatan,9,Pemerintah Kab. Ogan Ilir,2.52,Cukup
+9,pemantauan,Sumatera Selatan,10,Pemerintah Kab. Empat Lawang,1.86,Cukup
+10,pemantauan,Sumatera Selatan,11,Pemerintah Kab. Musi Rawas Utara,1.53,Kurang
+10,pemantauan,Sumatera Selatan,12,Pemerintah Kota Pagar Alam,2.01,Cukup
+10,pemantauan,Sumatera Selatan,13,Pemerintah Kota Lubuk Linggau,2.45,Cukup
+10,pemantauan,Sumatera Selatan,14,Pemerintah Kota Prabumulih,2.62,Baik
+10,pemantauan,Sumatera Selatan,15,Pemerintah Kab. Penukal Abab Lematang Ilir,1.83,Cukup
+10,pemantauan,Kepulauan Bangka Belitung,1,Pemerintah Provinsi Kep. Bangka Belitung,3.01,Baik
+10,pemantauan,Kepulauan Bangka Belitung,2,Pemerintah Kab. Bangka,1.85,Cukup
+10,pemantauan,Kepulauan Bangka Belitung,3,Pemerintah Kab. Belitung,3.02,Baik
+10,pemantauan,Kepulauan Bangka Belitung,4,Pemerintah Kab. Bangka Barat,2.30,Cukup
+10,pemantauan,Kepulauan Bangka Belitung,5,Pemerintah Kab. Bangka Tengah,2.80,Baik
+10,pemantauan,Kepulauan Bangka Belitung,6,Pemerintah Kab. Bangka Selatan,3.01,Baik
+10,pemantauan,Kepulauan Bangka Belitung,7,Pemerintah Kab. Belitung Timur,2.70,Baik
+10,pemantauan,Kepulauan Bangka Belitung,8,Pemerintah Kota Pangkal Pinang,2.22,Cukup
+10,pemantauan,Bengkulu,1,Pemerintah Provinsi Bengkulu,3.11,Baik
+10,pemantauan,Bengkulu,2,Pemerintah Kab. Bengkulu Utara,2.17,Cukup
+10,pemantauan,Bengkulu,3,Pemerintah Kab. Bengkulu Selatan,2.31,Cukup
+10,pemantauan,Bengkulu,4,Pemerintah Kab. Rejang Lebong,2.80,Baik
+10,pemantauan,Bengkulu,5,Pemerintah Kab. Seluma,2.54,Cukup
+10,pemantauan,Bengkulu,6,Pemerintah Kab. Mukomuko,2.04,Cukup
+10,pemantauan,Bengkulu,7,Pemerintah Kab. Kepahiang,2.13,Cukup
+10,pemantauan,Bengkulu,8,Pemerintah Kab. Lebong,1.55,Kurang
+10,pemantauan,Bengkulu,9,Pemerintah Kab. Bengkulu Tengah,2.34,Cukup
+10,pemantauan,Bengkulu,10,Pemerintah Kota Bengkulu,2.19,Cukup
+10,pemantauan,Lampung,1,Pemerintah Provinsi Lampung,3.37,Baik
+10,pemantauan,Lampung,2,Pemerintah Kab. Lampung Tengah,2.10,Cukup
+10,pemantauan,Lampung,3,Pemerintah Kab. Lampung Utara,2.43,Cukup
+10,pemantauan,Lampung,4,Pemerintah Kab. Lampung Barat,2.26,Cukup
+10,pemantauan,Lampung,5,Pemerintah Kab. Tanggamus,1.60,Kurang
+10,pemantauan,Lampung,6,Pemerintah Kab. Way Kanan,2.24,Cukup
+11,pemantauan,Lampung,7,Pemerintah Kab. Tulang Bawang Barat,2.07,Cukup
+11,pemantauan,Lampung,8,Pemerintah Kab. Pringsewu,2.00,Cukup
+11,pemantauan,Lampung,9,Pemerintah Kab. Mesuji,2.59,Cukup
+11,pemantauan,Lampung,10,Pemerintah Kota Metro,2.49,Cukup
+11,pemantauan,Lampung,11,Pemerintah Kota Bandar Lampung,1.50,Kurang
+11,pemantauan,DKI Jakarta,1,Pemerintah Provinsi DKI Jakarta,3.67,Sangat Baik
+11,pemantauan,Jawa Barat,1,Pemerintah Provinsi Jawa Barat,3.37,Baik
+11,pemantauan,Jawa Barat,2,Pemerintah Kab. Bogor,3.33,Baik
+11,pemantauan,Jawa Barat,3,Pemerintah Kab. Sukabumi,2.29,Cukup
+11,pemantauan,Jawa Barat,4,Pemerintah Kab. Cianjur,2.37,Cukup
+11,pemantauan,Jawa Barat,5,Pemerintah Kab. Bekasi,1.71,Kurang
+11,pemantauan,Jawa Barat,6,Pemerintah Kab. Karawang,3.08,Baik
+11,pemantauan,Jawa Barat,7,Pemerintah Kab. Purwakarta,2.28,Cukup
+11,pemantauan,Jawa Barat,8,Pemerintah Kab. Subang,2.35,Cukup
+11,pemantauan,Jawa Barat,9,Pemerintah Kab. Bandung,2.82,Baik
+11,pemantauan,Jawa Barat,10,Pemerintah Kab. Sumedang,3.84,Sangat Baik
+11,pemantauan,Jawa Barat,11,Pemerintah Kab. Tasikmalaya,2.58,Cukup
+11,pemantauan,Jawa Barat,12,Pemerintah Kab. Ciamis,2.64,Baik
+11,pemantauan,Jawa Barat,13,Pemerintah Kab. Cirebon,2.66,Baik
+11,pemantauan,Jawa Barat,14,Pemerintah Kab. Kuningan,2.88,Baik
+11,pemantauan,Jawa Barat,15,Pemerintah Kab. Indramayu,3.09,Baik
+11,pemantauan,Jawa Barat,16,Pemerintah Kab. Bandung Barat,2.65,Baik
+11,pemantauan,Jawa Barat,17,Pemerintah Kab. Pangandaran,2.82,Baik
+11,pemantauan,Jawa Barat,18,Pemerintah Kota Bandung,3.61,Sangat Baik
+11,pemantauan,Jawa Barat,19,Pemerintah Kota Bogor,2.75,Baik
+11,pemantauan,Jawa Barat,20,Pemerintah Kota Cirebon,3.17,Baik
+11,pemantauan,Jawa Barat,21,Pemerintah Kota Bekasi,2.78,Baik
+11,pemantauan,Jawa Barat,22,Pemerintah Kota Depok,3.42,Baik
+11,pemantauan,Jawa Barat,23,Pemerintah Kota Cimahi,3.09,Baik
+11,pemantauan,Jawa Barat,24,Pemerintah Kota Tasikmalaya,2.62,Baik
+11,pemantauan,Jawa Barat,25,Pemerintah Kota Banjar,2.38,Cukup
+12,pemantauan,Banten,1,Pemerintah Provinsi Banten,3.03,Baik
+12,pemantauan,Banten,2,Pemerintah Kab. Serang,2.64,Baik
+12,pemantauan,Banten,3,Pemerintah Kab. Pandeglang,2.47,Cukup
+12,pemantauan,Banten,4,Pemerintah Kab. Lebak,2.63,Baik
+12,pemantauan,Banten,5,Pemerintah Kab. Tangerang,2.66,Baik
+12,pemantauan,Banten,6,Pemerintah Kota Tangerang,2.60,Baik
+12,pemantauan,Banten,7,Pemerintah Kota Cilegon,2.01,Cukup
+12,pemantauan,Banten,8,Pemerintah Kota Serang,2.49,Cukup
+12,pemantauan,Banten,9,Pemerintah Kota Tangerang Selatan,2.54,Cukup
+12,pemantauan,D.I Yogyakarta,1,Pemerintah D.I. Yogyakarta,3.02,Baik
+12,pemantauan,D.I Yogyakarta,2,Pemerintah Kab. Sleman,3.19,Baik
+12,pemantauan,D.I Yogyakarta,3,Pemerintah Kab. Gunungkidul,2.62,Baik
+12,pemantauan,Jawa Tengah,1,Pemerintah Provinsi Jawa Tengah,3.34,Baik
+12,pemantauan,Jawa Tengah,2,Pemerintah Kab. Semarang,2.13,Cukup
+12,pemantauan,Jawa Tengah,3,Pemerintah Kab. Kendal,2.93,Baik
+12,pemantauan,Jawa Tengah,4,Pemerintah Kab. Grobogan,3.37,Baik
+12,pemantauan,Jawa Tengah,5,Pemerintah Kab. Pekalongan,2.62,Baik
+12,pemantauan,Jawa Tengah,6,Pemerintah Kab. Batang,2.85,Baik
+12,pemantauan,Jawa Tengah,7,Pemerintah Kab. Tegal,3.07,Baik
+12,pemantauan,Jawa Tengah,8,Pemerintah Kab. Brebes,2.40,Cukup
+12,pemantauan,Jawa Tengah,9,Pemerintah Kab. Kudus,3.38,Baik
+12,pemantauan,Jawa Tengah,10,Pemerintah Kab. Pemalang,2.23,Cukup
+12,pemantauan,Jawa Tengah,11,Pemerintah Kab. Jepara,3.14,Baik
+12,pemantauan,Jawa Tengah,12,Pemerintah Kab. Rembang,3.19,Baik
+12,pemantauan,Jawa Tengah,13,Pemerintah Kab. Blora,2.36,Cukup
+12,pemantauan,Jawa Tengah,14,Pemerintah Kab. Banyumas,2.60,Baik
+12,pemantauan,Jawa Tengah,15,Pemerintah Kab. Cilacap,2.87,Baik
+12,pemantauan,Jawa Tengah,16,Pemerintah Kab. Purbalingga,3.20,Baik
+12,pemantauan,Jawa Tengah,17,Pemerintah Kab. Banjarnegara,2.86,Baik
+12,pemantauan,Jawa Tengah,18,Pemerintah Kab. Magelang,3.13,Baik
+12,pemantauan,Jawa Tengah,19,Pemerintah Kab. Wonosobo,2.90,Baik
+12,pemantauan,Jawa Tengah,20,Pemerintah Kab. Purworejo,2.80,Baik
+12,pemantauan,Jawa Tengah,21,Pemerintah Kab. Kebumen,3.44,Baik
+13,pemantauan,Jawa Tengah,22,Pemerintah Kab. Sragen,3.10,Baik
+13,pemantauan,Jawa Tengah,23,Pemerintah Kab. Sukoharjo,3.42,Baik
+13,pemantauan,Jawa Tengah,24,Pemerintah Kab. Karanganyar,3.32,Baik
+13,pemantauan,Jawa Tengah,25,Pemerintah Kab. Wonogiri,3.34,Baik
+13,pemantauan,Jawa Tengah,26,Pemerintah Kota Semarang,3.38,Baik
+13,pemantauan,Jawa Tengah,27,Pemerintah Kota Salatiga,2.84,Baik
+13,pemantauan,Jawa Tengah,28,Pemerintah Kota Tegal,3.05,Baik
+13,pemantauan,Jawa Tengah,29,Pemerintah Kota Magelang,2.67,Baik
+13,pemantauan,Jawa Tengah,30,Pemerintah Kota Surakarta,3.73,Sangat Baik
+13,pemantauan,Jawa Timur,1,Pemerintah Provinsi Jawa Timur,3.30,Baik
+13,pemantauan,Jawa Timur,2,Pemerintah Kab. Gresik,3.27,Baik
+13,pemantauan,Jawa Timur,3,Pemerintah Kab. Mojokerto,2.73,Baik
+13,pemantauan,Jawa Timur,4,Pemerintah Kab. Sidoarjo,2.29,Cukup
+13,pemantauan,Jawa Timur,5,Pemerintah Kab. Jombang,2.96,Baik
+13,pemantauan,Jawa Timur,6,Pemerintah Kab. Sampang,2.55,Cukup
+13,pemantauan,Jawa Timur,7,Pemerintah Kab. Pamekasan,2.10,Cukup
+13,pemantauan,Jawa Timur,8,Pemerintah Kab. Sumenep,2.05,Cukup
+13,pemantauan,Jawa Timur,9,Pemerintah Kab. Bangkalan,1.89,Cukup
+13,pemantauan,Jawa Timur,10,Pemerintah Kab. Bondowoso,2.23,Cukup
+13,pemantauan,Jawa Timur,11,Pemerintah Kab. Situbondo,3.19,Baik
+13,pemantauan,Jawa Timur,12,Pemerintah Kab. Jember,1.99,Cukup
+13,pemantauan,Jawa Timur,13,Pemerintah Kab. Malang,2.22,Cukup
+13,pemantauan,Jawa Timur,14,Pemerintah Kab. Pasuruan,2.04,Cukup
+13,pemantauan,Jawa Timur,15,Pemerintah Kab. Probolinggo,2.42,Cukup
+13,pemantauan,Jawa Timur,16,Pemerintah Kab. Lumajang,2.60,Baik
+13,pemantauan,Jawa Timur,17,Pemerintah Kab. Kediri,2.61,Baik
+13,pemantauan,Jawa Timur,18,Pemerintah Kab. Tulungagung,2.38,Cukup
+13,pemantauan,Jawa Timur,19,Pemerintah Kab. Nganjuk,2.18,Cukup
+13,pemantauan,Jawa Timur,20,Pemerintah Kab. Trenggalek,2.55,Cukup
+13,pemantauan,Jawa Timur,21,Pemerintah Kab. Blitar,2.61,Baik
+13,pemantauan,Jawa Timur,22,Pemerintah Kab. Magetan,2.27,Cukup
+13,pemantauan,Jawa Timur,23,Pemerintah Kab. Ponorogo,2.32,Cukup
+13,pemantauan,Jawa Timur,24,Pemerintah Kab. Pacitan,2.31,Cukup
+13,pemantauan,Jawa Timur,25,Pemerintah Kab. Bojonegoro,2.65,Baik
+13,pemantauan,Jawa Timur,26,Pemerintah Kab. Tuban,2.32,Cukup
+13,pemantauan,Jawa Timur,27,Pemerintah Kab. Lamongan,2.82,Baik
+13,pemantauan,Jawa Timur,28,Pemerintah Kota Surabaya,3.69,Sangat Baik
+13,pemantauan,Jawa Timur,29,Pemerintah Kota Mojokerto,3.32,Baik
+14,pemantauan,Jawa Timur,30,Pemerintah Kota Malang,2.60,Baik
+14,pemantauan,Jawa Timur,31,Pemerintah Kota Pasuruan,2.66,Baik
+14,pemantauan,Jawa Timur,32,Pemerintah Kota Probolinggo,1.97,Cukup
+14,pemantauan,Jawa Timur,33,Pemerintah Kota Blitar,2.81,Baik
+14,pemantauan,Jawa Timur,34,Pemerintah Kota Kediri,2.96,Baik
+14,pemantauan,Jawa Timur,35,Pemerintah Kota Madiun,2.86,Baik
+14,pemantauan,Jawa Timur,36,Pemerintah Kota Batu,2.41,Cukup
+14,pemantauan,Kalimantan Barat,1,Pemerintah Provinsi Kalimantan Barat,3.42,Baik
+14,pemantauan,Kalimantan Barat,2,Pemerintah Kab. Sambas,2.44,Cukup
+14,pemantauan,Kalimantan Barat,3,Pemerintah Kab. Sanggau,2.88,Baik
+14,pemantauan,Kalimantan Barat,4,Pemerintah Kab. Sintang,1.03,Kurang
+14,pemantauan,Kalimantan Barat,5,Pemerintah Kab. Mempawah,2.61,Baik
+14,pemantauan,Kalimantan Barat,6,Pemerintah Kab. Kapuas Hulu,2.76,Baik
+14,pemantauan,Kalimantan Barat,7,Pemerintah Kab. Ketapang,1.91,Cukup
+14,pemantauan,Kalimantan Barat,8,Pemerintah Kab. Bengkayang,1.87,Cukup
+14,pemantauan,Kalimantan Barat,9,Pemerintah Kab. Landak,2.13,Cukup
+14,pemantauan,Kalimantan Barat,10,Pemerintah Kab. Sekadau,2.46,Cukup
+14,pemantauan,Kalimantan Barat,11,Pemerintah Kab. Kubu Raya,2.34,Cukup
+14,pemantauan,Kalimantan Barat,12,Pemerintah Kab. Kayong Utara,1.88,Cukup
+14,pemantauan,Kalimantan Barat,13,Pemerintah Kota Pontianak,3.28,Baik
+14,pemantauan,Kalimantan Tengah,1,Pemerintah Provinsi Kalimantan Tengah,1.90,Cukup
+14,pemantauan,Kalimantan Tengah,2,Pemerintah Kab. Barito Utara,1.42,Kurang
+14,pemantauan,Kalimantan Tengah,3,Pemerintah Kab. Barito Selatan,2.37,Cukup
+14,pemantauan,Kalimantan Tengah,4,Pemerintah Kab. Kotawaringin Timur,2.38,Cukup
+14,pemantauan,Kalimantan Tengah,5,Pemerintah Kab. Kotawaringin Barat,2.15,Cukup
+14,pemantauan,Kalimantan Tengah,6,Pemerintah Kab. Pulang Pisau,1.64,Kurang
+14,pemantauan,Kalimantan Tengah,7,Pemerintah Kab. Lamandau,2.15,Cukup
+14,pemantauan,Kalimantan Tengah,8,Pemerintah Kab. Sukamara,1.84,Cukup
+14,pemantauan,Kalimantan Tengah,9,Pemerintah Kab. Katingan,2.25,Cukup
+14,pemantauan,Kalimantan Tengah,10,Pemerintah Kab. Barito Timur,1.71,Kurang
+14,pemantauan,Kalimantan Tengah,11,Pemerintah Kota Palangka Raya,2.66,Baik
+15,pemantauan,Kalimantan Selatan,1,Pemerintah Kab. Banjar,2.56,Cukup
+15,pemantauan,Kalimantan Selatan,2,Pemerintah Kab. Tanah Laut,3.11,Baik
+15,pemantauan,Kalimantan Selatan,3,Pemerintah Kab. Tapin,2.29,Cukup
+15,pemantauan,Kalimantan Selatan,4,Pemerintah Kab. Hulu Sungai Tengah,2.69,Baik
+15,pemantauan,Kalimantan Selatan,5,Pemerintah Kab. Barito Kuala,2.59,Cukup
+15,pemantauan,Kalimantan Selatan,6,Pemerintah Kab. Tabalong,2.00,Cukup
+15,pemantauan,Kalimantan Selatan,7,Pemerintah Kab. Kotabaru,2.04,Cukup
+15,pemantauan,Kalimantan Selatan,8,Pemerintah Kab. Tanah Bumbu,3.16,Baik
+15,pemantauan,Kalimantan Selatan,9,Pemerintah Kab. Balangan,2.44,Cukup
+15,pemantauan,Kalimantan Selatan,10,Pemerintah Kota Banjarmasin,3.31,Baik
+15,pemantauan,Kalimantan Selatan,11,Pemerintah Kota Banjarbaru,2.26,Cukup
+15,pemantauan,Kalimantan Timur,1,Pemerintah Provinsi Kalimantan Timur,2.11,Cukup
+15,pemantauan,Kalimantan Timur,2,Pemerintah Kab. Kutai Kartanegara,1.94,Cukup
+15,pemantauan,Kalimantan Timur,3,Pemerintah Kab. Paser,2.13,Cukup
+15,pemantauan,Kalimantan Timur,4,Pemerintah Kab. Kutai Barat,1.81,Cukup
+15,pemantauan,Kalimantan Timur,5,Pemerintah Kab. Kutai Timur,2.79,Baik
+15,pemantauan,Kalimantan Timur,6,Pemerintah Kab. Penajam Paser Utara,1.82,Cukup
+15,pemantauan,Kalimantan Timur,7,Pemerintah Kota Samarinda,2.44,Cukup
+15,pemantauan,Kalimantan Timur,8,Pemerintah Kota Balikpapan,3.05,Baik
+15,pemantauan,Kalimantan Timur,9,Pemerintah Kota Bontang,2.70,Baik
+15,pemantauan,Kalimantan Utara,1,Pemerintah Provinsi Kalimantan Utara,1.98,Cukup
+15,pemantauan,Kalimantan Utara,2,Pemerintah Kab. Bulungan,2.32,Cukup
+15,pemantauan,Kalimantan Utara,3,Pemerintah Kota Tarakan,2.11,Cukup
+15,pemantauan,Sulawesi Utara,1,Pemerintah Provinsi Sulawesi Utara,2.28,Cukup
+15,pemantauan,Sulawesi Utara,2,Pemerintah Kab. Minahasa,1.80,Cukup
+15,pemantauan,Sulawesi Utara,3,Pemerintah Kab. Bolaang Mongondow,2.74,Baik
+15,pemantauan,Sulawesi Utara,4,Pemerintah Kab. Kepulauan Sangihe,1.68,Kurang
+15,pemantauan,Sulawesi Utara,5,Pemerintah Kab. Kepulauan Talaud,2.09,Cukup
+15,pemantauan,Sulawesi Utara,6,Pemerintah Kab. Minahasa Utara,1.51,Kurang
+16,pemantauan,Sulawesi Utara,7,Pemerintah Kab. Bolaang Mongondow Utara,2.04,Cukup
+16,pemantauan,Sulawesi Utara,8,Pemerintah Kab. Minahasa Tenggara,2.22,Cukup
+16,pemantauan,Sulawesi Utara,9,Pemerintah Kab. Bolaang Mongondow Selatan,2.15,Cukup
+16,pemantauan,Sulawesi Utara,10,Pemerintah Kota Manado,1.82,Cukup
+16,pemantauan,Sulawesi Utara,11,Pemerintah Kota Bitung,2.57,Cukup
+16,pemantauan,Sulawesi Utara,12,Pemerintah Kota Tomohon,1.76,Kurang
+16,pemantauan,Sulawesi Utara,13,Pemerintah Kota KotaMobagu,2.25,Cukup
+16,pemantauan,Gorontalo,1,Pemerintah Provinsi Gorontalo,2.48,Cukup
+16,pemantauan,Gorontalo,2,Pemerintah Kab. Gorontalo,2.03,Cukup
+16,pemantauan,Gorontalo,3,Pemerintah Kab. Bone Bolango,2.30,Cukup
+16,pemantauan,Gorontalo,4,Pemerintah Kota Gorontalo,2.59,Cukup
+16,pemantauan,Sulawesi Tengah,1,Pemerintah Provinsi Sulawesi Tengah,2.26,Cukup
+16,pemantauan,Sulawesi Tengah,2,Pemerintah Kab. Poso,1.81,Cukup
+16,pemantauan,Sulawesi Tengah,3,Pemerintah Kab. Buol,2.08,Cukup
+16,pemantauan,Sulawesi Tengah,4,Pemerintah Kab. Morowali,1.97,Cukup
+16,pemantauan,Sulawesi Tengah,5,Pemerintah Kab. Banggai Kepulauan,2.04,Cukup
+16,pemantauan,Sulawesi Tengah,6,Pemerintah Kab. Sigi,1.91,Cukup
+16,pemantauan,Sulawesi Tengah,7,Pemerintah Kota Palu,1.76,Kurang
+16,pemantauan,Sulawesi Selatan,1,Pemerintah Provinsi Sulawesi Selatan,2.35,Cukup
+16,pemantauan,Sulawesi Selatan,2,Pemerintah Kab. Wajo,2.51,Cukup
+16,pemantauan,Sulawesi Selatan,3,Pemerintah Kab. Bone,2.11,Cukup
+16,pemantauan,Sulawesi Selatan,4,Pemerintah Kab. Maros,2.04,Cukup
+16,pemantauan,Sulawesi Selatan,5,Pemerintah Kab. Luwu,2.26,Cukup
+16,pemantauan,Sulawesi Selatan,6,Pemerintah Kab. Sinjai,2.07,Cukup
+16,pemantauan,Sulawesi Selatan,7,Pemerintah Kab. Bulukumba,1.81,Cukup
+16,pemantauan,Sulawesi Selatan,8,Pemerintah Kab. Bantaeng,2.29,Cukup
+16,pemantauan,Sulawesi Selatan,9,Pemerintah Kab. Jeneponto,2.16,Cukup
+16,pemantauan,Sulawesi Selatan,10,Pemerintah Kab. Kepulauan Selayar,1.83,Cukup
+16,pemantauan,Sulawesi Selatan,11,Pemerintah Kab. Barru,2.06,Cukup
+16,pemantauan,Sulawesi Selatan,12,Pemerintah Kab. Sidenreng Rappang,2.32,Cukup
+17,pemantauan,Sulawesi Selatan,13,Pemerintah Kab. Pangkajene dan Kepulauan,2.12,Cukup
+17,pemantauan,Sulawesi Selatan,14,Pemerintah Kab. Soppeng,2.67,Baik
+17,pemantauan,Sulawesi Selatan,15,Pemerintah Kab. Enrekang,2.65,Baik
+17,pemantauan,Sulawesi Selatan,16,Pemerintah Kab. Luwu Utara,2.93,Baik
+17,pemantauan,Sulawesi Selatan,17,Pemerintah Kota Makassar,2.45,Cukup
+17,pemantauan,Sulawesi Selatan,18,Pemerintah Kota Parepare,2.50,Cukup
+17,pemantauan,Sulawesi Selatan,19,Pemerintah Kota Palopo,2.90,Baik
+17,pemantauan,Sulawesi Tenggara,1,Pemerintah Provinsi Sulawesi Tenggara,1.74,Cukup
+17,pemantauan,Sulawesi Tenggara,2,Pemerintah Kab. Kolaka,3.15,Baik
+17,pemantauan,Sulawesi Tenggara,3,Pemerintah Kab. Konawe Selatan,2.01,Cukup
+17,pemantauan,Sulawesi Tenggara,4,Pemerintah Kab. Kolaka Utara,1.87,Cukup
+17,pemantauan,Sulawesi Tenggara,5,Pemerintah Kab. Buton Utara,2.02,Cukup
+17,pemantauan,Sulawesi Tenggara,6,Pemerintah Kab. Buton Tengah,2.50,Cukup
+17,pemantauan,Sulawesi Tenggara,7,Pemerintah Kota Kendari,2.02,Cukup
+17,pemantauan,Sulawesi Tenggara,8,Pemerintah Kota Baubau,1.38,Kurang
+17,pemantauan,Sulawesi Barat,1,Pemerintah Provinsi Sulawesi Barat,2.28,Cukup
+17,pemantauan,Sulawesi Barat,2,Pemerintah Kab. Mamuju,1.90,Cukup
+17,pemantauan,Sulawesi Barat,3,Pemerintah Kab. Polewali Mandar,3.58,Sangat Baik
+17,pemantauan,Sulawesi Barat,4,Pemerintah Kab. Majene,2.55,Cukup
+17,pemantauan,Bali,1,Pemerintah Kab. Buleleng,3.03,Baik
+17,pemantauan,Bali,2,Pemerintah Kab. Jembrana,2.76,Baik
+17,pemantauan,Bali,3,Pemerintah Kab. Karangasem,2.16,Cukup
+17,pemantauan,Bali,4,Pemerintah Kab. Bangli,2.28,Cukup
+17,pemantauan,Bali,5,Pemerintah Kab. Badung,2.48,Cukup
+17,pemantauan,Bali,6,Pemerintah Kab. Tabanan,2.74,Baik
+17,pemantauan,Bali,7,Pemerintah Kota Denpasar,3.68,Sangat Baik
+18,pemantauan,Nusa Tenggara Barat,1,Pemerintah Provinsi NTB,3.24,Baik
+18,pemantauan,Nusa Tenggara Barat,2,Pemerintah Kab. Lombok Barat,2.62,Baik
+18,pemantauan,Nusa Tenggara Barat,3,Pemerintah Kab. Lombok Tengah,2.08,Cukup
+18,pemantauan,Nusa Tenggara Barat,4,Pemerintah Kab. Sumbawa,2.23,Cukup
+18,pemantauan,Nusa Tenggara Barat,5,Pemerintah Kab. Dompu,1.20,Kurang
+18,pemantauan,Nusa Tenggara Barat,6,Pemerintah Kab. Sumbawa Barat,2.66,Baik
+18,pemantauan,Nusa Tenggara Barat,7,Pemerintah Kab. Lombok Utara,2.40,Cukup
+18,pemantauan,Nusa Tenggara Barat,8,Pemerintah Kota Mataram,3.16,Baik
+18,pemantauan,Nusa Tenggara Barat,9,Pemerintah Kota Bima,1.91,Cukup
+18,pemantauan,Nusa Tenggara Timur,1,Pemerintah Provinsi NTT,3.35,Baik
+18,pemantauan,Nusa Tenggara Timur,2,Pemerintah Kab. Kupang,1.85,Cukup
+18,pemantauan,Nusa Tenggara Timur,3,Pemerintah Kab. Timor Tengah Utara,1.21,Kurang
+18,pemantauan,Nusa Tenggara Timur,4,Pemerintah Kab. Timor Tengah Selatan,2.61,Baik
+18,pemantauan,Nusa Tenggara Timur,5,Pemerintah Kab. Alor,1.81,Cukup
+18,pemantauan,Nusa Tenggara Timur,6,Pemerintah Kab. Sikka,1.83,Cukup
+18,pemantauan,Nusa Tenggara Timur,7,Pemerintah Kab. Flores Timur,1.52,Kurang
+18,pemantauan,Nusa Tenggara Timur,8,Pemerintah Kab. Manggarai,1.76,Kurang
+18,pemantauan,Nusa Tenggara Timur,9,Pemerintah Kab. Sumba Timur,2.31,Cukup
+18,pemantauan,Nusa Tenggara Timur,10,Pemerintah Kab. Sumba Barat,2.25,Cukup
+18,pemantauan,Nusa Tenggara Timur,11,Pemerintah Kab. Rote Ndao,2.48,Cukup
+18,pemantauan,Nusa Tenggara Timur,12,Pemerintah Kab. Manggarai Barat,3.01,Baik
+18,pemantauan,Nusa Tenggara Timur,13,Pemerintah Kab. Manggarai Timur,2.46,Cukup
+18,pemantauan,Nusa Tenggara Timur,14,Pemerintah Kab. Sumba Barat Daya,1.35,Kurang
+18,pemantauan,Nusa Tenggara Timur,15,Pemerintah Kab. Nagekeo,1.14,Kurang
+18,pemantauan,Nusa Tenggara Timur,16,Pemerintah Kab. Sumba Tengah,1.25,Kurang
+18,pemantauan,Nusa Tenggara Timur,17,Pemerintah Kab. Sabu Raijua,2.14,Cukup
+18,pemantauan,Nusa Tenggara Timur,18,Pemerintah Kab. Malaka,1.99,Cukup
+18,pemantauan,Maluku,1,Pemerintah Provinsi Maluku,2.23,Cukup
+18,pemantauan,Maluku,2,Pemerintah Kab. Seram Bagian Barat,1.75,Kurang
+18,pemantauan,Maluku,3,Pemerintah Kab. Maluku Barat Daya,1.84,Cukup
+18,pemantauan,Maluku,4,Pemerintah Kota Ambon,2.24,Cukup
+19,pemantauan,Maluku Utara,1,Pemerintah Provinsi Maluku Utara,2.47,Cukup
+19,pemantauan,Maluku Utara,2,Pemerintah Kab. Halmahera Utara,2.33,Cukup
+19,pemantauan,Maluku Utara,3,Pemerintah Kota Tidore Kepulauan,1.71,Kurang
+19,pemantauan,Papua Barat,1,Pemerintah Provinsi Papua Barat,2.10,Cukup
+19,pemantauan,Papua Barat,2,Pemerintah Kab. Sorong,2.09,Cukup
+19,pemantauan,Papua Barat,3,Pemerintah Kab. Manokwari,1.60,Kurang
+19,pemantauan,Papua Barat,4,Pemerintah Kab. Fak-Fak,1.53,Kurang
+19,pemantauan,Papua Barat,5,Pemerintah Kab. Kaimana,1.16,Kurang
+19,pemantauan,Papua Barat,6,Pemerintah Kab. Manokwari Selatan,1.39,Kurang
+19,pemantauan,Papua Barat,7,Pemerintah Kota Sorong,1.72,Kurang
+19,pemantauan,Papua,1,Pemerintah Provinsi Papua,1.88,Cukup
+19,pemantauan,Papua,2,Pemerintah Kab. Jayapura,2.61,Baik
+19,pemantauan,Papua,3,Pemerintah Kab. Jayawijaya,1.51,Kurang
+19,pemantauan,Papua,4,Pemerintah Kab. Keerom,1.39,Kurang
+19,pemantauan,Papua,5,Pemerintah Kota Jayapura,1.85,Cukup
+21,evaluasi,Aceh,10,Pemerintah Kab. Pidie Jaya,1.54,Kurang
+21,evaluasi,Sumatera Utara,1,Pemerintah Kab. Simalungun,1.74,Kurang
+21,evaluasi,Sumatera Utara,2,Pemerintah Kab. Nias,2.02,Cukup
+21,evaluasi,Sumatera Utara,3,Pemerintah Kab. Nias Selatan,1.37,Kurang
+21,evaluasi,Sumatera Utara,4,Pemerintah Kab. Padang Lawas,1.72,Kurang
+21,evaluasi,Sumatera Utara,5,Pemerintah Kab. Nias Barat,1.79,Kurang
+21,evaluasi,Sumatera Utara,6,Pemerintah Kab. Nias Utara,1.48,Kurang
+21,evaluasi,Riau,1,Pemerintah Kab. Bengkalis,2.21,Cukup
+21,evaluasi,Riau,2,Pemerintah Kab. Indragiri Hilir,2.13,Cukup
+21,evaluasi,Riau,3,Pemerintah Kab. Rokan Hilir,2.12,Cukup
+21,evaluasi,Kepulauan Riau,1,Pemerintah Kab. Karimun,1.58,Kurang
+21,evaluasi,Kepulauan Riau,2,Pemerintah Kab. Lingga,1.97,Cukup
+21,evaluasi,Sumatera Barat,1,Pemerintah Kab. Kep. Mentawai,1.23,Kurang
+21,evaluasi,Sumatera Selatan,1,Pemerintah Kab. Ogan Komering Ulu Timur,2.25,Cukup
+21,evaluasi,Bengkulu,1,Pemerintah Kab. Kaur,1.27,Kurang
+22,evaluasi,Lampung,1,Pemerintah Kab. Lampung Selatan,1.70,Kurang
+22,evaluasi,Lampung,2,Pemerintah Kab. Tulang Bawang,2.09,Cukup
+22,evaluasi,Lampung,3,Pemerintah Kab. Lampung Timur,1.90,Cukup
+22,evaluasi,Lampung,4,Pemerintah Kab. Pesawaran,1.95,Cukup
+22,evaluasi,Lampung,5,Pemerintah Kab. Pesisir Barat,1.94,Cukup
+22,evaluasi,Kalimantan Barat,1,Pemerintah Kab. Melawi,1.27,Kurang
+22,evaluasi,Kalimantan Tengah,1,Pemerintah Kab. Kapuas,1.83,Cukup
+22,evaluasi,Kalimantan Tengah,2,Pemerintah Kab. Gunung Mas,1.99,Cukup
+22,evaluasi,Kalimantan Tengah,3,Pemerintah Kab. Murung Raya,1.77,Kurang
+22,evaluasi,Kalimantan Tengah,4,Pemerintah Kab. Seruyan,1.35,Kurang
+22,evaluasi,Kalimantan Selatan,1,Pemerintah Kab. Hulu Sungai Selatan,2.35,Cukup
+22,evaluasi,Kalimantan Selatan,2,Pemerintah Kab. Hulu Sungai Utara,1.76,Kurang
+22,evaluasi,Kalimantan Timur,1,Pemerintah Kab. Berau,1.97,Cukup
+22,evaluasi,Kalimantan Utara,1,Pemerintah Kab. Malinau,2.04,Cukup
+22,evaluasi,Kalimantan Utara,2,Pemerintah Kab. Nunukan,2.35,Cukup
+22,evaluasi,Kalimantan Utara,3,Pemerintah Kab. Tana Tidung,2.06,Cukup
+23,evaluasi,Sulawesi Utara,1,Pemerintah Kab. Minahasa Selatan,1.64,Kurang
+23,evaluasi,Sulawesi Utara,2,Pemerintah Kab. Siau Tagulandang Biaro,1.90,Cukup
+23,evaluasi,Sulawesi Utara,3,Pemerintah Kab. Bolaang Mongondow Timur,2.04,Cukup
+23,evaluasi,Gorontalo,1,Pemerintah Kab. Boalemo,2.02,Cukup
+23,evaluasi,Gorontalo,2,Pemerintah Kab. Pohuwato,2.06,Cukup
+23,evaluasi,Gorontalo,3,Pemerintah Kab. Gorontalo Utara,1.55,Kurang
+23,evaluasi,Sulawesi Tengah,1,Pemerintah Kab. Donggala,1.38,Kurang
+23,evaluasi,Sulawesi Tengah,2,Pemerintah Kab. Tolitoli,1.66,Kurang
+23,evaluasi,Sulawesi Tengah,3,Pemerintah Kab. Banggai,2.07,Cukup
+23,evaluasi,Sulawesi Tengah,4,Pemerintah Kab. Parigi Moutong,1.51,Kurang
+23,evaluasi,Sulawesi Tengah,5,Pemerintah Kab. Tojo Una Una,1.03,Kurang
+23,evaluasi,Sulawesi Tengah,6,Pemerintah Kab. Banggai Laut,1.22,Kurang
+23,evaluasi,Sulawesi Tengah,7,Pemerintah Kab. Morowali Utara,1.67,Kurang
+23,evaluasi,Sulawesi Selatan,1,Pemerintah Kab. Tana Toraja,1.62,Kurang
+23,evaluasi,Sulawesi Selatan,2,Pemerintah Kab. Takalar,1.96,Cukup
+23,evaluasi,Sulawesi Selatan,3,Pemerintah Kab. Luwu Timur,2.42,Cukup
+23,evaluasi,Sulawesi Selatan,4,Pemerintah Kab. Toraja Utara,1.77,Kurang
+23,evaluasi,Sulawesi Tenggara,1,Pemerintah Kab. Konawe,1.70,Kurang
+23,evaluasi,Sulawesi Tenggara,2,Pemerintah Kab. Buton,1.65,Kurang
+23,evaluasi,Sulawesi Tenggara,3,Pemerintah Kab. Muna,1.38,Kurang
+23,evaluasi,Sulawesi Tenggara,4,Pemerintah Kab. Bombana,2.08,Cukup
+23,evaluasi,Sulawesi Tenggara,5,Pemerintah Kab. Wakatobi,1.27,Kurang
+23,evaluasi,Sulawesi Tenggara,6,Pemerintah Kab. Konawe Utara,1.61,Kurang
+23,evaluasi,Sulawesi Tenggara,7,Pemerintah Kab. Kolaka Timur,1.33,Kurang
+24,evaluasi,Sulawesi Tenggara,8,Pemerintah Kab. Konawe Kepulauan,1.94,Cukup
+24,evaluasi,Sulawesi Tenggara,9,Pemerintah Kab. Muna Barat,1.53,Kurang
+24,evaluasi,Sulawesi Barat,1,Pemerintah Kab. Pasangkayu,1.09,Kurang
+24,evaluasi,Sulawesi Barat,2,Pemerintah Kab. Mamasa,1.00,Kurang
+24,evaluasi,Sulawesi Barat,3,Pemerintah Kab. Mamuju Tengah,1.83,Cukup
+24,evaluasi,Nusa Tenggara Barat,1,Pemerintah Kab. Lombok Timur,1.91,Cukup
+24,evaluasi,Nusa Tenggara Barat,2,Pemerintah Kab. Bima,1.36,Kurang
+24,evaluasi,Nusa Tenggara Timur,1,Pemerintah Kab. Belu,1.92,Cukup
+24,evaluasi,Nusa Tenggara Timur,2,Pemerintah Kab. Ngada,1.31,Kurang
+24,evaluasi,Nusa Tenggara Timur,3,Pemerintah Kab. Lembata,1.67,Kurang
+24,evaluasi,Nusa Tenggara Timur,4,Pemerintah Kota Kupang,2.05,Cukup
+24,evaluasi,Maluku,1,Pemerintah Kab. Maluku Tengah,1.15,Kurang
+24,evaluasi,Maluku,2,Pemerintah Kab. Maluku Tenggara,1.92,Cukup
+24,evaluasi,Maluku,3,Pemerintah Kab. Buru,1.34,Kurang
+24,evaluasi,Maluku,4,Pemerintah Kab. Kepulauan Tanimbar,2.02,Cukup
+24,evaluasi,Maluku,5,Pemerintah Kab. Seram Bagian Timur,1.34,Kurang
+24,evaluasi,Maluku,6,Pemerintah Kab. Buru Selatan,1.14,Kurang
+24,evaluasi,Maluku,7,Pemerintah Kota Tual,2.05,Cukup
+24,evaluasi,Maluku Utara,1,Pemerintah Kab. Halmahera Barat,1.30,Kurang
+24,evaluasi,Maluku Utara,2,Pemerintah Kab. Halmahera Selatan,1.72,Kurang
+24,evaluasi,Maluku Utara,3,Pemerintah Kab. Pulau Morotai,1.42,Kurang
+24,evaluasi,Maluku Utara,4,Pemerintah Kab. Pulau Taliabu,1.55,Kurang
+25,evaluasi,Maluku Utara,5,Pemerintah Kota Ternate,1.06,Kurang
+25,evaluasi,Papua,1,Pemerintah Kab. Merauke,1.06,Kurang
+25,evaluasi,Papua,2,Pemerintah Kab. Nabire,1.46,Kurang
+25,evaluasi,Papua,3,Pemerintah Kab. Puncak Jaya,1.61,Kurang
+25,evaluasi,Papua,4,Pemerintah Kab. Mimika,1.83,Cukup
+25,evaluasi,Papua,5,Pemerintah Kab. Boven Digoel,1.34,Kurang
+25,evaluasi,Papua,6,Pemerintah Kab. Mappi,1.59,Kurang
+25,evaluasi,Papua,7,Pemerintah Kab. Yahukimo,1.06,Kurang
+25,evaluasi,Papua,8,Pemerintah Kab. Pegunungan Bintang,1.00,Kurang
+25,evaluasi,Papua,9,Pemerintah Kab. Supiori,1.42,Kurang
+25,evaluasi,Papua,10,Pemerintah Kab. Mamberamo Tengah,1.42,Kurang
+25,evaluasi,Papua,11,Pemerintah Kab. Lanny Jaya,1.06,Kurang
+25,evaluasi,Papua,12,Pemerintah Kab. Intan Jaya,1.06,Kurang
