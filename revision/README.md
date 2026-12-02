@@ -9,7 +9,7 @@ pip install -r ../requirements.txt
 bash revision/run_all.sh
 ```
 
-The script runs in about three minutes. It regenerates every `results_*.txt` file, the clean 2022 file and Figure 4. The bootstrap and randomisation results use fixed seeds, so `git status` should show no changes afterwards.
+The script runs in about six minutes. It regenerates every `results_*.txt` file, the clean 2022 file and Figure 4. The bootstrap and randomisation results use fixed seeds, so `git status` should show no changes afterwards.
 
 ## What is here
 
@@ -26,6 +26,9 @@ The script runs in about three minutes. It regenerates every `results_*.txt` fil
 | `analysis_rev6_todos.py` | Tables 1–2, Model A2 with "could not be assessed" as missing, Model B with the 2021 scores of 1.00, the imputation in Limitation 7, and p-values for Table 5. |
 | `analysis_rev7_critique_checks.py` | Checks behind the critique of revision 7: each province's own effect in every step, East Java over 2021–2023 (skipping the 2022 monitoring round), and confidence intervals for the capacity placebos. |
 | `analysis_rev8_tables.py` | Tables 3 and 4: every row of a step on the same sample, with randomisation inference, IV, leave-one-Java-province-out, the East Java split, East Java's rank among provinces, placebo confidence intervals and the 2021–2023 column. Also East Java's provincial score in 2022 and 2023. |
+| `analysis_rev10_checks.py` | Section 4.4: fiscal capacity (2021 own-source revenue per capita, central-transfer dependence), the 2023 steps on open-data-confirmed scores only, and Moran's I of residuals (5 nearest neighbours, within- and across-province). |
+| `data_djpk/` | 2021 realised revenue by regional government from the DJPK SIKD portal (see its README; 26 Papua and Papua Barat regencies have no 2021 data there). |
+| `data_spatial/` | Regency and city boundaries from geoBoundaries (BPS-based, CC BY 3.0 IGO), used for centroids only. |
 | `make_fig5.py` | Figure 4 (`../figures/fig5_waves.png`; the file name predates the renumbering). |
 
 ## Not included

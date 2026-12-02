@@ -1,0 +1,47 @@
+Base sample: 370 regencies and cities
+DJPK 2021 realisation matched for 366 of 370; unmatched: ['Kab. Jayawijaya', 'Kab. Raja Ampat', 'Kab. Sorong', 'Kota Sorong']
+  PAD per capita (Rp thousand), median Java 450, outside Java 416; transfer dependence (%), median Java 68.0, outside 81.4
+  correlation with Java: log PAD pc 0.12, transfer dependence -0.55
+
+(A) Steps using the 2023 round, restricted to regions whose 2023 score is confirmed by open data
+  validated 2023 scores in the base sample: 210 of 366; East Java 26 of 38
+  2022->2023 validated only          n=184  Java 0.391  p_t 0.023  p_wcr 0.022  RI 0.079  | East Java +0.667  other Java +0.150
+      East Java own effect +0.59, rank 1 of 21; next Kalimantan Tengah +0.37
+  2023->2024 validated only          n=184  Java 0.182  p_t 0.004  p_wcr 0.004  RI 0.038  | East Java +0.225  other Java +0.156
+      East Java own effect +0.13, rank 5 of 21; next Kalimantan Tengah +0.20
+  2021->2023 validated only          n=210  Java 0.388  p_t 0.005  p_wcr 0.053  RI 0.040  | East Java +0.591  other Java +0.234
+      East Java own effect +0.46, rank 1 of 24; next Nusa Tenggara Timur +0.46
+
+(B) Adding 2021 fiscal capacity (log PAD per capita, central-transfer dependence %)
+  Model B, fiscal sample, no fiscal  n=366  Java 0.431  p_t 0.000  p_wcr 0.006  RI 0.007  | East Java +0.617  other Java +0.288
+  Model B + fiscal                   n=366  Java 0.364  p_t 0.001  p_wcr 0.014  RI 0.028  | East Java +0.546  other Java +0.225  | log_pad_pc +0.2277 (p 0.010)  transfer_dep +0.0039 (p 0.508)
+  Model B2 (no 2021 score) + fiscal  n=366  Java 0.054  p_t 0.643  | East Java +0.245  other Java -0.089  | log_pad_pc +0.2063 (p 0.043)  transfer_dep +0.0027 (p 0.713)
+  2021->2022, fiscal sample, no fiscal n=335  Java 0.021  p_t 0.841  RI 0.888  | East Java -0.120  other Java +0.139
+  2021->2022 + fiscal                n=335  Java -0.007  p_t 0.950  RI 0.966  | East Java -0.146  other Java +0.112  | log_pad_pc +0.0494 (p 0.462)  transfer_dep -0.0018 (p 0.727)
+      with fiscal controls: East Java own effect -0.20, rank 25 of 30; next Sulawesi Barat +0.49
+  2022->2023, fiscal sample, no fiscal n=334  Java 0.327  p_t 0.014  RI 0.056  | East Java +0.537  other Java +0.135
+  2022->2023 + fiscal                n=334  Java 0.287  p_t 0.038  RI 0.119  | East Java +0.499  other Java +0.092  | log_pad_pc +0.0988 (p 0.032)  transfer_dep -0.0006 (p 0.888)
+      with fiscal controls: East Java own effect +0.46, rank 1 of 30; next Kepulauan Riau +0.17
+  2023->2024, fiscal sample, no fiscal n=334  Java 0.188  p_t 0.012  RI 0.087  | East Java +0.274  other Java +0.125
+  2023->2024 + fiscal                n=334  Java 0.167  p_t 0.022  RI 0.118  | East Java +0.250  other Java +0.105  | log_pad_pc +0.1089 (p 0.013)  transfer_dep +0.0038 (p 0.167)
+      with fiscal controls: East Java own effect +0.20, rank 2 of 30; next Sulawesi Tenggara +0.22
+  2021->2023, fiscal sample, no fiscal n=365  Java 0.346  p_t 0.001  RI 0.013  | East Java +0.484  other Java +0.240
+  2021->2023 + fiscal                n=365  Java 0.298  p_t 0.002  RI 0.041  | East Java +0.435  other Java +0.193  | log_pad_pc +0.1452 (p 0.084)  transfer_dep +0.0010 (p 0.870)
+      with fiscal controls: East Java own effect +0.34, rank 1 of 31; next Sulawesi Barat +0.28
+
+(C) Spatial dependence of residuals (Moran's I, k = 5 nearest neighbours, row-standardised, 9999 permutations)
+  centroids matched for 370 of 370; unmatched: []
+  Model B residuals                            n=370  Moran's I +0.118  p 0.0002  (median distance to 5th neighbour 77 km)
+  Model B + fiscal residuals                   n=366  Moran's I +0.114  p 0.0001  (median distance to 5th neighbour 76 km)
+  Model B without Java indicator               n=370  Moran's I +0.164  p 0.0001  (median distance to 5th neighbour 77 km)
+  Model B residuals, East Java split           n=370  Moran's I +0.085  p 0.0032  (median distance to 5th neighbour 77 km)
+  Model B residuals, other-province neighbours n=370  Moran's I +0.050  p 0.0311  (median distance to 5th neighbour 176 km)
+  Model B residuals, province effects          n=370  Moran's I -0.008  p 0.5478  (median distance to 5th neighbour 77 km)
+  2022->2023 residuals                         n=335  Moran's I +0.086  p 0.0040  (median distance to 5th neighbour 83 km)
+  2022->2023 residuals, East Java split        n=335  Moran's I -0.008  p 0.5443  (median distance to 5th neighbour 83 km)
+  2022->2023 residuals, other-province neighbours n=335  Moran's I +0.057  p 0.0190  (median distance to 5th neighbour 179 km)
+  2022->2023 residuals, province effects       n=335  Moran's I -0.070  p 0.9862  (median distance to 5th neighbour 83 km)
+  2023->2024 residuals                         n=335  Moran's I +0.032  p 0.1366  (median distance to 5th neighbour 83 km)
+  2023->2024 residuals, East Java split        n=335  Moran's I +0.013  p 0.3004  (median distance to 5th neighbour 83 km)
+  2023->2024 residuals, other-province neighbours n=335  Moran's I -0.032  p 0.8411  (median distance to 5th neighbour 179 km)
+  2023->2024 residuals, province effects       n=335  Moran's I -0.038  p 0.8737  (median distance to 5th neighbour 83 km)
