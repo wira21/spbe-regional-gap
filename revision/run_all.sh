@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Reproduce every revision result from a clean copy of this repository.
 # Usage (from the repository root):  bash revision/run_all.sh
-# Needs Python 3 with pandas, numpy, matplotlib (see requirements.txt). Takes about two minutes.
+# Needs Python 3 with pandas, numpy, matplotlib (see requirements.txt). Takes about six minutes.
 set -euo pipefail
 cd "$(dirname "$0")"
 PANEL=../data/spbe_regions_2021_2024.csv
@@ -22,6 +22,8 @@ echo "== Analyses"
 "$PY" analysis_rev6_todos.py "$PANEL"
 "$PY" analysis_rev7_critique_checks.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv
 "$PY" analysis_rev8_tables.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv
+(cd data_djpk && "$PY" build_djpk.py)
+"$PY" analysis_rev10_checks.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv data_djpk/djpk_2021.csv data_spatial/IDN_ADM2_simplified.geojson
 "$PY" make_fig5.py "$PANEL" data_2022/spbe_2022_clean.csv data_2023/spbe_2023_clean.csv ../figures/fig5_waves.png
 
 echo "== Done. Compare the regenerated results_*.txt and CSV files with the committed versions: git status"

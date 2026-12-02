@@ -1,0 +1,92 @@
+key|province|name|rev_mn|pad_mn|tc_mn
+32_07|Papua Barat|Kab. Teluk Bintuni|1829956|84746|1318742
+32_08|Papua Barat|Kab. Teluk Wondama|832892|34390|781436
+32_09|Papua Barat|Kab. Kaimana|994240|32938|911884
+33_01|Sulawesi Barat|Kab. Majene|910693|85126|754167
+33_02|Sulawesi Barat|Kab. Mamuju|1036178|58592|891034
+33_03|Sulawesi Barat|Kab. Polewali Mandar|1517057|260706|1154508
+33_04|Sulawesi Barat|Kab. Mamasa|899975|16644|820333
+33_05|Sulawesi Barat|Kab. Mamuju Utara|811950|41196|720780
+33_06|Sulawesi Barat|Kab. Mamuju Tengah|633474|33822|559918
+34_01|Kalimantan Utara|Kab. Bulungan|1343444|166198|1067047
+34_02|Kalimantan Utara|Kab. Malinau|1419812|74810|1263642
+34_03|Kalimantan Utara|Kab. Nunukan|1395823|176077|1116574
+34_04|Kalimantan Utara|Kota Tarakan|1064702|150231|779824
+34_05|Kalimantan Utara|Kab. Tana Tidung|772037|19858|722860
+01_10|Aceh|Kab. Pidie|2112611|224010|1610883
+01_11|Aceh|Kab. Simeulue|839808|127487|691605
+01_12|Aceh|Kota Banda Aceh|1209597|224365|814110
+01_13|Aceh|Kota Sabang|618464|57778|480667
+01_14|Aceh|Kota Langsa|901205|109168|675524
+01_15|Aceh|Kota Lhokseumawe|799162|61985|607748
+01_16|Aceh|Kab. Gayo Lues|866308|63647|669673
+01_17|Aceh|Kab. Aceh Barat Daya|902359|91756|767445
+01_18|Aceh|Kab. Aceh Jaya|925539|75576|721499
+01_19|Aceh|Kab. Nagan Raya|1102326|98407|954163
+01_20|Aceh|Kab. Aceh Tamiang|1241729|138639|934931
+01_21|Aceh|Kab. Bener Meriah|1018377|62892|897927
+01_22|Aceh|Kab. Pidie Jaya|946127|82374|747625
+01_23|Aceh|Kota Subulussalam|647514|57924|553802
+01_01|Aceh|Kab. Aceh Barat|1340508|134641|1144244
+01_02|Aceh|Kab. Aceh Besar|1827341|168824|1476757
+01_03|Aceh|Kab. Aceh Selatan|1362222|132246|1068945
+01_04|Aceh|Kab. Aceh Singkil|913855|52823|812389
+01_05|Aceh|Kab. Aceh Tengah|1329150|165061|1013603
+01_06|Aceh|Kab. Aceh Tenggara|1275039|81385|1064886
+01_07|Aceh|Kab. Aceh Timur|1811879|122379|1456601
+01_08|Aceh|Kab. Aceh Utara|2477857|178917|2001863
+01_09|Aceh|Kab. Bireuen|1975175|173288|1595992
+02_10|Sumatera Utara|Kab. Tapanuli Selatan|1513778|134093|1258196
+02_11|Sumatera Utara|Kab. Tapanuli Tengah|1161335|84474|971902
+02_12|Sumatera Utara|Kab. Tapanuli Utara|1418077|162792|1129178
+02_13|Sumatera Utara|Kab. Toba Samosir|1078274|75306|921861
+02_14|Sumatera Utara|Kota Binjai|869007|91986|697334
+02_15|Sumatera Utara|Kota Medan|5023080|1906512|2059980
+02_16|Sumatera Utara|Kota Pematang Siantar|898120|137849|690918
+02_17|Sumatera Utara|Kota Sibolga|589661|76264|479222
+02_18|Sumatera Utara|Kota Tanjung Balai|606573|58650|500671
+02_19|Sumatera Utara|Kota Tebing Tinggi|692339|82930|540810
+02_20|Sumatera Utara|Kota Padang Sidempuan|779334|59866|662957
+02_21|Sumatera Utara|Kab. Pakpak Bharat|528850|24443|474588
+02_22|Sumatera Utara|Kab. Nias Selatan|1401145|32823|1255472
+02_23|Sumatera Utara|Kab. Humbang Hasundutan|866152|26918|806206
+02_24|Sumatera Utara|Kab. Serdang Bedagai|1562896|133466|1280626
+02_25|Sumatera Utara|Kab. Samosir|852740|61872|739521
+02_26|Sumatera Utara|Kab. Batu Bara|1168634|174550|882394
+02_27|Sumatera Utara|Kab. Padang Lawas|1065364|46760|939068
+02_28|Sumatera Utara|Kab. Padang Lawas Utara|1149207|43313|1014560
+02_29|Sumatera Utara|Kab. Labuhanbatu Selatan|939476|63255|787049
+02_30|Sumatera Utara|Kab. Labuhanbatu Utara|1038905|58863|888059
+02_31|Sumatera Utara|Kab. Nias Utara|743873|20176|669563
+02_32|Sumatera Utara|Kab. Nias Barat|639622|18268|579591
+02_33|Sumatera Utara|Kota Gunungsitoli|709075|21418|630279
+02_01|Sumatera Utara|Kab. Asahan|1644723|134864|1302958
+02_02|Sumatera Utara|Kab. Dairi|1140996|72269|966453
+02_03|Sumatera Utara|Kab. Deli Serdang|3539281|926138|2230228
+02_04|Sumatera Utara|Kab. Karo|1354733|108360|1122059
+02_05|Sumatera Utara|Kab. Labuhanbatu|1342107|238194|953989
+02_06|Sumatera Utara|Kab. Langkat|2266626|158481|1891143
+02_07|Sumatera Utara|Kab. Mandailing Natal|1699661|142410|1412340
+02_08|Sumatera Utara|Kab. Nias|884742|103945|722691
+02_09|Sumatera Utara|Kab. Simalungun|2230846|177646|1832468
+03_10|Sumatera Barat|Kota Bukit Tinggi|688635|91786|561087
+03_11|Sumatera Barat|Kota Padang Panjang|570436|93079|437253
+03_12|Sumatera Barat|Kota Padang|2222267|538934|1448515
+03_13|Sumatera Barat|Kota Payakumbuh|677297|90291|534137
+03_14|Sumatera Barat|Kota Sawahlunto|598041|51475|509421
+03_15|Sumatera Barat|Kota Solok|547430|42410|464180
+03_16|Sumatera Barat|Kota Pariaman|613253|38032|532620
+03_17|Sumatera Barat|Kab. Pasaman Barat|1164043|136994|889370
+03_18|Sumatera Barat|Kab. Dharmasraya|978921|82829|787385
+03_19|Sumatera Barat|Kab. Solok Selatan|866236|80460|689048
+03_01|Sumatera Barat|Kab. Limapuluh Kota|1260793|79852|1108012
+03_02|Sumatera Barat|Kab. Agam|1411505|129155|1136623
+03_03|Sumatera Barat|Kab. Kepulauan Mentawai|830153|31638|742958
+03_04|Sumatera Barat|Kab. Padang Pariaman|1363454|116903|1115655
+03_05|Sumatera Barat|Kab. Pasaman|1020241|89389|852963
+03_06|Sumatera Barat|Kab. Pesisir Selatan|1682882|145029|1319875
+03_07|Sumatera Barat|Kab. Sijunjung|970506|91773|787405
+03_08|Sumatera Barat|Kab. Solok|1216307|75855|1027907
+03_09|Sumatera Barat|Kab. Tanah Datar|1251061|121385|1023372
+04_10|Riau|Kota Dumai|1287005|366697|763026
+04_11|Riau|Kota Pekanbaru|2337605|684643|1287026
