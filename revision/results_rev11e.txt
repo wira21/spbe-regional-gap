@@ -1,0 +1,19 @@
+fiscal data for 366 of 370 regions
+(1) Model B (change 2021-2024) with fiscal capacity
+  n=366  R2=0.406  clusters=33
+    spbe_2021       -0.6865  p 0.000
+    hdi_2021        +0.0101  p 0.332
+    poverty_2021    -0.0096  p 0.131
+    log_pop         +0.1785  p 0.004
+    kota            +0.0083  p 0.930
+    java            +0.3641  p 0.001
+    internet_2021   +0.0088  p 0.038
+    log_pad_pc      +0.2277  p 0.010
+    transfer_dep    +0.0039  p 0.508
+
+(2) Placebo: top-tercile own-source revenue per capita outside Java
+  placebo regions: 85 (regions without fiscal data count as 0)
+  2021->2022: n=338  placebo +0.021  p 0.74  95% CI [-0.11, +0.15]
+  2022->2023: n=335  placebo +0.133  p 0.00  95% CI [+0.06, +0.21]
+  2023->2024: n=335  placebo +0.072  p 0.07  95% CI [-0.01, +0.15]
+  2021->2023: n=366  placebo +0.144  p 0.03  95% CI [+0.02, +0.27]

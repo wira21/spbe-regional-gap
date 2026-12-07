@@ -1,0 +1,11 @@
+Stacked panel: 335 regions x 3 steps; 34 province clusters, 5 with Java regions
+(a) conditional (previous score + 2021 controls)
+  step-by-step Java coefficients: +0.019, +0.327, +0.188
+  2022-23 minus 2021-22                  +0.308  p_t 0.150  RI two-sided 0.282  (sets 278256)
+  2023-24 minus 2021-22                  +0.168  p_t 0.300  RI two-sided 0.458  (sets 278256)
+  mean(2022-23, 2023-24) minus 2021-22   +0.238  p_t 0.197  RI two-sided 0.345  (sets 278256)
+(b) unconditional (no controls)
+  step-by-step Java coefficients: -0.163, +0.278, +0.108
+  2022-23 minus 2021-22                  +0.441  p_t 0.025  RI two-sided 0.079  (sets 278256)
+  2023-24 minus 2021-22                  +0.272  p_t 0.046  RI two-sided 0.166  (sets 278256)
+  mean(2022-23, 2023-24) minus 2021-22   +0.357  p_t 0.027  RI two-sided 0.095  (sets 278256)

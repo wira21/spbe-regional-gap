@@ -1,0 +1,74 @@
+n = 370
+(1) Tables 5 and 6 with p-values, t(G-1)
+A: SPBE 2024  n=370  R2=0.542
+    hdi_2024        +0.030  t +3.18  p 0.003
+    poverty_2024    -0.015  t -2.15  p 0.038
+    log_pop         +0.131  t +4.17  p 0.000
+    kota            -0.049  t -0.44  p 0.666
+    java            +0.614  t +6.02  p 0.000
+    internet_2024   +0.011  t +1.95  p 0.059
+B: change  n=370  R2=0.368
+    spbe_2021       -0.662  t -14.90  p 0.000
+    hdi_2021        +0.022  t +2.52  p 0.017
+    poverty_2021    -0.011  t -1.89  p 0.067
+    log_pop         +0.096  t +3.40  p 0.002
+    kota            -0.027  t -0.26  p 0.799
+    java            +0.423  t +4.01  p 0.000
+    internet_2021   +0.009  t +2.34  p 0.025
+C: rank change  n=370  R2=0.418
+    spbe_2021       -0.357  t -16.63  p 0.000
+    hdi_2021        +0.012  t +3.13  p 0.004
+    poverty_2021    -0.004  t -1.61  p 0.117
+    log_pop         +0.037  t +2.76  p 0.009
+    kota            -0.032  t -0.69  p 0.498
+    java            +0.192  t +4.14  p 0.000
+    internet_2021   +0.004  t +2.55  p 0.015
+B1: 2021 score only  n=370  R2=0.082
+    spbe_2021       -0.262  t -3.91  p 0.000
+B2: without 2021 score  n=370  R2=0.056
+    hdi_2021        +0.010  t +1.05  p 0.303
+    poverty_2021    -0.004  t -0.67  p 0.509
+    log_pop         +0.030  t +0.89  p 0.379
+    kota            -0.001  t -0.01  p 0.990
+    java            +0.118  t +1.03  p 0.310
+    internet_2021   +0.003  t +0.70  p 0.487
+Java only  n=370  R2=0.030
+    java            +0.194  t +2.10  p 0.043
+
+(2) Without the province-level internet variable
+  A, with internet                     n=370  Java 0.614  p_t 0.000  p_wcr 0.002  RI 0.000
+      East Java +0.794  other Java +0.495
+  A, without internet                  n=370  Java 0.633  p_t 0.000  p_wcr 0.001  RI 0.000
+      East Java +0.772  other Java +0.547
+  B, with internet                     n=370  Java 0.423  p_t 0.000  p_wcr 0.007  RI 0.010
+      East Java +0.607  other Java +0.281
+  B, without internet                  n=370  Java 0.461  p_t 0.000  p_wcr 0.003  RI 0.003
+      East Java +0.620  other Java +0.360
+  2022->2023, with internet            n=335  Java 0.327  p_t 0.014  p_wcr 0.019  RI 0.060
+      East Java +0.538  other Java +0.135
+  2022->2023, without internet         n=335  Java 0.364  p_t 0.002  p_wcr 0.004  RI 0.016
+      East Java +0.555  other Java +0.214
+  2023->2024, with internet            n=335  Java 0.188  p_t 0.011  p_wcr 0.047  RI 0.087
+      East Java +0.270  other Java +0.128
+  2023->2024, without internet         n=335  Java 0.208  p_t 0.004  p_wcr 0.017  RI 0.029
+      East Java +0.271  other Java +0.168
+  2021->2023, with internet            n=366  Java 0.348  p_t 0.001  p_wcr 0.025  RI 0.014
+      East Java +0.488  other Java +0.240
+  2021->2023, without internet         n=366  Java 0.365  p_t 0.000  p_wcr 0.007  RI 0.005
+      East Java +0.495  other Java +0.282
+
+(3) Unconditional beta (change 2021-2024 on 2021 score, no controls) on samples like Bagaskoro et al. (2026)
+  main sample (B1)                                         n=370  beta -0.262  p_t 0.0004  gain Java 1.16 / other 0.96
+  regencies/cities in all four rounds, incl. 2021 = 1.00   n=347  beta -0.314  p_t 0.0001  gain Java 1.21 / other 1.01
+  regencies, cities and provinces in all four rounds       n=375  beta -0.302  p_t 0.0001  gain Java 1.21 / other 1.03
+
+(4) Sigma convergence: absolute and relative dispersion, main sample
+  spbe_2021: SD 0.566  IQR 0.808  P90-P10 1.502  CV 0.257  attainment above 1: CV 0.470 Gini 0.267  shortfall from 5: CV 0.203 Gini 0.115
+  spbe_2024: SD 0.649  IQR 1.040  P90-P10 1.671  CV 0.201  attainment above 1: CV 0.291 Gini 0.166  shortfall from 5: CV 0.366 Gini 0.209
+
+(5) Population measure: poor people / poverty rate recovers BPS's population; collinearity with poverty
+  identity pop = poor / P0 holds for all 370: True
+  correlation(log population, poverty rate) = -0.109
+  VIF poverty_2021: 1.77
+  VIF log_pop: 1.85
+  rounding error in derived population (P0 and poor people published to 2 decimals): max 0.54%, median 0.07%
