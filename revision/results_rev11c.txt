@@ -1,0 +1,12 @@
+2021->2022: n=338, provinces=30, between-province SD tau=0.160
+  East Java own effect -0.180 (HC1 SE 0.064, 95% CI [-0.31, -0.05]), rank 25 of 30; shrunken -0.157 (rank 27); next shrunken +0.264 (Sumatera Barat)
+  vs other provinces: mean -0.002, SD 0.205, t -0.85, one-sided p 0.7998, Sidak-corrected for picking the largest of 30: p 1.0000
+2022->2023: n=335, provinces=30, between-province SD tau=0.111
+  East Java own effect +0.482 (HC1 SE 0.064, 95% CI [+0.36, +0.61]), rank 1 of 30; shrunken +0.353 (rank 1); next shrunken +0.058 (Kalimantan Tengah)
+  vs other provinces: mean -0.054, SD 0.126, t 4.19, one-sided p 0.0001, Sidak-corrected for picking the largest of 30: p 0.0038
+2023->2024: n=335, provinces=30, between-province SD tau=0.081
+  East Java own effect +0.207 (HC1 SE 0.054, 95% CI [+0.10, +0.31]), rank 1 of 30; shrunken +0.133 (rank 1); next shrunken +0.089 (Jawa Barat)
+  vs other provinces: mean -0.044, SD 0.116, t 2.14, one-sided p 0.0207, Sidak-corrected for picking the largest of 30: p 0.4659
+2021->2023: n=366, provinces=31, between-province SD tau=0.151
+  East Java own effect +0.374 (HC1 SE 0.083, 95% CI [+0.21, +0.54]), rank 1 of 31; shrunken +0.280 (rank 1); next shrunken +0.146 (Jawa Tengah)
+  vs other provinces: mean -0.046, SD 0.202, t 2.04, one-sided p 0.0252, Sidak-corrected for picking the largest of 31: p 0.5465

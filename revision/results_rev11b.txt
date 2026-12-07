@@ -1,0 +1,25 @@
+(1) Measurement-error sensitivity, round-by-round Java coefficient (levels form; equals the change-model coefficient)
+  2022->2023: n=335  OLS Java 0.327 (p 0.014, rho 0.714);  change model without previous score: Java 0.252
+      IV, instrument spbe_2021              n=335  Java 0.327 (p 0.008)  rho 0.717  first-stage F 180
+      reliability 0.95: Java 0.313  95% cluster-bootstrap interval [-0.012, 0.515]
+      reliability 0.90: Java 0.297  95% cluster-bootstrap interval [-0.013, 0.505]
+      reliability 0.80: Java 0.255  95% cluster-bootstrap interval [-0.071, 0.488]
+  2023->2024: n=335  OLS Java 0.188 (p 0.011, rho 0.747);  change model without previous score: Java 0.057
+      IV, instrument spbe_2022              n=335  Java 0.221 (p 0.009)  rho 0.683  first-stage F 319
+      IV, instrument spbe_2021              n=335  Java 0.167 (p 0.056)  rho 0.787  first-stage F 70
+      IV, instrument spbe_2021+spbe_2022    n=335  Java 0.221 (p 0.009)  rho 0.683
+      reliability 0.95: Java 0.148  95% cluster-bootstrap interval [-0.001, 0.284]
+      reliability 0.90: Java 0.101  95% cluster-bootstrap interval [-0.046, 0.258]
+      reliability 0.80: Java -0.037  95% cluster-bootstrap interval [-0.220, 0.183]
+
+(2) Two-way fixed effects (region and year), Java x year, balanced four-round panel
+  n = 335 regions x 4 rounds = 1340 observations; Java regions 98
+  raw gap by round: 2021 0.618, 2022 0.455, 2023 0.733, 2024 0.841
+  base year 2021:
+    Java x 2022: -0.163  p_t 0.067  p_wcr 0.158  RI 0.183   | East Java x 2022 -0.293, other Java x 2022 -0.091
+    Java x 2023: +0.115  p_t 0.135  p_wcr 0.247  RI 0.257   | East Java x 2023 +0.240, other Java x 2023 +0.045
+    Java x 2024: +0.223  p_t 0.029  p_wcr 0.120  RI 0.123   | East Java x 2024 +0.378, other Java x 2024 +0.137
+  base year 2022:
+    Java x 2021: +0.163  p_t 0.067  p_wcr 0.162  RI 0.183   | East Java x 2021 +0.293, other Java x 2021 +0.091
+    Java x 2023: +0.278  p_t 0.021  p_wcr 0.007  RI 0.084   | East Java x 2023 +0.533, other Java x 2023 +0.136
+    Java x 2024: +0.386  p_t 0.016  p_wcr 0.073  RI 0.068   | East Java x 2024 +0.671, other Java x 2024 +0.228
